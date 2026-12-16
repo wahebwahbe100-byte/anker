@@ -1,0 +1,295 @@
+#produkte .salon-section-opening {
+  --gold: #ffda8b;
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 3fr) minmax(0, 1fr);
+  grid-template-areas: "brand headline fair";
+  align-items: center;
+  column-gap: clamp(10px, 1.2vw, 18px);
+  padding-top: clamp(34px, 4.15vw, 56px);
+}
+
+#produkte .salon-section-opening::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 100vw;
+  height: calc(100% + clamp(84px, 10vw, 150px));
+  z-index: -1;
+  background: linear-gradient(180deg, rgba(5, 21, 47, 0.96), rgba(7, 26, 55, 0.68) 43%, transparent);
+  pointer-events: none;
+}
+
+#produkte .salon-event-card {
+  grid-area: brand;
+  justify-self: start;
+  width: min(100%, 215px);
+}
+
+#produkte .caravans-location-thumb {
+  grid-area: fair;
+  justify-self: end;
+  width: min(100%, 150px);
+}
+
+#produkte .salon-section-opening img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+#produkte .caravans-showcase-heading {
+  grid-area: headline;
+  justify-self: center;
+  width: min(100%, 612px);
+  container-type: inline-size;
+  text-align: center;
+}
+
+#produkte .caravans-trust-kicker,
+#produkte .caravans-main-title {
+  font-family: "Montserrat", Arial, sans-serif;
+  font-weight: 700;
+  text-align: center;
+  margin: 0;
+  padding: 0;
+  white-space: nowrap;
+  text-shadow: 0 0.025em 0.15em rgba(0, 15, 36, 0.16);
+}
+
+#produkte .caravans-trust-kicker {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.05em;
+  color: var(--gold);
+  font-size: clamp(15px, 2.2vw, 25.6px);
+  font-size: max(12px, 4.18cqw);
+  line-height: 1.2;
+  letter-spacing: 0.069em;
+  text-transform: uppercase;
+  margin-bottom: 1.105em;
+}
+
+#produkte .caravans-trust-kicker span {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.67em;
+}
+
+#produkte .caravans-trust-kicker svg {
+  flex: none;
+  width: 1.23em;
+  height: 1.23em;
+}
+
+#produkte .caravans-trust-kicker::before,
+#produkte .caravans-trust-kicker::after {
+  content: "";
+  flex: 0 1 2.44em;
+  height: max(1px, 0.075em);
+  background: linear-gradient(90deg, transparent, currentColor);
+}
+#produkte .caravans-trust-kicker::after {
+  transform: scaleX(-1);
+}
+
+#produkte .caravans-main-title {
+  --title-size: min(5.85vw, 70px);
+  font-size: var(--title-size);
+  line-height: 1.06;
+  letter-spacing: -0.042em;
+  color: white;
+  text-transform: none;
+}
+
+#produkte .caravans-main-title span,
+#produkte .caravans-main-title em {
+  display: block;
+}
+
+#produkte .caravans-main-title em {
+  color: var(--gold);
+  font:
+    italic 700 1.18em/1.12 "Playfair Display",
+    Georgia,
+    serif;
+  letter-spacing: -0.014em;
+  margin-top: 0.045em;
+  transform: skewX(-3deg);
+  -webkit-text-stroke: 0.008em currentColor;
+}
+
+.caravan-salon-merged-banner {
+  position: relative;
+  overflow: hidden;
+  border-radius: 32px;
+  border: 1px solid #efc97972;
+  box-shadow: 0 20px 60px #01081733;
+  margin-top: clamp(44px, 4.7vw, 68px);
+  color: white;
+  text-align: center;
+  background: #081a39;
+}
+.caravan-salon-info-bar {
+  display: grid;
+  grid-template-columns: 1.13fr 1fr 1.13fr;
+  align-items: center;
+  padding: 26px 26px;
+  background:
+    linear-gradient(100deg, #081a39f5, #061731d9),
+    url("../images/berlin-messe-background.webp") center 70% / cover;
+}
+.caravan-salon-info-item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  min-width: 0;
+  padding: 0 12px;
+}
+.caravan-salon-name {
+  border-inline: 1px solid #ffda8b80;
+}
+.caravan-salon-copy {
+  display: grid;
+  gap: 4px;
+  line-height: 1.14;
+}
+.caravan-salon-copy strong {
+  font-weight: 850;
+  font-size: clamp(15px, 1.52vw, 22px);
+}
+.caravan-salon-copy small {
+  color: #ffd27b;
+  letter-spacing: 0.1em;
+  font-size: clamp(12px, 1.05vw, 15px);
+  font-weight: 750;
+  text-transform: uppercase;
+}
+.caravan-salon-date-text {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.3em;
+}
+.caravan-salon-name strong {
+  font-size: clamp(18px, 2vw, 28px);
+  letter-spacing: 0.04em;
+}
+.caravan-salon-name small {
+  color: #ff757b;
+}
+.caravan-salon-icon {
+  flex: none;
+  width: clamp(26px, 2.7vw, 38px);
+}
+.caravan-salon-icon svg {
+  display: block;
+  width: 100%;
+  fill: none;
+  stroke: #ffca65;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.caravan-salon-benefits-strip {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: center;
+  padding: 15px 0;
+  background: #0d2b46;
+  border-top: 1px solid #ffda8b88;
+}
+.caravan-salon-benefit-item {
+  display: grid;
+  gap: 8px;
+  justify-items: center;
+}
+.caravan-salon-benefit-item + .caravan-salon-benefit-item {
+  border-left: 1px solid #ffffff96;
+}
+.caravan-salon-benefit-icon img {
+  width: 34px;
+  height: 34px;
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+}
+.caravan-salon-benefit-copy {
+  font-weight: 650;
+  font-size: 13px;
+  line-height: 1.2;
+}
+.caravan-salon-benefit-copy > * {
+  display: block;
+  font: inherit;
+}
+@media (max-width: 980px) {
+  .caravan-salon-info-bar {
+    padding: 20px 8px;
+  }
+  .caravan-salon-info-item {
+    flex-direction: column;
+    gap: 7px;
+  }
+}
+
+@media (max-width: 760px) {
+  #produkte .salon-section-opening {
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+    grid-template-areas: "headline headline" "brand fair";
+    padding-top: clamp(26px, 8.3vw, 56px);
+    row-gap: clamp(24px, 8.5vw, 56px);
+  }
+  #produkte .salon-section-opening::before {
+    height: 100%;
+    background: linear-gradient(180deg, rgba(5, 21, 47, 0.87), rgba(7, 26, 55, 0.57) 51%, transparent 99%);
+  }
+  #produkte .salon-event-card {
+    width: min(100%, 220px);
+  }
+  #produkte .caravans-main-title {
+    --title-size: min(10vw, 70px);
+  }
+  .caravan-salon-merged-banner {
+    margin-top: 30px;
+    border-radius: 20px;
+  }
+  .caravan-salon-info-bar {
+    grid-template-columns: 1fr;
+    padding: 6px 12px;
+  }
+  .caravan-salon-info-item {
+    flex-direction: row;
+    padding: 14px 0;
+    gap: 10px;
+  }
+  .caravan-salon-name {
+    border-inline: none;
+    border-block: 1px solid #ffda8b55;
+  }
+  .caravan-salon-benefit-copy {
+    font-size: clamp(8px, 2.3vw, 12px);
+    overflow-wrap: anywhere;
+  }
+  .caravan-salon-benefit-icon img {
+    width: 27px;
+    height: 27px;
+  }
+  .caravan-salon-benefit-item {
+    padding: 0 2px;
+  }
+}
+
+@supports (font-size: 1cqw) {
+  #produkte .caravans-main-title {
+    --title-size: 11.3cqw;
+  }
+  #produkte .caravans-main-title:lang(en) {
+    --title-size: 11.1cqw;
+  }
+}

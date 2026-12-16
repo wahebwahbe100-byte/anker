@@ -1,26 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://ankercaravanberlin.de/</loc>
-    <lastmod>2026-07-08</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://ankercaravanberlin.de/wohnwagen-micro-240.html</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://ankercaravanberlin.de/wohnwagen-mini-270.html</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://ankercaravanberlin.de/wohnwagen-eco-350.html</loc>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://ankercaravanberlin.de/wohnwagen-new-400.html</loc>
-    <lastmod>2026-09-25</lastmod>
-    <priority>0.8</priority>
-  </url>
+  <url><loc>https://ankercaravanberlin.de/</loc></url>
+  <url><loc>https://ankercaravanberlin.de/kontakt.html</loc></url>
+  <url><loc>https://ankercaravanberlin.de/wohnwagen-micro-240.html</loc></url>
+  <url><loc>https://ankercaravanberlin.de/wohnwagen-mini-270.html</loc></url>
+  <url><loc>https://ankercaravanberlin.de/wohnwagen-eco-350.html</loc></url>
+  <url><loc>https://ankercaravanberlin.de/wohnwagen-new-400.html</loc></url>
+  <url><loc>https://ankercaravanberlin.de/impressum.html</loc></url>
+  <url><loc>https://ankercaravanberlin.de/datenschutz.html</loc></url>
 </urlset>

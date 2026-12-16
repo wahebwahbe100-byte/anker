@@ -1,0 +1,513 @@
+:root {
+  --anker-navy: #081a39;
+  --anker-navy-2: #0f2b56;
+  --anker-taupe: #80634d;
+  --anker-cream: #fbf7f1;
+}
+body.kontakt-body {
+  background: var(--anker-cream);
+  color: var(--anker-navy);
+}
+.kontakt-modern-page {
+  min-height: calc(100svh - var(--header-height));
+  background:
+    radial-gradient(circle at 3% -4%, rgba(8, 26, 57, 0.16), transparent 30%),
+    radial-gradient(circle at 92% 100%, rgba(157, 133, 114, 0.24), transparent 32%),
+    linear-gradient(135deg, #ffffff 0%, var(--anker-cream) 42%, #eef2f7 100%);
+  overflow: hidden;
+}
+.kontakt-modern-section {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: calc(100vh - 118px);
+  padding: clamp(54px, 7vw, 96px) 0;
+  grid-template-columns: minmax(0, 1fr);
+}
+.kontakt-modern-section::before,
+.kontakt-modern-section::after {
+  content: "";
+  position: absolute;
+  width: 132px;
+  height: 132px;
+  background-size: 16px 16px;
+  pointer-events: none;
+  background-image: radial-gradient(circle, rgba(8, 26, 57, 0.18) 1.8px, transparent 2px);
+  opacity: 0.55;
+}
+.kontakt-modern-section::before {
+  right: 3vw;
+  top: 3vw;
+}
+.kontakt-modern-section::after {
+  left: 2vw;
+  bottom: 3vw;
+}
+.kontakt-orb {
+  position: absolute;
+  border-radius: 999px;
+  pointer-events: none;
+  filter: blur(0.2px);
+}
+.kontakt-orb-one {
+  width: 520px;
+  height: 520px;
+  left: -190px;
+  top: -160px;
+  background: linear-gradient(135deg, rgba(8, 26, 57, 0.18), rgba(255, 255, 255, 0));
+}
+.kontakt-orb-two {
+  width: 460px;
+  height: 460px;
+  right: -120px;
+  bottom: -170px;
+  background: linear-gradient(135deg, rgba(157, 133, 114, 0.24), rgba(255, 255, 255, 0));
+}
+.kontakt-modern-shell {
+  position: relative;
+  z-index: 1;
+}
+.kontakt-modern-inner {
+  display: grid;
+  grid-template-columns: minmax(320px, 0.92fr) minmax(390px, 1.08fr);
+  gap: clamp(28px, 4.2vw, 70px);
+  align-items: center;
+  width: 100%;
+  padding: clamp(34px, 5.2vw, 74px);
+  overflow: hidden;
+  border-radius: 36px;
+  background:
+    linear-gradient(135deg, rgba(255, 255, 255, 0.97), rgba(251, 247, 241, 0.88)),
+    radial-gradient(circle at 12% 92%, rgba(157, 133, 114, 0.12), transparent 34%),
+    radial-gradient(circle at 88% 8%, rgba(8, 26, 57, 0.08), transparent 36%);
+  border: 1px solid rgba(255, 255, 255, 0.94);
+  box-shadow:
+    0 38px 110px rgba(8, 26, 57, 0.14),
+    inset 0 0 0 1px rgba(157, 133, 114, 0.12);
+  backdrop-filter: blur(18px);
+  position: relative;
+}
+.kontakt-modern-inner::before {
+  content: "";
+  position: absolute;
+  inset: 14px;
+  border-radius: 26px;
+  border: 1px solid rgba(14, 129, 151, 0.12);
+  pointer-events: none;
+  border-color: rgba(157, 133, 114, 0.22);
+}
+.kontakt-copy-card,
+.kontakt-form-panel {
+  position: relative;
+  z-index: 1;
+  min-width: 0;
+}
+.kontakt-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  margin: 0 0 18px;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-family: "Montserrat", Arial, sans-serif;
+  font-size: 13px;
+  font-weight: 900;
+  color: var(--anker-taupe);
+}
+.kontakt-kicker span {
+  width: 31px;
+  height: 2px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, var(--anker-taupe), var(--anker-navy));
+}
+.kontakt-copy-card h1 {
+  margin: 0;
+  font-family: Montserrat, Arial, sans-serif;
+  font-weight: 850;
+  line-height: 0.95;
+  letter-spacing: -0.045em;
+  text-transform: uppercase;
+  color: var(--anker-navy);
+  text-shadow: 0 12px 28px rgba(8, 26, 57, 0.08);
+  font-size: clamp(40px, 5.25vw, 74px);
+  overflow-wrap: anywhere;
+}
+.kontakt-lead {
+  max-width: 520px;
+  margin: 24px 0 0;
+  font-family: "Montserrat", Arial, sans-serif;
+  font-size: 16.5px;
+  line-height: 1.85;
+  font-weight: 500;
+  color: #625f5b;
+}
+.kontakt-pill-list {
+  display: grid;
+  gap: 14px;
+  margin-top: 34px;
+  max-width: 330px;
+}
+.kontakt-pill {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 56px;
+  padding: 10px 16px 10px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(14, 129, 151, 0.14);
+  font-family: "Montserrat", Arial, sans-serif;
+  font-size: 14px;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+  background: rgba(255, 255, 255, 0.94);
+  border-color: rgba(157, 133, 114, 0.2);
+  color: var(--anker-navy);
+  box-shadow: 0 18px 44px rgba(8, 26, 57, 0.09);
+}
+.kontakt-pill:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 24px 56px rgba(8, 26, 57, 0.14);
+}
+.kontakt-pill-icon {
+  width: 38px;
+  height: 38px;
+  display: inline-grid;
+  place-items: center;
+  flex: 0 0 auto;
+  border-radius: 14px;
+  font-size: 17px;
+  background: linear-gradient(135deg, var(--anker-navy), var(--anker-navy-2));
+  color: #fff;
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 255, 255, 0.2),
+    0 10px 20px rgba(8, 26, 57, 0.22);
+}
+.kontakt-form-panel {
+  border-radius: 26px;
+  padding: clamp(24px, 3.2vw, 38px);
+  background:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.96), rgba(255, 255, 255, 0.88)),
+    radial-gradient(circle at 0% 100%, rgba(157, 133, 114, 0.1), transparent 40%);
+  border: 1px solid rgba(157, 133, 114, 0.18);
+  box-shadow: 0 30px 78px rgba(8, 26, 57, 0.12);
+  min-width: 0;
+}
+.kontakt-form-panel form {
+  padding: 0;
+  margin: 0;
+  scroll-margin-top: 14px;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+}
+.kontakt-form-panel h2 {
+  margin: 0 0 24px;
+  font-family: Montserrat, Arial, sans-serif;
+  font-size: clamp(25px, 3vw, 34px);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  color: var(--anker-navy);
+  font-weight: 850;
+}
+.km-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+.km-field {
+  min-width: 0;
+}
+.km-field-full {
+  grid-column: 1 / -1;
+}
+.km-field label {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+.km-field input,
+.km-field textarea,
+.km-field select {
+  width: 100%;
+  border-radius: 14px;
+  border: 1px solid rgba(7, 84, 107, 0.18);
+  outline: none;
+  padding: 14px 15px;
+  min-height: 48px;
+  font-family: "Montserrat", Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  transition:
+    border-color 0.18s ease,
+    box-shadow 0.18s ease,
+    background 0.18s ease;
+  border-color: rgba(8, 26, 57, 0.15);
+  background: rgba(255, 255, 255, 0.92);
+  color: var(--anker-navy);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.92);
+}
+.km-field input::placeholder,
+.km-field textarea::placeholder {
+  opacity: 1;
+  color: #58677b;
+}
+.km-field input:focus,
+.km-field textarea:focus,
+.km-field select:focus {
+  border-color: var(--anker-taupe);
+  background: #fff;
+  box-shadow: 0 0 0 4px rgba(157, 133, 114, 0.16);
+}
+.km-field textarea {
+  min-height: 128px;
+  resize: vertical;
+}
+.kontakt-consent {
+  display: grid;
+  grid-template-columns: 18px 1fr;
+  gap: 12px;
+  align-items: start;
+  margin: 18px 0 0;
+  font-family: "Montserrat", Arial, sans-serif;
+  font-size: 12.2px;
+  font-weight: 700;
+  line-height: 1.55;
+  color: #5f6269;
+}
+.kontakt-consent input {
+  width: 18px;
+  height: 18px;
+  min-height: 0;
+  padding: 0;
+  margin: 2px 0 0;
+  accent-color: var(--anker-navy);
+}
+.kontakt-note {
+  margin: 15px 0 0;
+  font-family: "Montserrat", Arial, sans-serif;
+  font-size: 12.5px;
+  font-weight: 700;
+  line-height: 1.55;
+  color: #7b736e;
+}
+.kontakt-submit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 18px;
+  min-width: 174px;
+  min-height: 50px;
+  border: 0;
+  font-family: "Montserrat", Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 900;
+  cursor: pointer;
+  transition:
+    transform 0.18s ease,
+    box-shadow 0.18s ease;
+  background: linear-gradient(135deg, var(--anker-navy) 0%, var(--anker-navy-2) 66%, var(--anker-taupe) 150%);
+  color: #fff;
+  box-shadow: 0 20px 40px rgba(8, 26, 57, 0.22);
+  border-radius: 26px;
+}
+.kontakt-submit:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 26px 52px rgba(8, 26, 57, 0.28);
+}
+.kontakt-modern-inner::after {
+  content: "";
+  position: absolute;
+  left: clamp(20px, 7vw, 108px);
+  bottom: clamp(12px, 3vw, 42px);
+  width: clamp(180px, 21vw, 310px);
+  aspect-ratio: 1 / 1;
+  background: url("../images/logo-icon.png") center / contain no-repeat;
+  opacity: 0.035;
+  pointer-events: none;
+  z-index: 0;
+  filter: grayscale(1);
+}
+.kontakt-pill:nth-child(2) .kontakt-pill-icon {
+  background: linear-gradient(135deg, var(--anker-navy), var(--anker-navy-2));
+}
+.kontakt-form-panel h2::after {
+  content: "";
+  display: block;
+  width: 62px;
+  height: 3px;
+  margin-top: 12px;
+  border-radius: 99px;
+  background: linear-gradient(90deg, var(--anker-taupe), rgba(157, 133, 114, 0.18));
+}
+.kontakt-submit:disabled {
+  cursor: wait;
+  opacity: 0.75;
+}
+.kontakt-form-panel :is(input, select, textarea) {
+  scroll-margin-top: 14px;
+}
+.kontakt-form-panel .kontakt-note {
+  margin: 12px 0 0;
+  color: #585e68;
+  font-size: 13px;
+  line-height: 1.55;
+  font-weight: 500;
+}
+.form-contact-message {
+  margin: 18px 0 0;
+  padding: 16px;
+  border-radius: 16px;
+  font-size: 14px;
+  line-height: 1.55;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+  scroll-margin-top: 14px;
+  color: var(--anker-navy);
+  background: #fcf6ef;
+  border: 1px solid #e8daca;
+}
+.form-contact-message[hidden] {
+  display: none;
+}
+#formResult[data-state="success"] {
+  background: #eaf6ef;
+  color: #15583f;
+  border-color: #c6e4d4;
+}
+#formResult[data-state="unconfirmed"] {
+  background: #fcf6ef;
+  color: #081a39;
+  border-color: #e8daca;
+}
+#formResult #formStatusText {
+  color: inherit;
+}
+.form-contact-message p {
+  margin: 0 0 6px;
+  line-height: inherit;
+  font-size: inherit;
+}
+.form-contact-message strong {
+  display: block;
+  margin: 0 0 5px;
+}
+.form-contact-message a {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  width: fit-content;
+  max-width: 100%;
+  min-height: 40px;
+  color: var(--anker-navy);
+  text-decoration: underline;
+  text-decoration-color: var(--anker-taupe);
+  text-underline-offset: 4px;
+  font-size: 14px;
+  font-weight: 700;
+}
+.form-contact-message a:hover {
+  text-decoration-color: currentColor;
+}
+.form-contact-message svg {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8;
+}
+.kontakt-consent a,
+.kontakt-note a {
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.kontakt-pill-icon svg {
+  width: 21px;
+  height: 21px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.8;
+}
+.kontakt-pill strong {
+  overflow-wrap: anywhere;
+}
+.kontakt-form-panel textarea {
+  resize: vertical;
+}
+@media (max-width: 980px) {
+  .kontakt-modern-section {
+    min-height: auto;
+    padding: 46px 0 68px;
+  }
+  .kontakt-modern-inner {
+    grid-template-columns: 1fr;
+  }
+  .kontakt-copy-card h1 {
+    font-size: clamp(42px, 10vw, 68px);
+  }
+}
+@media (max-width: 680px) {
+  .kontakt-modern-section {
+    padding: 24px 0 44px;
+  }
+  .kontakt-modern-inner {
+    border-radius: 26px;
+    grid-template-columns: minmax(0, 1fr);
+    padding: clamp(12px, 4vw, 25px);
+  }
+  .kontakt-modern-inner::before {
+    inset: 8px;
+    border-radius: 20px;
+  }
+  .kontakt-copy-card h1 {
+    font-size: clamp(30px, 10.6vw, 48px);
+  }
+  .kontakt-lead {
+    font-size: 14.5px;
+    line-height: 1.7;
+  }
+  .kontakt-form-panel {
+    border-radius: 22px;
+    padding: clamp(13px, 4vw, 20px);
+  }
+  .km-form-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .kontakt-pill-list {
+    max-width: none;
+  }
+  .kontakt-pill {
+    font-size: clamp(11px, 3.2vw, 14px);
+  }
+  .kontakt-submit {
+    width: 100%;
+  }
+  .km-field input,
+  .km-field textarea,
+  .km-field select {
+    font-size: 16px;
+  }
+}
+@media (max-width: 440px) {
+  .form-contact-message {
+    padding: 12px;
+  }
+  .form-contact-message a {
+    font-size: 13px;
+  }
+}
+@media (max-width: 365px) {
+  .form-contact-message a {
+    font-size: 12px;
+  }
+  .form-contact-message svg {
+    display: none;
+  }
+}

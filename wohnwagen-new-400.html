@@ -1,1181 +1,471 @@
-<!DOCTYPE html>
-
+<!doctype html>
 <html lang="de">
-<head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Wohnwagen New 400 – ANKER Caravan</title>
-<meta content="Wohnwagen New 400 mit zwei Schlafvarianten, Autark-Paket und umfangreicher Serienausstattung." name="description"/>
-<!-- SEARCH / SOCIAL THUMBNAIL METADATA -->
-<link href="https://ankercaravanberlin.de/wohnwagen-new-400.html" rel="canonical"/>
-<meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="robots"/>
-<meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="googlebot"/>
-<meta content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" name="bingbot"/>
-<link href="images/logo-icon.png" rel="icon" type="image/png"/>
-<link href="images/logo-icon.png" rel="shortcut icon" type="image/png"/>
-<link href="images/logo-icon.png" rel="apple-touch-icon"/>
-<meta content="de_DE" property="og:locale"/>
-<meta content="website" property="og:type"/>
-<meta content="ANKER Caravan" property="og:site_name"/>
-<meta content="Wohnwagen New 400 – ANKER Caravan" property="og:title"/>
-<meta content="Wohnwagen New 400 mit zwei Schlafvarianten, Autark-Paket und umfangreicher Serienausstattung." property="og:description"/>
-<meta content="https://ankercaravanberlin.de/wohnwagen-new-400.html" property="og:url"/>
-<meta content="https://ankercaravanberlin.de/images/new-400-exterior-side.jpeg" property="og:image"/>
-<meta content="https://ankercaravanberlin.de/images/new-400-exterior-side.jpeg" property="og:image:secure_url"/>
-<meta content="Wohnwagen New 400 von ANKER Caravan" property="og:image:alt"/>
-<meta content="summary_large_image" name="twitter:card"/>
-<meta content="Wohnwagen New 400 – ANKER Caravan" name="twitter:title"/>
-<meta content="Wohnwagen New 400 mit zwei Schlafvarianten, Autark-Paket und umfangreicher Serienausstattung." name="twitter:description"/>
-<meta content="https://ankercaravanberlin.de/images/new-400-exterior-side.jpeg" name="twitter:image"/>
-<!-- END SEARCH / SOCIAL THUMBNAIL METADATA -->
-
-<style>
-  :root{
-    --warm-white:#fffdf9;
-    --beige:#f7f2e8;
-    --sand:#e9ddc8;
-    --brand:#081a39;
-    --brand-soft:#10264f;
-    --brand-dark:#9d8572;
-    --text:#151922;
-    --muted:#5f6673;
-    --line:rgba(8,26,57,.12);
-    --shadow:0 18px 44px rgba(8,26,57,.13);
-  }
-
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body{
-    font-family:Georgia, "Times New Roman", serif;
-    background:
-      radial-gradient(circle at 12% 0%, rgba(157,133,114,.13), transparent 34%),
-      linear-gradient(180deg,#ffffff 0%,#f7f2e8 100%);
-    color:var(--text);
-    line-height:1.8;
-  }
-
-  a{text-decoration:none;color:inherit}
-  img{display:block;max-width:100%}
-
-  header{
-    position:fixed;
-    top:0;
-    z-index:100;
-    background:rgba(255,255,255,.96);
-    border-bottom:1px solid var(--line);
-    box-shadow:0 8px 26px rgba(8,26,57,.06);
-  }
-
-  .header-inner{
-    max-width:1200px;
-    margin:auto;
-    min-height:76px;
-    padding:10px 22px;
-    display:flex;
-    align-items:center;
-    justify-content:space-between;
-    gap:24px;
-  }
-
-  .logo img{
-    width:92px;
-    height:auto;
-  }
-
-  .back{
-    display:inline-flex;
-    align-items:center;
-    justify-content:center;
-    padding:12px 18px;
-    border-radius:999px;
-    background:var(--brand);
-    color:#fff;
-    font-weight:800;
-    box-shadow:0 10px 24px rgba(8,26,57,.2);
-    transition:transform .25s ease, box-shadow .25s ease, background .25s ease;
-  }
-
-  .back:hover{
-    transform:translateY(-2px);
-    background:var(--brand-dark);
-    box-shadow:0 14px 28px rgba(8,26,57,.24);
-  }
-
-  .hero{
-    padding:42px 18px 28px;
-  }
-
-  .hero-wrap{
-    max-width:1200px;
-    margin:auto;
-    display:grid;
-    grid-template-columns:1.05fr .95fr;
-    gap:30px;
-    align-items:center;
-  }
-
-  .hero-text{
-    padding:12px 4px;
-  }
-
-  .badge{
-    display:inline-block;
-    margin-bottom:14px;
-    background:rgba(157,133,114,.12);
-    color:var(--brand-dark);
-    border:1px solid rgba(157,133,114,.22);
-    padding:8px 14px;
-    border-radius:999px;
-    font-weight:800;
-    font-size:14px;
-  }
-
-  h1{
-    color:var(--brand);
-    font-size:50px;
-    line-height:1.08;
-    margin-bottom:16px;
-  }
-
-  .hero-text p{
-    font-size:20px;
-    color:var(--muted);
-    max-width:660px;
-  }
-
-  .slider-card{
-    background:#fff;
-    border:1px solid var(--line);
-    border-radius:30px;
-    overflow:hidden;
-    box-shadow:0 22px 50px rgba(8,26,57,.15);
-  }
-
-  .slider{
-    position:relative;
-    height:430px;
-    overflow:hidden;
-    background:#eef0f3;
-  }
-
-  .slide{
-    position:absolute;
-    inset:0;
-    opacity:0;
-    transform:scale(1.015);
-    transition:opacity .45s ease, transform 1.2s ease;
-  }
-
-  .slide.active{
-    opacity:1;
-    transform:scale(1);
-    z-index:2;
-  }
-
-  .slide:not(.active){
-    pointer-events:none;
-  }
-
-  .slide img,
-  .slide video{
-    width:100%;
-    height:100%;
-    object-fit:cover;
-  }
-
-  .slide video{
-    display:block;
-    background:#101827;
-    cursor:pointer;
-  }
-
-  .video-slide.active{
-    z-index:3;
-  }
-
-  .thumbs{
-    display:grid;
-    grid-template-columns:repeat(5, minmax(0, 1fr));
-    gap:10px;
-    padding:14px;
-    background:#fff;
-    border-top:1px solid rgba(8,26,57,.08);
-  }
-
-  .thumb{
-    position:relative;
-    height:74px;
-    border:2px solid transparent;
-    border-radius:14px;
-    overflow:hidden;
-    background:#eef0f3;
-    cursor:pointer;
-    padding:0;
-    box-shadow:0 8px 18px rgba(8,26,57,.08);
-    transition:transform .2s ease, border-color .2s ease, box-shadow .2s ease;
-  }
-
-  .thumb img,
-  .thumb video{
-    width:100%;
-    height:100%;
-    object-fit:cover;
-    display:block;
-  }
-
-  .thumb.active{
-    border-color:var(--brand);
-    transform:translateY(-2px);
-    box-shadow:0 12px 24px rgba(8,26,57,.16);
-  }
-
-  .thumb-video::after{
-    content:"▶";
-    position:absolute;
-    inset:0;
-    display:grid;
-    place-items:center;
-    background:rgba(8,26,57,.34);
-    color:#fff;
-    font-size:28px;
-    font-weight:900;
-    text-shadow:0 3px 8px rgba(0,0,0,.4);
-  }
-
-  .content{
-    max-width:1040px;
-    margin:0 auto;
-    padding:20px 18px 48px;
-  }
-
-  .box{
-    background:linear-gradient(180deg,#fffdf9 0%,#f7f2e8 100%);
-    border:1px solid rgba(8,26,57,.12);
-    border-radius:30px;
-    box-shadow:var(--shadow);
-    padding:34px 28px;
-    margin-bottom:26px;
-  }
-
-  .box p{
-    font-size:18px;
-    margin-bottom:16px;
-    color:#4f5663;
-  }
-
-  .box p:last-child{margin-bottom:0}
-
-  .section-title{
-    text-align:center;
-    margin-bottom:22px;
-  }
-
-  .section-title h2{
-    color:var(--brand);
-    font-size:36px;
-    margin-bottom:8px;
-  }
-
-  .section-title p{
-    color:var(--muted);
-    font-size:18px;
-  }
-
-  .features-grid{
-    display:grid;
-    grid-template-columns:repeat(2, minmax(0, 1fr));
-    gap:18px;
-    margin-top:22px;
-  }
-
-  .feature-item{
-    background:#fff;
-    border:1px solid rgba(8,26,57,.1);
-    border-radius:20px;
-    padding:18px;
-    box-shadow:0 8px 18px rgba(8,26,57,.06);
-    color:#4f5663;
-    font-size:17px;
-  }
-
-  .feature-item strong{color:var(--brand)}
-
-  .package-grid{
-    display:grid;
-    grid-template-columns:repeat(2, minmax(0, 1fr));
-    gap:18px;
-    margin-top:22px;
-  }
-
-  .package-card{
-    background:#fff;
-    border:1px solid rgba(8,26,57,.1);
-    border-radius:22px;
-    padding:22px;
-    box-shadow:0 10px 22px rgba(8,26,57,.07);
-  }
-
-  .package-card h3{
-    color:var(--brand);
-    font-size:24px;
-    margin-bottom:12px;
-    line-height:1.2;
-  }
-
-  .package-card p{
-    margin:0 0 12px;
-    color:#4f5663;
-    font-size:16px;
-  }
-
-  .package-card ul{
-    margin:0;
-    padding-left:20px;
-    color:#4f5663;
-    font-size:16px;
-    line-height:1.75;
-  }
-
-  .package-card li{margin-bottom:5px}
-
-
-
-
-
-  /* Paketpreise */
-  .package-prices-box{
-    position:relative;
-    overflow:hidden;
-  }
-
-  .package-prices-box::before{
-    content:"";
-    position:absolute;
-    width:280px;
-    height:280px;
-    right:-125px;
-    top:-135px;
-    border-radius:50%;
-    background:radial-gradient(circle,rgba(157,133,114,.18),rgba(157,133,114,0) 70%);
-    pointer-events:none;
-  }
-
-  .package-price-grid{
-    position:relative;
-    display:grid;
-    grid-template-columns:repeat(2,minmax(0,1fr));
-    gap:18px;
-    margin-top:24px;
-  }
-
-  .package-price-card{
-    position:relative;
-    min-height:168px;
-    padding:24px;
-    display:flex;
-    flex-direction:column;
-    justify-content:space-between;
-    gap:18px;
-    border:1px solid rgba(8,26,57,.10);
-    border-radius:24px;
-    background:linear-gradient(180deg,#ffffff 0%,#fffdf9 100%);
-    box-shadow:0 10px 24px rgba(8,26,57,.07);
-    overflow:hidden;
-  }
-
-  .package-price-card::after{
-    content:"";
-    position:absolute;
-    width:100px;
-    height:100px;
-    right:-38px;
-    bottom:-42px;
-    border-radius:50%;
-    background:rgba(157,133,114,.09);
-    pointer-events:none;
-  }
-
-  .package-price-card h3{
-    position:relative;
-    z-index:1;
-    margin:0;
-    color:var(--brand);
-    font-size:23px;
-    line-height:1.2;
-  }
-
-  .package-price-bottom{
-    position:relative;
-    z-index:1;
-    display:flex;
-    align-items:flex-end;
-    justify-content:space-between;
-    gap:16px;
-    padding-top:14px;
-    border-top:1px solid rgba(8,26,57,.08);
-  }
-
-  .package-price-label{
-    color:var(--muted);
-    font-size:14px;
-    font-weight:800;
-    letter-spacing:.04em;
-    text-transform:uppercase;
-  }
-
-  .package-price-amount{
-    color:var(--brand);
-    font-family:Arial, Helvetica, sans-serif;
-    font-size:31px;
-    line-height:1;
-    font-weight:800;
-    font-variant-numeric:tabular-nums lining-nums;
-    font-feature-settings:"tnum" 1, "lnum" 1;
-    letter-spacing:.015em;
-    white-space:nowrap;
-  }
-
-  .package-price-footnote{
-    position:relative;
-    z-index:1;
-    margin-top:17px !important;
-    color:var(--muted) !important;
-    font-size:14px !important;
-    text-align:center;
-  }
-
-  @media (max-width: 760px){
-    .package-price-grid{grid-template-columns:1fr}
-    .package-price-card{min-height:148px}
-  }
-
-  @media (max-width: 520px){
-    .package-price-card{padding:20px;border-radius:19px}
-    .package-price-card h3{font-size:21px}
-    .package-price-amount{font-size:28px}
-    .package-price-bottom{align-items:center}
-  }
-
-
-  .cta{
-    text-align:center;
-  }
-
-  .cta a{
-    display:inline-flex;
-    align-items:center;
-    justify-content:center;
-    margin-top:8px;
-    padding:14px 24px;
-    border-radius:999px;
-    background:var(--brand);
-    color:#fff;
-    font-weight:800;
-    box-shadow:0 14px 30px rgba(8,26,57,.18);
-  }
-
-
-  /* Grundriss section */
-  .grundriss-image-wrap{
-    background:#fff;
-    border:1px solid rgba(8,26,57,.1);
-    border-radius:22px;
-    padding:14px;
-    box-shadow:0 10px 22px rgba(8,26,57,.07);
-    overflow:hidden;
-  }
-
-  .grundriss-image-wrap img{
-    width:100%;
-    height:auto;
-    border-radius:16px;
-    object-fit:contain;
-  }
-
-  @media (max-width: 640px){
-    .grundriss-image-wrap{padding:8px;border-radius:16px}
-    .grundriss-image-wrap img{border-radius:12px}
-  }
-
-  footer{
-    background:var(--brand);
-    color:rgba(255,255,255,.78);
-    padding:28px 18px;
-  }
-
-  .footer-inner{
-    max-width:1200px;
-    margin:auto;
-    text-align:center;
-    font-size:16px;
-  }
-
-  .reveal,
-  .reveal-left,
-  .reveal-right,
-  .reveal-zoom{
-    opacity:0;
-    transition:opacity .38s ease, transform .38s ease;
-    will-change:opacity, transform;
-  }
-
-  .reveal{transform:translateY(14px)}
-  .reveal-left{transform:translateX(-14px)}
-  .reveal-right{transform:translateX(14px)}
-  .reveal-zoom{transform:translateY(12px) scale(.985)}
-  .show{opacity:1;transform:none}
-
-  .delay-1{transition-delay:.04s}
-  .delay-2{transition-delay:.08s}
-  .delay-3{transition-delay:.12s}
-  .delay-4{transition-delay:.16s}
-
-  @media (max-width: 900px){
-    .hero-wrap{grid-template-columns:1fr}
-    h1{font-size:38px}
-    .slider{height:320px}
-    .thumb{height:66px}
-    .features-grid,.package-grid{grid-template-columns:1fr}
-    .header-inner{min-height:68px}
-    .logo img{width:80px}
-  }
-
-  @media (max-width: 640px){
-    .hero{padding-top:24px}
-    h1{font-size:31px}
-    .hero-text p,.box p,.section-title p{font-size:17px}
-    .slider{height:250px}
-    .box{padding:24px 18px}
-    .feature-item{font-size:16px}
-    .section-title h2{font-size:28px}
-    .header-inner{gap:12px}
-    .logo img{width:72px}
-    .back{padding:10px 14px;font-size:14px}
-  }
-
-  /* Mobile gallery fix */
-  .slider{
-    aspect-ratio: 16 / 10;
-    height: auto !important;
-    min-height: 360px;
-  }
-
-  .slide{
-    background:#eef0f3;
-  }
-
-  .slide img,
-  .slide video{
-    width:100%;
-    height:100%;
-    object-fit:contain;
-    background:#eef0f3;
-  }
-
-  .slide.active{
-    pointer-events:auto;
-  }
-
-  .thumbs{
-    display:grid;
-    grid-template-columns:repeat(var(--thumb-count, 4), minmax(0, 1fr));
-    gap:10px;
-    padding:12px;
-    background:#fff;
-    border-top:1px solid rgba(8,26,57,.08);
-  }
-
-  .thumb{
-    width:100%;
-    height:78px;
-    border-radius:14px;
-  }
-
-  .thumb img,
-  .thumb video{
-    width:100%;
-    height:100%;
-    object-fit:cover;
-  }
-
-  @media (max-width: 900px){
-    .slider{
-      min-height:0;
-      aspect-ratio: 4 / 3;
-    }
-
-    .thumbs{
-      grid-template-columns:repeat(var(--thumb-count, 4), 86px) !important;
-      overflow-x:auto;
-      justify-content:start;
-      gap:9px;
-      padding:10px;
-      -webkit-overflow-scrolling:touch;
-      scrollbar-width:thin;
-    }
-
-    .thumb{
-      height:64px !important;
-      flex:0 0 auto;
-    }
-  }
-
-  @media (max-width: 640px){
-    .slider{
-      aspect-ratio: 1 / 1;
-      border-radius:0;
-    }
-
-    .slider-card{
-      border-radius:22px;
-    }
-
-    .thumbs{
-      grid-template-columns:repeat(var(--thumb-count, 4), 78px) !important;
-      gap:8px;
-      padding:9px;
-    }
-
-    .thumb{
-      height:58px !important;
-      border-radius:12px;
-    }
-  }
-
-  @media (max-width: 420px){
-    .slider{
-      aspect-ratio: 4 / 5;
-    }
-
-    .thumbs{
-      grid-template-columns:repeat(var(--thumb-count, 4), 70px) !important;
-    }
-
-    .thumb{
-      height:54px !important;
-    }
-  }
-
-
-
-  /* Stable header / scroll bar fix */
-  html,
-  body{
-    width:100%;
-    max-width:100%;
-    overflow-x:hidden;
-  }
-
-  header{
-    width:100%;
-    left:0;
-    right:0;
-    transform:translateZ(0);
-    -webkit-transform:translateZ(0);
-    backface-visibility:hidden;
-    -webkit-backface-visibility:hidden;
-  }
-
-  .header-inner{
-    width:100%;
-    flex-wrap:nowrap;
-  }
-
-  .logo,
-  .back{
-    flex:0 0 auto;
-  }
-
-  .back{
-    white-space:nowrap;
-  }
-
-  header .reveal,
-  header .reveal-left,
-  header .reveal-right,
-  header .reveal-zoom{
-    opacity:1 !important;
-    transform:none !important;
-    transition:none !important;
-    will-change:auto !important;
-  }
-
-
-  /* Fixed header: stays visible while scrolling */
-  :root{
-    --fixed-header-height:76px;
-  }
-
-  body{
-    padding-top:var(--fixed-header-height);
-  }
-
-  header{
-    position:fixed !important;
-    top:0 !important;
-    left:0 !important;
-    right:0 !important;
-    width:100% !important;
-    z-index:9999 !important;
-  }
-
-  @media (max-width: 900px){
-    :root{
-      --fixed-header-height:68px;
-    }
-  }
-
-  /* Keep header/logo/back button always visible, not affected by scroll reveal animation */
-  header,
-  header .header-inner,
-  header .logo,
-  header .back{
-    opacity:1 !important;
-    transform:none !important;
-    visibility:visible !important;
-  }
-
-
-
-
-
-  /* Final price colors aligned with Eco 350 */
-  .package-price-card{
-    padding:0;
-    background:#fff;
-    border:1px solid rgba(8,26,57,.10);
-    box-shadow:0 10px 24px rgba(8,26,57,.07);
-  }
-
-  .package-price-card::after{
-    background:rgba(157,133,114,.10);
-  }
-
-  .package-price-card h3{
-    padding:18px 22px;
-    background:var(--brand);
-    color:#fff;
-    border-bottom:1px solid rgba(255,255,255,.08);
-  }
-
-  .package-price-bottom{
-    padding:20px 22px 22px;
-    border-top:0;
-    background:#fff;
-  }
-
-  .package-price-label{
-    color:var(--brand-dark);
-  }
-
-  .package-price-amount{
-    color:var(--brand);
-  }
-
-  @media (max-width:520px){
-    .package-price-card{padding:0}
-    .package-price-card h3{padding:16px 18px}
-    .package-price-bottom{padding:18px}
-  }
-</style>
-
-<style id="anker-language-switcher-styles">
-.anker-header-tools,.anker-model-header-actions{display:flex;align-items:center;justify-content:flex-end;gap:10px;min-width:0}
-.anker-language-switcher{position:relative;z-index:2147483000;font-family:Montserrat,Inter,Arial,sans-serif;flex:0 0 auto}
-.anker-language-button{min-width:88px;height:44px;padding:0 12px;display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid rgba(8,26,57,.16);border-radius:999px;background:rgba(255,255,255,.98);color:#081a39;box-shadow:0 10px 26px rgba(8,26,57,.10);cursor:pointer;transition:.2s ease}
-.anker-language-button:hover,.anker-language-button:focus-visible,.anker-language-switcher.is-open .anker-language-button{border-color:rgba(157,133,114,.72);box-shadow:0 12px 30px rgba(8,26,57,.16);transform:translateY(-1px);outline:none}
-.anker-language-flag{display:block;width:22px;height:22px;object-fit:cover;border-radius:50%;box-shadow:0 0 0 1px rgba(8,26,57,.12)}
-.anker-language-code{font-size:13px;font-weight:900;letter-spacing:.08em}
-.anker-language-chevron{font-size:16px;line-height:1;transition:transform .2s ease}
-.anker-language-switcher.is-open .anker-language-chevron{transform:rotate(180deg)}
-.anker-language-menu{position:absolute;top:calc(100% + 10px);right:0;width:218px;padding:8px;display:grid;gap:5px;border:1px solid rgba(8,26,57,.12);border-radius:18px;background:#fff;box-shadow:0 22px 55px rgba(8,26,57,.20);opacity:0;visibility:hidden;transform:translateY(-8px) scale(.98);transform-origin:top right;pointer-events:none;transition:.18s ease}
-.anker-language-switcher.is-open .anker-language-menu{opacity:1;visibility:visible;transform:translateY(0) scale(1);pointer-events:auto}
-.anker-language-option{width:100%;min-height:58px;padding:9px 11px;display:grid;grid-template-columns:34px 1fr 22px;gap:10px;align-items:center;border:0;border-radius:13px;background:transparent;color:#081a39;text-align:left;cursor:pointer;transition:.18s ease}
-.anker-language-option:hover,.anker-language-option:focus-visible{background:linear-gradient(90deg,rgba(8,26,57,.07),rgba(157,133,114,.12));transform:translateX(2px);outline:none}
-.anker-language-option.is-active{background:rgba(157,133,114,.13)}
-.anker-language-option .anker-language-flag{width:24px;height:24px}
-.anker-language-copy{display:grid;gap:2px}
-.anker-language-copy strong{font-size:14px;font-weight:900}
-.anker-language-copy small{color:#6b7280;font-size:11px;font-weight:800;letter-spacing:.08em}
-.anker-language-check{color:#9d8572;font-size:16px;font-weight:950;opacity:0}
-.anker-language-option.is-active .anker-language-check{opacity:1}
-@media(max-width:1080px){
-  header.site-header .anker-header-tools{position:absolute!important;right:72px!important;top:50%!important;transform:translateY(-50%)!important;z-index:2147483200!important}
-  header.site-header .anker-header-tools .nav-actions{display:none!important}
-  header.site-header .anker-language-button{width:42px;min-width:42px;height:42px;padding:0;gap:0}
-  header.site-header .anker-language-code,header.site-header .anker-language-chevron{display:none}
-  header.site-header .anker-language-menu{right:-8px}
-}
-@media(max-width:640px){
-  header.site-header .anker-header-tools{right:62px!important}
-  header.site-header .anker-language-button{width:38px;min-width:38px;height:38px}
-  header.site-header .anker-language-flag{width:20px;height:20px}
-  .anker-model-header-actions{gap:7px}
-  .anker-model-header-actions .anker-language-button{width:40px;min-width:40px;height:40px;padding:0;gap:0}
-  .anker-model-header-actions .anker-language-code,.anker-model-header-actions .anker-language-chevron{display:none}
-  .anker-model-header-actions .anker-language-menu{right:0;width:min(218px,calc(100vw - 24px))}
-}
-</style>
-<link href="model-site-bars.css" rel="stylesheet"/>
-<link href="new-400.css" rel="stylesheet"/>
-<link href="model-hero-caravan.css" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800;900&amp;family=Montserrat:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
-<link href="nav-scroll-layout.css" rel="stylesheet"/>
-</head>
-<body class="new400-page model-has-caravan-visual">
-<header class="model-site-header">
-<div class="header-inner">
-<a class="logo reveal-left" href="index.html#start" aria-label="ANKER Caravan – Startseite">
-<img class="model-header-logo" src="images/logo-icon.png" alt="ANKER Caravan Logo"/>
-<span class="model-brand-name"><strong>ANKER</strong><small>CARAVAN</small></span>
-</a>
-<nav aria-label="Hauptmenü" class="model-desktop-nav">
-<a href="index.html#start">STARTSEITE</a>
-<a href="index.html#produkte">WOHNWAGEN</a>
-<a href="index.html#beratung">SERVICE</a>
-<a href="index.html#team">TEAM</a>
-<a href="index.html#ueber-uns">ÜBER UNS</a>
-<a href="kontakt.html">KONTAKT</a>
-</nav>
-<div class="anker-model-header-actions"><div class="anker-language-switcher notranslate" id="ankerLanguageSwitcher" translate="no">
-<button aria-expanded="false" aria-haspopup="true" aria-label="Sprache ändern" class="anker-language-button" id="ankerLanguageButton" type="button">
-<img alt="Deutsch" class="anker-language-flag" id="ankerLanguageCurrentFlag" src="images/de.png"/>
-<span class="anker-language-code" id="ankerLanguageCode">DE</span>
-<span aria-hidden="true" class="anker-language-chevron">⌄</span>
-</button>
-<div aria-label="Sprache auswählen" class="anker-language-menu" id="ankerLanguageMenu" role="menu">
-<button class="anker-language-option" data-language="de" role="menuitem" type="button">
-<img alt="Deutsch" class="anker-language-flag" src="images/de.png"/>
-<span class="anker-language-copy"><strong>Deutsch</strong><small>DE</small></span>
-<span aria-hidden="true" class="anker-language-check">✓</span>
-</button>
-<button class="anker-language-option" data-language="en" role="menuitem" type="button">
-<img alt="English" class="anker-language-flag" src="images/gb.png"/>
-<span class="anker-language-copy"><strong>English</strong><small>EN</small></span>
-<span aria-hidden="true" class="anker-language-check">✓</span>
-</button>
-</div>
-</div><a class="back reveal-right" href="index.html#produkte">Zurück</a>
-<details class="model-mobile-menu">
-<summary aria-label="Hauptmenü">☰</summary>
-<nav aria-label="Hauptmenü" class="model-mobile-nav">
-<a href="index.html#start">STARTSEITE</a>
-<a href="index.html#produkte">WOHNWAGEN</a>
-<a href="index.html#beratung">SERVICE</a>
-<a href="index.html#team">TEAM</a>
-<a href="index.html#ueber-uns">ÜBER UNS</a>
-<a href="kontakt.html">KONTAKT</a>
-</nav>
-</details>
-</div>
-</div>
-</header>
-<main>
-<section class="hero">
-<div class="hero-wrap">
-<div class="hero-text reveal-left">
-<div class="badge">Zwei Schlafvarianten · Autark-Paket</div>
-<h1>Wohnwagen New 400</h1>
-<p>Der New 400 bietet auf 4,00 m Aufbaulänge zwei wählbare Schlafvarianten, eine umfangreiche Serienausstattung und Komfort für unabhängige Reisen.</p>
-<figure class="hero-caravan-visual"><img src="images/new-400.png" alt="Wohnwagen New 400, Seitenansicht" loading="eager" decoding="async"/></figure>
-</div>
-<div class="slider-card reveal-right">
-<div class="slider" id="new400Slider" aria-label="New 400 Bildergalerie">
-<div class="slide active"><img src="images/new-400-exterior-side.jpeg" alt="New 400, Seitenansicht vor dem ANKARAVAN Gebäude" fetchpriority="high"/></div>
-<div class="slide"><img src="images/new-400-exterior-angle.jpeg" alt="New 400, Ansicht von vorne und von der Seite" loading="lazy"/></div>
-<div class="slide"><img src="images/new-400-interior-seating.jpeg" alt="New 400, Sitzgruppe und Innenraum" loading="lazy"/></div>
-<div class="slide"><img src="images/new-400-interior-kitchen.jpeg" alt="New 400, Küche und Schlafbereich" loading="lazy"/></div>
-<div class="slide"><img src="images/new-400-interior-storage.jpeg" alt="New 400, Stauraum und Kühlschrank" loading="lazy"/></div>
-</div>
-<div class="thumbs" id="new400Thumbs" aria-label="New 400 Galerie Vorschau">
-<button class="thumb active" type="button" aria-label="Bild 1 anzeigen" aria-pressed="true"><img src="images/new-400-exterior-side.jpeg" alt="" loading="lazy"/></button>
-<button class="thumb" type="button" aria-label="Bild 2 anzeigen" aria-pressed="false"><img src="images/new-400-exterior-angle.jpeg" alt="" loading="lazy"/></button>
-<button class="thumb" type="button" aria-label="Bild 3 anzeigen" aria-pressed="false"><img src="images/new-400-interior-seating.jpeg" alt="" loading="lazy"/></button>
-<button class="thumb" type="button" aria-label="Bild 4 anzeigen" aria-pressed="false"><img src="images/new-400-interior-kitchen.jpeg" alt="" loading="lazy"/></button>
-<button class="thumb" type="button" aria-label="Bild 5 anzeigen" aria-pressed="false"><img src="images/new-400-interior-storage.jpeg" alt="" loading="lazy"/></button>
-</div>
-</div>
-</div>
-</section>
-<section class="content" aria-label="New 400 Modellinformationen">
-<div class="box reveal-zoom grundriss-section" id="grundriss">
-<div class="section-title"><h2>Grundriss</h2><p>Layout-Beispiel mit Stockbett</p></div>
-<div class="grundriss-image-wrap"><img src="images/new-400-layout.jpeg" alt="Grundriss des New 400 mit Sitzgruppe, Küche, Dusche und Stockbett" loading="lazy"/></div>
-</div>
-<div class="box reveal" id="technische-daten">
-<div class="section-title"><h2>Technische Daten</h2><p>Wohnwagen New 400</p></div>
-<div class="features-grid">
-<div class="feature-item"><strong>Länge:</strong> 4,00 m</div>
-<div class="feature-item"><strong>Länge mit Deichsel:</strong> 6,10 m</div>
-<div class="feature-item"><strong>Breite:</strong> 2,00 m</div>
-<div class="feature-item"><strong>Höhe:</strong> 2,45 m</div>
-<div class="feature-item"><strong>Stehhöhe:</strong> 1,90 m</div>
-<div class="feature-item"><strong>Technisch zulässiges Gesamtgewicht:</strong> 1.100–1.500 kg</div>
-</div>
-</div>
-<div class="box reveal-zoom" id="schlafvarianten">
-<div class="section-title"><h2>Schlafvarianten</h2><p>Wählen Sie den Grundriss, der zu Ihrer Reise passt.</p></div>
-<div class="option-grid">
-<div class="package-card"><h3>Option 1: Festbett</h3><ul>
-<li>Umbaubare Tisch-/Bettfläche: 110 × 194 cm</li>
-<li>Festes Bett: 140 × 194 cm</li>
-</ul></div>
-<div class="package-card"><h3>Option 2: Stockbett</h3><ul>
-<li>Umbaubare Sitzgruppe/Bettfläche: 155 × 194 cm</li>
-<li>Stockbetten: 65 × 195 cm</li>
-</ul></div>
-</div>
-</div>
-<div class="box reveal-zoom" id="serienausstattung">
-<div class="section-title"><h2>Umfangreiche Serienausstattung</h2><p>Der New 400 wird bereits ab Werk mit einer umfangreichen Grundausstattung geliefert.</p></div>
-<div class="package-grid equipment-grid">
-<div class="package-card"><h3>Energie &amp; Komfort</h3><ul>
-<li>2-kW-Diesel-Standheizung</li>
-<li>Autark-Paket: Solaranlage mit 150-Ah-Gelbatterie, MPPT-Laderegler und Wechselrichter bis 1.200 W (Lithium gegen Aufpreis)</li>
-<li>Außenkocher mit Gas oder Strom</li>
-<li>90-Liter-Kühlschrank, 12 V</li>
-<li>Markise</li>
-</ul></div>
-<div class="package-card"><h3>Außen &amp; Fahrwerk</h3><ul>
-<li>Alle Fenster mit Ausstellmechanismus, Fliegengittern und Verdunklungsrollos</li>
-<li>Front-Stauraumbox und Heckstoßfänger aus Fiberglas</li>
-<li>Gebremste AL-KO-Achsen</li>
-<li>AL-KO-Auflaufbremse</li>
-<li>AL-KO-Antischlingerkupplung</li>
-<li>Vier Stützfüße</li>
-</ul></div>
-<div class="package-card"><h3>Innenraum &amp; Küche</h3><ul>
-<li>Maßgefertigte Möbel in moderner Optik</li>
-<li>Innen- und Außenbeleuchtung</li>
-<li>220-Volt-Stromanschluss inklusive Kabel</li>
-<li>Chromspüle mit Wasserhahn</li>
-<li>Elektro-Doppel-Einbaukocher</li>
-<li>Teppiche, Läufer und Platzsets</li>
-</ul></div>
-<div class="package-card"><h3>Wasser &amp; Sanitär</h3><ul>
-<li>12-Volt-Wasserpumpe</li>
-<li>100-Liter-Frischwassertank mit Außenbefüllung</li>
-<li>Außendusche</li>
-<li>Waschbecken im Bad mit ausziehbarem Wasserhahn zum Duschen und Duschtasse mit Wasserablauf</li>
-<li>Mobile Campingtoilette (Kassettentoilette gegen Aufpreis)</li>
-</ul></div>
-</div>
-</div>
-<div class="box reveal" id="sicherheit">
-<div class="section-title"><h2>Sicherheit und Zulassung</h2></div>
-<ul class="safety-list">
-<li>TÜV-Abnahme und deutsche Fahrzeugpapiere</li>
-<li>Fertigung nach deutschen und europäischen Standards</li>
-<li>Zulassungsservice auf Wunsch möglich</li>
-</ul>
-</div>
-<div class="box cta reveal">
-<div class="section-title"><h2>Anfrage</h2><p>Bei Interesse können Sie uns direkt kontaktieren.</p></div>
-<a href="kontakt.html">Kontakt aufnehmen</a>
-</div>
-</section>
-</main>
-<footer class="index-style-footer">
-<div class="container">
-<div class="footer-grid">
-<div>
-<div class="logo" style="color:#fff; margin-bottom:12px;">
-<img alt="ANKER Caravan Logo" aria-hidden="true" class="logo-mark" decoding="async" loading="lazy" src="images/logo-mobile-before.png"/>
-<span class="logo-wordmark">
-<span class="logo-text">ANKER</span>
-<small class="logo-tagline">CARAVAN</small>
-</span>
-</div>
-<p>Wohnwagen, Caravan-Beratung und Service.</p>
-<p class="footer-contact">
-<a href="tel:+4915255935516">+49 1525 5935516</a>
-<span>Deutschland</span>
-</p>
-</div>
-<div>
-<h4>Wohnwagen</h4>
-<a href="index.html#produkte">Wohnwagen</a>
-<a href="index.html#produkte">Caravans</a>
-<a href="index.html#produkte">Auswahl</a>
-<a href="index.html#beratung">Beratung</a>
-</div>
-<div>
-<h4>Service</h4>
-<a href="index.html#vorteile">Vorteile</a>
-<a href="index.html#beratung">Beratung</a>
-<a href="index.html#ablauf">Ablauf</a>
-<a href="index.html#referenzen">Ideen</a>
-<a href="index.html#team">Team</a>
-<a href="index.html#ueber-uns">Über uns</a>
-<a href="kontakt.html">Kontakt</a>
-</div>
-<div>
-<h4>Rechtliches</h4>
-<a href="impressum.html">Impressum</a>
-<a href="datenschutz.html">Datenschutz</a>
-</div>
-</div>
-<p class="legal-note">© <span id="year"></span> ANKER Caravan. Alle Rechte vorbehalten.</p>
-<p class="developer-credit" style="margin:8px 0 0;text-align:center;font-size:11px;color:rgba(255,255,255,.38);">Entwickelt von <a href="https://waheb-site.de/" style="display:inline;margin:0;color:inherit;text-decoration:none;" title="Webdesign Deutschland | SEO &amp; moderne Websites | Waheb Site">Webdesign Deutschland | SEO &amp; moderne Websites.</a></p>
-</div>
-</footer>
-<script src="new-400.js" defer></script>
-
-<script id="gallery-lightbox-enhancement-script">
-(function(){
-  const sliderCard = document.querySelector('.slider-card');
-  if (!sliderCard) return;
-  const slider = sliderCard.querySelector('.slider');
-  const slides = Array.from(sliderCard.querySelectorAll('.slider .slide'));
-  if (!slider || !slides.length) return;
-
-  const expandSvg = `
-    <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <path d="M8 4H4v4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M16 4h4v4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M8 20H4v-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-      <path d="M16 20h4v-4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-    </svg>`;
-
-  const button = document.createElement('button');
-  button.type = 'button';
-  button.className = 'gallery-expand-button';
-  button.setAttribute('aria-label', 'Bilder groß anzeigen');
-  button.innerHTML = `<span class="gallery-expand-icon">${expandSvg}</span><span class="gallery-expand-label">Bilder groß anzeigen</span>`;
-  sliderCard.appendChild(button);
-
-  const lightbox = document.createElement('div');
-  lightbox.className = 'gallery-lightbox';
-  lightbox.setAttribute('role', 'dialog');
-  lightbox.setAttribute('aria-modal', 'true');
-  lightbox.setAttribute('aria-label', 'Bildergalerie vergrößert');
-  lightbox.innerHTML = `
-    <div class="gallery-lightbox__dialog">
-      <div class="gallery-lightbox__toolbar">
-        <div>
-          <div class="gallery-lightbox__title"></div>
-          <div class="gallery-lightbox__counter"></div>
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Wohnwagen New 400 – ANKER Caravan</title>
+    <meta
+      content="Wohnwagen New 400 mit zwei Schlafvarianten, Autark-Paket und umfangreicher Serienausstattung."
+      name="description"
+    />
+    <meta
+      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      name="robots"
+    />
+    <meta
+      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      name="googlebot"
+    />
+    <meta
+      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+      name="bingbot"
+    />
+    <link href="images/logo-icon.png" rel="icon" type="image/png" />
+    <link href="images/logo-icon.png" rel="shortcut icon" type="image/png" />
+    <link href="images/logo-icon.png" rel="apple-touch-icon" />
+    <meta content="de_DE" property="og:locale" />
+    <meta content="website" property="og:type" />
+    <meta content="ANKER Caravan" property="og:site_name" />
+    <meta content="Wohnwagen New 400 – ANKER Caravan" property="og:title" />
+    <meta
+      content="Wohnwagen New 400 mit zwei Schlafvarianten, Autark-Paket und umfangreicher Serienausstattung."
+      property="og:description"
+    />
+    <meta content="https://ankercaravanberlin.de/wohnwagen-new-400.html" property="og:url" />
+    <meta content="https://ankercaravanberlin.de/images/new-400-exterior-side.jpeg" property="og:image" />
+    <meta
+      content="https://ankercaravanberlin.de/images/new-400-exterior-side.jpeg"
+      property="og:image:secure_url"
+    />
+    <meta content="Wohnwagen New 400 von ANKER Caravan" property="og:image:alt" />
+    <meta content="summary_large_image" name="twitter:card" />
+    <meta content="Wohnwagen New 400 – ANKER Caravan" name="twitter:title" />
+    <meta
+      content="Wohnwagen New 400 mit zwei Schlafvarianten, Autark-Paket und umfangreicher Serienausstattung."
+      name="twitter:description"
+    />
+    <meta content="https://ankercaravanberlin.de/images/new-400-exterior-side.jpeg" name="twitter:image" />
+    <link href="https://ankercaravanberlin.de/wohnwagen-new-400.html" rel="canonical" />
+    <link href="assets/fonts.css" rel="stylesheet" />
+    <link href="assets/site.css" rel="stylesheet" />
+    <link href="assets/models.css" rel="stylesheet" />
+    <link href="assets/gallery.css" rel="stylesheet" />
+    <link href="assets/visuals.css" rel="stylesheet" />
+    <script defer="" src="assets/js/english.js"></script>
+    <script defer="" src="assets/js/site.js"></script>
+    <script defer="" src="assets/js/models.js"></script>
+  </head>
+  <body class="model new400-page model-has-caravan-visual new-400-page" data-page="wohnwagen-new-400">
+    <a class="skip" href="#start">Zum Inhalt</a>
+    <header class="site-header">
+      <div class="container nav">
+        <a aria-label="ANKER Caravan Startseite" class="logo" href="index.html#start">
+          <span aria-hidden="true" class="logo-round">
+            <img
+              alt="ANKER Caravan Logo"
+              data-logo-desktop="images/logo-mobile-before.png"
+              decoding="async"
+              fetchpriority="high"
+              id="siteHeaderLogoImage"
+              src="images/logo-mobile-before.png"
+            />
+          </span>
+          <span class="logo-wordmark">
+            <span class="logo-title">ANKER</span>
+            <span aria-hidden="true" class="logo-subline"
+              ><span></span><small class="logo-caravan">CARAVAN</small><span></span
+            ></span>
+          </span>
+        </a>
+        <nav aria-label="Hauptmenü" class="menu" id="menu">
+          <a href="index.html#start">STARTSEITE</a>
+          <a href="index.html#produkte">WOHNWAGEN</a>
+          <a href="index.html#beratung">SERVICE</a>
+          <a href="index.html#team">TEAM</a>
+          <a href="index.html#ueber-uns">ÜBER UNS</a>
+          <a href="kontakt.html">KONTAKT</a>
+        </nav>
+        <div class="header-tools">
+          <div class="nav-actions">
+            <a class="btn header-contact" href="index.html#produkte">Zurück</a>
+          </div>
+          <div class="language-switcher notranslate" id="languageSwitcher" translate="no">
+            <button
+              aria-controls="languageSwitcherMenu"
+              aria-expanded="false"
+              aria-label="DE – Sprache ändern"
+              class="language-switcher-button"
+              id="languageSwitcherButton"
+              type="button"
+            >
+              <img
+                alt="Deutsch"
+                class="language-current-flag"
+                height="22"
+                id="languageCurrentFlag"
+                src="images/de.png"
+                width="22"
+              />
+              <span class="language-current-code" id="languageCurrentCode">DE</span>
+              <span aria-hidden="true" class="language-switcher-chevron">⌄</span>
+            </button>
+            <div
+              aria-label="Sprache auswählen"
+              class="language-switcher-menu"
+              hidden=""
+              id="languageSwitcherMenu"
+              role="group"
+            >
+              <button class="language-option" data-language="de" type="button">
+                <img alt="Deutsch" class="language-option-flag" height="24" src="images/de.png" width="24" />
+                <span class="language-option-copy"><strong>Deutsch</strong><small>DE</small></span>
+                <span aria-hidden="true" class="language-option-check">✓</span>
+              </button>
+              <button class="language-option" data-language="en" type="button">
+                <img alt="English" class="language-option-flag" height="24" src="images/gb.png" width="24" />
+                <span class="language-option-copy"><strong>English</strong><small>EN</small></span>
+                <span aria-hidden="true" class="language-option-check">✓</span>
+              </button>
+            </div>
+          </div>
         </div>
-        <button type="button" class="gallery-lightbox__close" aria-label="Schließen">×</button>
+        <button
+          aria-controls="menu"
+          aria-expanded="false"
+          aria-label="Menü öffnen"
+          class="mobile-toggle"
+          id="mobileToggle"
+          type="button"
+        >
+          <span></span><span></span><span></span>
+        </button>
       </div>
-      <div class="gallery-lightbox__stage">
-        <button type="button" class="gallery-lightbox__nav gallery-lightbox__nav--prev" aria-label="Vorheriges Bild">‹</button>
-        <div class="gallery-lightbox__media"></div>
-        <button type="button" class="gallery-lightbox__nav gallery-lightbox__nav--next" aria-label="Nächstes Bild">›</button>
+    </header>
+    <main id="start" tabindex="-1">
+      <section class="hero">
+        <div class="hero-wrap">
+          <div class="hero-text reveal-left">
+            <div class="badge">Zwei Schlafvarianten · Autark-Paket</div>
+            <h1>Wohnwagen New 400</h1>
+            <p>
+              Der New 400 bietet auf 4,00 m Aufbaulänge zwei wählbare Schlafvarianten, eine umfangreiche
+              Serienausstattung und Komfort für unabhängige Reisen.
+            </p>
+            <figure class="hero-caravan-visual">
+              <img
+                alt="Wohnwagen New 400, Seitenansicht"
+                decoding="async"
+                loading="eager"
+                src="images/new-400.png"
+              />
+            </figure>
+          </div>
+          <div class="slider-card reveal-right">
+            <div aria-label="New 400 Bildergalerie" class="slider" id="new400Slider">
+              <div class="slide active">
+                <img
+                  alt="New 400, Seitenansicht vor dem ANKARAVAN Gebäude"
+                  fetchpriority="high"
+                  loading="eager"
+                  src="images/new-400-exterior-side.jpeg"
+                />
+              </div>
+              <div class="slide">
+                <img
+                  alt="New 400, Ansicht von vorne und von der Seite"
+                  loading="lazy"
+                  src="images/new-400-exterior-angle.jpeg"
+                />
+              </div>
+              <div class="slide">
+                <img
+                  alt="New 400, Sitzgruppe und Innenraum"
+                  loading="lazy"
+                  src="images/new-400-interior-seating.jpeg"
+                />
+              </div>
+              <div class="slide">
+                <img
+                  alt="New 400, Küche und Schlafbereich"
+                  loading="lazy"
+                  src="images/new-400-interior-kitchen.jpeg"
+                />
+              </div>
+              <div class="slide">
+                <img
+                  alt="New 400, Stauraum und Kühlschrank"
+                  loading="lazy"
+                  src="images/new-400-interior-storage.jpeg"
+                />
+              </div>
+            </div>
+            <div aria-label="New 400 Galerie Vorschau" class="thumbs" id="new400Thumbs">
+              <button aria-label="Bild 1 anzeigen" aria-pressed="true" class="thumb active" type="button">
+                <img alt="" loading="lazy" src="images/new-400-exterior-side.jpeg" />
+              </button>
+              <button aria-label="Bild 2 anzeigen" aria-pressed="false" class="thumb" type="button">
+                <img alt="" loading="lazy" src="images/new-400-exterior-angle.jpeg" />
+              </button>
+              <button aria-label="Bild 3 anzeigen" aria-pressed="false" class="thumb" type="button">
+                <img alt="" loading="lazy" src="images/new-400-interior-seating.jpeg" />
+              </button>
+              <button aria-label="Bild 4 anzeigen" aria-pressed="false" class="thumb" type="button">
+                <img alt="" loading="lazy" src="images/new-400-interior-kitchen.jpeg" />
+              </button>
+              <button aria-label="Bild 5 anzeigen" aria-pressed="false" class="thumb" type="button">
+                <img alt="" loading="lazy" src="images/new-400-interior-storage.jpeg" />
+              </button>
+            </div>
+            <button aria-label="Bilder groß anzeigen" class="gallery-expand-button" type="button">
+              <span class="gallery-expand-icon"
+                ><svg
+                  aria-hidden="true"
+                  fill="none"
+                  focusable="false"
+                  viewBox="0 0 24 24"
+                  xmlns="http://www.w3.org/2000/svg"
+                >
+                  <path
+                    d="M8 4H4v4"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                  ></path>
+                  <path
+                    d="M16 4h4v4"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                  ></path>
+                  <path
+                    d="M8 20H4v-4"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                  ></path>
+                  <path
+                    d="M16 20h4v-4"
+                    stroke="currentColor"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                  ></path></svg
+              ></span>
+            </button>
+          </div>
+        </div>
+      </section>
+      <section aria-label="New 400 Modellinformationen" class="content">
+        <div class="box reveal-zoom grundriss-section" id="grundriss">
+          <div class="section-title">
+            <h2>Grundriss</h2>
+            <p>Layout-Beispiel mit Stockbett</p>
+          </div>
+          <div class="grundriss-image-wrap">
+            <img
+              alt="Grundriss des New 400 mit Sitzgruppe, Küche, Dusche und Stockbett"
+              loading="lazy"
+              src="images/new-400-layout.jpeg"
+            />
+          </div>
+        </div>
+        <div class="box reveal" id="technische-daten">
+          <div class="section-title">
+            <h2>Technische Daten</h2>
+            <p>Wohnwagen New 400</p>
+          </div>
+          <div class="features-grid">
+            <div class="feature-item"><strong>Länge:</strong> 4,00 m</div>
+            <div class="feature-item"><strong>Länge mit Deichsel:</strong> 6,10 m</div>
+            <div class="feature-item"><strong>Breite:</strong> 2,00 m</div>
+            <div class="feature-item"><strong>Höhe:</strong> 2,45 m</div>
+            <div class="feature-item"><strong>Stehhöhe:</strong> 1,90 m</div>
+            <div class="feature-item"><strong>Technisch zulässiges Gesamtgewicht:</strong> 1.100–1.500 kg</div>
+          </div>
+        </div>
+        <div class="box reveal-zoom" id="schlafvarianten">
+          <div class="section-title">
+            <h2>Schlafvarianten</h2>
+            <p>Wählen Sie den Grundriss, der zu Ihrer Reise passt.</p>
+          </div>
+          <div class="option-grid">
+            <div class="package-card">
+              <h3>Option 1: Festbett</h3>
+              <ul>
+                <li>Umbaubare Tisch-/Bettfläche: 110 × 194 cm</li>
+                <li>Festes Bett: 140 × 194 cm</li>
+              </ul>
+            </div>
+            <div class="package-card">
+              <h3>Option 2: Stockbett</h3>
+              <ul>
+                <li>Umbaubare Sitzgruppe/Bettfläche: 155 × 194 cm</li>
+                <li>Stockbetten: 65 × 195 cm</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="box reveal-zoom" id="serienausstattung">
+          <div class="section-title">
+            <h2>Umfangreiche Serienausstattung</h2>
+            <p>Der New 400 wird bereits ab Werk mit einer umfangreichen Grundausstattung geliefert.</p>
+          </div>
+          <div class="package-grid equipment-grid">
+            <div class="package-card">
+              <h3>Energie &amp; Komfort</h3>
+              <ul>
+                <li>2-kW-Diesel-Standheizung</li>
+                <li>
+                  Autark-Paket: Solaranlage mit 150-Ah-Gelbatterie, MPPT-Laderegler und Wechselrichter bis 1.200
+                  W (Lithium gegen Aufpreis)
+                </li>
+                <li>Außenkocher mit Gas oder Strom</li>
+                <li>90-Liter-Kühlschrank, 12 V</li>
+                <li>Markise</li>
+              </ul>
+            </div>
+            <div class="package-card">
+              <h3>Außen &amp; Fahrwerk</h3>
+              <ul>
+                <li>Alle Fenster mit Ausstellmechanismus, Fliegengittern und Verdunklungsrollos</li>
+                <li>Front-Stauraumbox und Heckstoßfänger aus Fiberglas</li>
+                <li>Gebremste AL-KO-Achsen</li>
+                <li>AL-KO-Auflaufbremse</li>
+                <li>AL-KO-Antischlingerkupplung</li>
+                <li>Vier Stützfüße</li>
+              </ul>
+            </div>
+            <div class="package-card">
+              <h3>Innenraum &amp; Küche</h3>
+              <ul>
+                <li>Maßgefertigte Möbel in moderner Optik</li>
+                <li>Innen- und Außenbeleuchtung</li>
+                <li>220-Volt-Stromanschluss inklusive Kabel</li>
+                <li>Chromspüle mit Wasserhahn</li>
+                <li>Elektro-Doppel-Einbaukocher</li>
+                <li>Teppiche, Läufer und Platzsets</li>
+              </ul>
+            </div>
+            <div class="package-card">
+              <h3>Wasser &amp; Sanitär</h3>
+              <ul>
+                <li>12-Volt-Wasserpumpe</li>
+                <li>100-Liter-Frischwassertank mit Außenbefüllung</li>
+                <li>Außendusche</li>
+                <li>
+                  Waschbecken im Bad mit ausziehbarem Wasserhahn zum Duschen und Duschtasse mit Wasserablauf
+                </li>
+                <li>Mobile Campingtoilette (Kassettentoilette gegen Aufpreis)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="box reveal" id="sicherheit">
+          <div class="section-title"><h2>Sicherheit und Zulassung</h2></div>
+          <ul class="safety-list">
+            <li>TÜV-Abnahme und deutsche Fahrzeugpapiere</li>
+            <li>Fertigung nach deutschen und europäischen Standards</li>
+            <li>Zulassungsservice auf Wunsch möglich</li>
+          </ul>
+        </div>
+        <div class="box cta reveal">
+          <div class="section-title">
+            <h2>Anfrage</h2>
+            <p>Bei Interesse können Sie uns direkt kontaktieren.</p>
+          </div>
+          <a href="kontakt.html?modell=New%20400#inquiryForm">Kontakt aufnehmen</a>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <div class="logo" translate="no">
+              <img
+                alt="ANKER Caravan Logo"
+                aria-hidden="true"
+                class="logo-mark"
+                decoding="async"
+                loading="lazy"
+                src="images/logo-mobile-before.png"
+              />
+              <span class="logo-wordmark">
+                <span class="logo-text">ANKER</span>
+                <small class="logo-tagline">CARAVAN</small>
+              </span>
+            </div>
+            <p>Wohnwagen, Caravan-Beratung und Service.</p>
+            <p class="footer-contact">
+              <a href="tel:+4915255935516">+49 1525 5935516</a>
+              <span>Deutschland</span>
+            </p>
+          </div>
+          <div>
+            <h4>Wohnwagen</h4>
+            <a href="wohnwagen-micro-240.html">Micro 240</a>
+            <a href="wohnwagen-mini-270.html">Mini 270</a>
+            <a href="wohnwagen-eco-350.html">Eco 350</a>
+            <a href="wohnwagen-new-400.html">New 400</a>
+          </div>
+          <div>
+            <h4>Service</h4>
+            <a href="index.html#vorteile">Vorteile</a>
+            <a href="index.html#beratung">Beratung</a>
+            <a href="index.html#ablauf">Ablauf</a>
+            <a href="index.html#referenzen">Ideen</a>
+            <a href="index.html#team">Team</a>
+            <a href="index.html#ueber-uns">Über uns</a>
+            <a href="kontakt.html">Kontakt</a>
+          </div>
+          <div>
+            <h4>Rechtliches</h4>
+            <a href="impressum.html">Impressum</a>
+            <a href="datenschutz.html">Datenschutz</a>
+          </div>
+        </div>
+        <p class="legal-note">© <span id="year"></span> ANKER Caravan. Alle Rechte vorbehalten.</p>
+        <p class="developer-credit">
+          Entwickelt von
+          <a
+            href="https://waheb-site.de/"
+            title="Webdesign Deutschland | SEO &amp; moderne Websites | Waheb Site"
+            >Webdesign Deutschland | SEO &amp; moderne Websites.</a
+          >
+        </p>
       </div>
-      <div class="gallery-lightbox__thumbs"></div>
-    </div>
-  `;
-  document.body.appendChild(lightbox);
-
-  const mediaWrap = lightbox.querySelector('.gallery-lightbox__media');
-  const titleEl = lightbox.querySelector('.gallery-lightbox__title');
-  const counterEl = lightbox.querySelector('.gallery-lightbox__counter');
-  const thumbsWrap = lightbox.querySelector('.gallery-lightbox__thumbs');
-  const closeBtn = lightbox.querySelector('.gallery-lightbox__close');
-  const prevBtn = lightbox.querySelector('.gallery-lightbox__nav--prev');
-  const nextBtn = lightbox.querySelector('.gallery-lightbox__nav--next');
-  let currentIndex = 0;
-
-  const getActiveIndex = () => {
-    const active = slides.findIndex(slide => slide.classList.contains('active'));
-    return active >= 0 ? active : 0;
-  };
-
-  const getSlideLabel = (slide, index) => {
-    const img = slide.querySelector('img');
-    const video = slide.querySelector('video');
-    return img?.alt || video?.getAttribute('aria-label') || `Bild ${index + 1}`;
-  };
-
-  const renderMedia = (index) => {
-    currentIndex = (index + slides.length) % slides.length;
-    const slide = slides[currentIndex];
-    const img = slide.querySelector('img');
-    const video = slide.querySelector('video');
-    mediaWrap.innerHTML = '';
-
-    let node;
-    if (video) {
-      node = video.cloneNode(true);
-      node.controls = true;
-      node.autoplay = false;
-      node.muted = false;
-      node.playsInline = true;
-    } else if (img) {
-      node = img.cloneNode(true);
-      node.loading = 'eager';
-      node.decoding = 'async';
-    }
-
-    if (node) mediaWrap.appendChild(node);
-    titleEl.textContent = getSlideLabel(slide, currentIndex);
-    counterEl.textContent = `${currentIndex + 1} / ${slides.length}`;
-
-    thumbsWrap.querySelectorAll('.gallery-lightbox__thumb').forEach((thumb, thumbIndex) => {
-      thumb.classList.toggle('is-active', thumbIndex === currentIndex);
-      thumb.setAttribute('aria-current', thumbIndex === currentIndex ? 'true' : 'false');
-    });
-  };
-
-  slides.forEach((slide, index) => {
-    const thumbButton = document.createElement('button');
-    thumbButton.type = 'button';
-    thumbButton.className = 'gallery-lightbox__thumb';
-    thumbButton.setAttribute('aria-label', `Bild ${index + 1} anzeigen`);
-    const img = slide.querySelector('img');
-    const video = slide.querySelector('video');
-    if (img) {
-      const preview = img.cloneNode(true);
-      preview.alt = '';
-      preview.loading = 'lazy';
-      thumbButton.appendChild(preview);
-    } else if (video) {
-      const preview = video.cloneNode(true);
-      preview.muted = true;
-      preview.controls = false;
-      preview.preload = 'metadata';
-      thumbButton.appendChild(preview);
-    }
-    thumbButton.addEventListener('click', () => renderMedia(index));
-    thumbsWrap.appendChild(thumbButton);
-  });
-
-  const openLightbox = (index = getActiveIndex()) => {
-    renderMedia(index);
-    lightbox.classList.add('is-open');
-    document.body.classList.add('gallery-lightbox-open');
-  };
-
-  const closeLightbox = () => {
-    lightbox.classList.remove('is-open');
-    document.body.classList.remove('gallery-lightbox-open');
-    mediaWrap.querySelectorAll('video').forEach(video => video.pause());
-  };
-
-  button.addEventListener('click', () => openLightbox(getActiveIndex()));
-  slides.forEach((slide, index) => {
-    const image = slide.querySelector('img');
-    const video = slide.querySelector('video');
-    if (image) image.addEventListener('click', () => openLightbox(index));
-    if (video) video.addEventListener('dblclick', () => openLightbox(index));
-  });
-
-  prevBtn.addEventListener('click', () => renderMedia(currentIndex - 1));
-  nextBtn.addEventListener('click', () => renderMedia(currentIndex + 1));
-  closeBtn.addEventListener('click', closeLightbox);
-  lightbox.addEventListener('click', event => {
-    if (event.target === lightbox) closeLightbox();
-  });
-
-  document.addEventListener('keydown', event => {
-    if (!lightbox.classList.contains('is-open')) return;
-    if (event.key === 'Escape') closeLightbox();
-    if (event.key === 'ArrowLeft') renderMedia(currentIndex - 1);
-    if (event.key === 'ArrowRight') renderMedia(currentIndex + 1);
-  });
-})();
-</script>
-
-</body>
+    </footer>
+    <dialog aria-label="Bildergalerie vergrößert" class="gallery-lightbox" id="gallery">
+      <div class="gallery-lightbox__dialog">
+        <div class="gallery-lightbox__toolbar">
+          <div>
+            <div class="gallery-lightbox__title"></div>
+            <div class="gallery-lightbox__counter"></div>
+          </div>
+          <button aria-label="Schließen" class="gallery-lightbox__close" type="button">×</button>
+        </div>
+        <div class="gallery-lightbox__stage">
+          <button
+            aria-label="Vorheriges Bild"
+            class="gallery-lightbox__nav gallery-lightbox__nav--prev"
+            type="button"
+          >
+            ‹
+          </button>
+          <div class="gallery-lightbox__media"></div>
+          <button
+            aria-label="Nächstes Bild"
+            class="gallery-lightbox__nav gallery-lightbox__nav--next"
+            type="button"
+          >
+            ›
+          </button>
+        </div>
+        <div class="gallery-lightbox__thumbs"></div>
+      </div>
+    </dialog>
+  </body>
 </html>
