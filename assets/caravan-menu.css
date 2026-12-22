@@ -1,0 +1,207 @@
+@import url("tow-right.css?v=5.9");
+
+/* The header is the containing block, so the flyout stays inside the viewport. */
+@media (min-width: 1221px) {
+  .menu.has-caravans {
+    align-self: stretch;
+  }
+  .caravan-nav {
+    display: flex;
+    align-items: center;
+    align-self: stretch;
+    margin-right: -6px;
+  }
+  .caravan-toggle {
+    display: grid;
+    place-items: center;
+    width: 23px;
+    height: 42px;
+    color: var(--navy);
+  }
+  .caravan-nav svg {
+    display: block;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.8;
+    stroke-linejoin: round;
+    stroke-linecap: round;
+    width: 18px;
+    height: 18px;
+  }
+  .caravan-toggle svg {
+    width: 14px;
+    height: 14px;
+    stroke-width: 2.2;
+    transition: transform .18s ease;
+  }
+  .caravan-nav.is-open .caravan-toggle svg { transform: rotate(180deg); }
+  .caravan-nav.is-open > a,
+  .caravan-nav.is-open .caravan-toggle { color: #76563f; }
+  .caravan-nav.is-open > a::after { transform: scaleX(1); }
+  #caravan-flyout {
+    position: absolute;
+    top: 100%;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 3;
+    width: min(974px, 100vw - 64px);
+    padding-top: 9px;
+    color: var(--navy);
+    text-align: left;
+  }
+  .caravan-sheet {
+    border: 1px solid #142b431a;
+    border-radius: 22px;
+    overflow: auto;
+    max-height: calc(100dvh - var(--header-height) - 25px);
+    overscroll-behavior: contain;
+    background: white;
+    box-shadow: 0 24px 64px #010f2b40, 0 5px 15px #010f2b1f;
+  }
+  .is-scrolled .caravan-sheet { max-height: calc(100dvh - var(--bar-height) - 25px); }
+  .caravan-columns {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    padding: 20px 20px 17px;
+  }
+  .caravan-column { position: relative; }
+  .caravan-column + .caravan-column::before {
+    content: "";
+    position: absolute;
+    inset: 118px auto 6px -10px;
+    width: 1px;
+    background: #e7e9ed;
+  }
+  .menu #caravan-flyout a {
+    display: flex;
+    align-items: center;
+    font-size: .94rem;
+    letter-spacing: -.012em;
+    font-weight: 600;
+    line-height: 1.32;
+    white-space: normal;
+    text-decoration: none;
+    transition: background .16s ease, color .16s ease;
+  }
+  .menu #caravan-flyout a::after { content: none; }
+  .menu #caravan-flyout a:focus-visible { outline-offset: -3px; }
+  #caravan-flyout .caravan-brand {
+    min-height: 106px;
+    isolation: isolate;
+    position: relative;
+    overflow: hidden;
+    border-radius: 14px;
+    padding: 15px 12px 15px 17px;
+    color: white;
+    background:
+      linear-gradient(90deg, #071b39 0%, #0c2646eb 26%, #142f5063 66%, #192e4d14),
+      url("../images/hero-1.jpg") left 72% / 268% auto no-repeat #183451;
+  }
+  #caravan-flyout .caravan-brand span { z-index: 1; }
+  #caravan-flyout .caravan-brand strong {
+    display: block;
+    letter-spacing: .012em;
+    font-size: 1.0625rem;
+    font-weight: 800;
+  }
+  #caravan-flyout .caravan-brand small {
+    display: block;
+    font-size: .8125rem;
+    letter-spacing: .015em;
+    color: #ffda8b;
+    margin-top: 4px;
+    font-weight: 650;
+  }
+  .caravan-preview {
+    display: grid;
+    grid-template: 100% / 100%;
+    place-items: end center;
+    width: 46%;
+    height: 82%;
+    position: absolute;
+    right: 3%;
+    bottom: 10%;
+    filter: drop-shadow(0 3px 4px #04122675);
+    transition: transform .2s ease;
+  }
+  .caravan-preview picture,
+  .caravan-preview img {
+    width: 100%;
+    height: 100%;
+    object-position: center bottom;
+    object-fit: contain;
+  }
+  .caravan-preview .tow-right {
+    height: auto;
+    max-width: calc(100cqh * var(--ratio));
+    margin: 0;
+    filter: none;
+  }
+  /* Match the four ANKARAVAN thumbnails by visible width, keeping the tyres aligned. */
+  .caravan-preview img { transform-origin: center bottom; }
+  .caravan-preview img[data-shown="new-400"] {
+    transform: translate(-2px, -2px) scale(1.16);
+  }
+  .caravan-preview img[data-shown="eco-350"] { transform: scale(.97); }
+  .caravan-preview img[data-shown="mini-270"] { transform: scale(.92); }
+  .caravan-preview img[data-shown="micro-240"] { transform: scale(.81); }
+  .caravan-brand:is(:hover, :focus-visible) .caravan-preview { transform: translateY(-2px); }
+  .caravan-column ul {
+    list-style: none;
+    margin: 8px 0 0;
+    padding: 0;
+  }
+  #caravan-flyout [data-vehicle] {
+    min-height: 39px;
+    padding: 9px 16px;
+    border-radius: 9px;
+    color: #152c4b;
+    gap: 10px;
+  }
+  #caravan-flyout [data-vehicle][aria-current="page"] {
+    background: #eff3f8;
+    color: #0b3158;
+    font-weight: 750;
+  }
+  #caravan-flyout [data-vehicle]:is(:focus-visible, :hover) {
+    background: #fbf1df;
+    color: #6a4523;
+  }
+  .caravan-actions {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #e6e9ef;
+    background: #f5f7fa;
+    padding: 6px 26px;
+  }
+  .menu #caravan-flyout .caravan-actions a {
+    gap: 10px;
+    padding: 12px 10px;
+    border-radius: 8px;
+    font-size: .875rem;
+    font-weight: 700;
+    color: #112d50;
+  }
+  .menu #caravan-flyout .caravan-actions a:is(:hover, :focus-visible) {
+    color: #76563f;
+    background: #fff;
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    .caravan-sheet { animation: caravan-enter .18s ease-out both; }
+    @keyframes caravan-enter {
+      from { opacity: 0; transform: translateY(-6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  }
+  @media (max-height: 650px) {
+    .caravan-columns { padding-block: 12px 8px; }
+    #caravan-flyout .caravan-brand { min-height: 82px; }
+    .caravan-preview img[data-shown="new-400"] {
+      transform: translateY(-2px) scale(1.32);
+    }
+    #caravan-flyout [data-vehicle] { min-height: 33px; padding-block: 6px; }
+    .caravan-column + .caravan-column::before { top: 96px; }
+  }
+}

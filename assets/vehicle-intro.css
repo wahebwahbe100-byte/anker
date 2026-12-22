@@ -1,0 +1,172 @@
+/* Shared opening for the thirteen caravan detail pages. */
+body.model .hero {
+  padding: clamp(24px, 3.2vw, 48px) 0 28px;
+}
+body.luxon-page main {
+  padding-top: clamp(24px, 3.2vw, 48px);
+}
+body.model .vehicle-intro {
+  display: grid;
+  width: min(1230px, 100% - clamp(40px, 8vw, 112px));
+  max-width: none;
+  margin-inline: auto;
+  grid-template-areas: "description gallery";
+  grid-template-columns: minmax(0, .91fr) minmax(0, 1.09fr);
+  grid-template-rows: auto;
+  gap: clamp(30px, 4.5vw, 68px);
+  align-items: center;
+}
+.vehicle-intro .vehicle-copy {
+  grid-area: description;
+  min-width: 0;
+  padding: 0;
+}
+.vehicle-intro .slider-card {
+  grid-area: gallery;
+  width: 100%;
+  min-width: 0;
+  border-radius: 24px;
+  align-self: center;
+}
+.vehicle-image {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: clamp(210px, 21vw, 284px);
+  margin: clamp(20px, 2vw, 30px) 0;
+}
+.vehicle-image img {
+  display: block;
+  width: 96%;
+  height: inherit;
+  object-fit: contain;
+  object-position: center bottom;
+  filter: drop-shadow(0 7px 7px #091a391c);
+}
+.luxon-page .vehicle-image {
+  height: clamp(188px, min(18.4vw, 30vh), 258px);
+  margin-block: clamp(18px, 1.6vw, 24px);
+}
+.vehicle-copy .badge,
+.vehicle-copy .model-edition {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 2px 11px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #806047;
+  font: 730 clamp(11px, .9vw, 13px)/1.5 Montserrat, Arial, sans-serif;
+  letter-spacing: .095em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+body.model .vehicle-intro h1 {
+  font: 700 clamp(36px, 3.5vw, 50px)/1.09 Georgia, "Times New Roman", serif;
+  letter-spacing: -.036em;
+  margin: 0;
+  color: #081a39;
+  text-wrap: balance;
+}
+body.model .vehicle-intro h1 span {
+  display: inline-block;
+  margin: 0;
+  font-size: .79em;
+  white-space: nowrap;
+}
+.vehicle-copy .model-overview {
+  padding: 0;
+}
+body.model .vehicle-copy p {
+  margin: 0;
+  max-width: 54ch;
+  font: 400 clamp(16px, 1.3vw, 18px)/1.62 Inter, Arial, sans-serif;
+  letter-spacing: -.01em;
+  color: #465166;
+  text-wrap: pretty;
+}
+.vehicle-copy .model-price {
+  margin-top: 18px;
+  padding-top: 14px;
+}
+.vehicle-copy .model-price > div {
+  margin-top: 2px;
+}
+.vehicle-copy .model-actions {
+  margin-top: 18px;
+}
+@media (min-width: 921px) and (max-width: 1100px) {
+  body.model .vehicle-intro {
+    column-gap: 28px;
+    grid-template-columns: minmax(0, .96fr) minmax(0, 1.04fr);
+  }
+  .vehicle-copy .model-actions {
+    gap: 12px;
+  }
+}
+@media (max-width: 920px) {
+  body.model .vehicle-intro {
+    width: min(690px, 100% - 40px);
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "description" "gallery";
+    gap: 24px;
+  }
+  body.model .vehicle-image {
+    height: clamp(160px, 49vw, 270px);
+    margin-block: 20px;
+  }
+  body.model .vehicle-intro h1 {
+    font-size: clamp(27px, 7.45vw, 42px);
+  }
+  body.model .vehicle-copy p { max-width: none; }
+}
+@media (max-width: 600px) {
+  body.model .vehicle-intro {
+    width: calc(100% - 32px);
+    gap: 20px;
+  }
+  .vehicle-intro .slider-card { border-radius: 18px; }
+  .vehicle-copy .badge, .vehicle-copy .model-edition {
+    margin-bottom: 6px;
+    gap: 2px 8px;
+    letter-spacing: .065em;
+  }
+  body.model .vehicle-copy p { line-height: 1.55; }
+  .vehicle-copy .model-price { margin-top: 15px; padding-top: 12px; }
+  .vehicle-copy .model-actions { margin-top: 14px; }
+}
+/* The upper 30% of the New 400 source is transparent. */
+body.new400-page .vehicle-image {
+  height: auto;
+  width: min(100%, 532px);
+  margin-inline: auto;
+}
+body.new400-page .vehicle-image img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 2 / 1;
+  object-fit: cover;
+  object-position: center bottom;
+}
+
+/* Reserve the vehicle's normal space during its entrance. */
+.vehicle-intro .vehicle-image {
+  position: relative;
+}
+.vehicle-rim {
+  position: absolute;
+  pointer-events: none;
+  border-radius: 50%;
+  mask-image: radial-gradient(closest-side, #000 87%, transparent 100%);
+}
+@media screen and (scripting: enabled) and (prefers-reduced-motion: no-preference) {
+  /* Restore the static photo automatically even if the script fails to load. */
+  .vehicle-intro .vehicle-image:not(.vehicle-ready) {
+    animation: wait-for-vehicle 0s 1800ms backwards;
+  }
+  @keyframes wait-for-vehicle {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+}

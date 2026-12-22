@@ -325,8 +325,28 @@
   object-position: bottom;
   margin-bottom: var(--ground, 2%);
 }
+/* Keep the ANKARAVAN wheels on the same line despite different PNG margins. */
+#models-ankaravan .sortiment-product-image img {
+  transform-origin: center bottom;
+  transform: translateX(var(--caravan-offset, 0%)) scale(var(--caravan-scale, 1));
+}
+.sortiment-product-card[data-model="micro-240"] {
+  --caravan-scale: .86;
+}
+.sortiment-product-card[data-model="mini-270"] {
+  --caravan-scale: .92;
+}
+.sortiment-product-card[data-model="eco-350"] {
+  --caravan-scale: 1.065;
+}
 .sortiment-product-card[data-model="new-400"] {
-  --ground: 0%;
+  --caravan-scale: 1.11;
+  --caravan-offset: -1%;
+}
+@media (min-width: 981px) {
+  .sortiment-product-card[data-model="mini-270"] { --ground: 2.4%; }
+  .sortiment-product-card[data-model="eco-350"] { --ground: 2.35%; }
+  .sortiment-product-card[data-model="new-400"] { --ground: 4.4%; }
 }
 .sortiment-product-body {
   min-height: 286px;
@@ -383,6 +403,13 @@
   .sortiment-product-image img {
     height: 94%;
     margin-bottom: 0;
+  }
+  /* The single-column tablet layout fits each PNG by height instead of width. */
+  .sortiment-product-card[data-model="mini-270"] { --caravan-scale: .95; }
+  .sortiment-product-card[data-model="eco-350"] { --caravan-scale: 1.02; }
+  .sortiment-product-card[data-model="new-400"] { --caravan-scale: 1.24; }
+  .sortiment-product-card[data-model="new-400"] .sortiment-product-image img {
+    margin-bottom: 10px;
   }
   .sortiment-product-body {
     padding: 30px;
@@ -811,7 +838,7 @@
     top: 0;
     width: 100vw;
     aspect-ratio: 941/1672;
-    transform: translate(-50%, -52%);
+    transform: translate(-50%, -39%);
     background:
       linear-gradient(#081a39, #081a3999 25%, #081a391f 52%, #081a3921 70%, #081a3957 89%, #081a39),
       url("../images/berlin-messe-mobile.webp") center/cover no-repeat;
@@ -833,12 +860,22 @@
     --frame: 1.18;
     --ground: 5%;
   }
+  #models-ankaravan .sortiment-product-card[data-model="micro-240"]:first-child {
+    --ground: 2.85%;
+  }
   .sortiment-product-card:nth-child(3) {
     --frame: 1.48;
     --sky: #36566f;
     --light: #d3e4ed;
   }
-  .sortiment-product-card[data-model="new-400"] {
+  /* The first card uses the fairground backdrop. Keep each subsequent model in its frame. */
+  .sortiment-product-card[data-model="eco-350"]:not(:first-child) {
+    --frame: 1.48;
+  }
+  .sortiment-product-card[data-model="mini-270"]:not(:first-child) {
+    --frame: 1.26;
+  }
+  .sortiment-product-card[data-model="new-400"]:not(:first-child) {
     --frame: 1.55;
     --ground: 7.5%;
     --sky: #263f64;
