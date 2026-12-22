@@ -49,13 +49,17 @@
     <link href="assets/fonts.css" rel="stylesheet" />
     <link href="assets/site.css" rel="stylesheet" />
     <link href="assets/models.css" rel="stylesheet" />
-    <link href="assets/gallery.css" rel="stylesheet" />
     <link href="assets/visuals.css" rel="stylesheet" />
+    <script defer src="assets/js/vehicle-intro.js?v=5.8"></script>
     <script defer="" src="assets/js/english.js"></script>
     <script defer="" src="assets/js/site.js"></script>
-    <script defer="" src="assets/js/models.js"></script>
+    <link href="assets/caravan-menu.css" rel="stylesheet" media="(min-width: 1221px)" />
+    <script defer="" src="assets/js/caravan-menu.js"></script>
+    <script defer="" src="assets/js/models.js?v=6.0"></script>
+    <link href="assets/vehicle-intro.css?v=5.6" rel="stylesheet" />
+    <link href="assets/gallery.css?v=6.0" rel="stylesheet" />
   </head>
-  <body class="model new400-page model-has-caravan-visual new-400-page" data-page="wohnwagen-new-400">
+  <body class="model new400-page new-400-page" data-page="wohnwagen-new-400">
     <a class="skip" href="#start">Zum Inhalt</a>
     <header class="site-header">
       <div class="container nav">
@@ -80,8 +84,8 @@
         <nav aria-label="Hauptmenü" class="menu" id="menu">
           <a href="index.html#start">STARTSEITE</a>
           <a href="index.html#produkte">WOHNWAGEN</a>
-          <a href="index.html#beratung">SERVICE</a>
           <a href="index.html#team">TEAM</a>
+          <a href="index.html#beratung">SERVICE</a>
           <a href="index.html#ueber-uns">ÜBER UNS</a>
           <a href="kontakt.html">KONTAKT</a>
         </nav>
@@ -143,61 +147,66 @@
     </header>
     <main id="start" tabindex="-1">
       <section class="hero">
-        <div class="hero-wrap">
-          <div class="hero-text reveal-left">
+        <div class="hero-wrap vehicle-intro">
+          <div class="hero-text reveal-left vehicle-copy">
             <div class="badge">Zwei Schlafvarianten · Autark-Paket</div>
             <h1>Wohnwagen New 400</h1>
+            <figure class="vehicle-image">
+              <img src="images/new-400.png" alt="Wohnwagen New 400, Seitenansicht" width="1536" height="1024"
+                loading="eager" decoding="async" fetchpriority="high" />
+            </figure>
             <p>
               Der New 400 bietet auf 4,00 m Aufbaulänge zwei wählbare Schlafvarianten, eine umfangreiche
               Serienausstattung und Komfort für unabhängige Reisen.
             </p>
-            <figure class="hero-caravan-visual">
-              <img
-                alt="Wohnwagen New 400, Seitenansicht"
-                decoding="async"
-                loading="eager"
-                src="images/new-400.png"
-              />
-            </figure>
           </div>
           <div class="slider-card reveal-right">
-            <div aria-label="New 400 Bildergalerie" class="slider" id="new400Slider">
-              <div class="slide active">
-                <img
-                  alt="New 400, Seitenansicht vor dem ANKARAVAN Gebäude"
-                  fetchpriority="high"
-                  loading="eager"
-                  src="images/new-400-exterior-side.jpeg"
-                />
+            <div class="gallery-viewport">
+              <div aria-label="New 400 Bildergalerie" class="slider" id="new400Slider">
+                <div class="slide active">
+                  <img
+                    alt="New 400, Seitenansicht vor dem ANKARAVAN Gebäude"
+                    fetchpriority="high"
+                    loading="eager"
+                    src="images/new-400-exterior-side.jpeg"
+                  />
+                </div>
+                <div class="slide">
+                  <img
+                    alt="New 400, Ansicht von vorne und von der Seite"
+                    loading="lazy"
+                    src="images/new-400-exterior-angle.jpeg"
+                  />
+                </div>
+                <div class="slide">
+                  <img
+                    alt="New 400, Sitzgruppe und Innenraum"
+                    loading="lazy"
+                    src="images/new-400-interior-seating.jpeg"
+                  />
+                </div>
+                <div class="slide">
+                  <img
+                    alt="New 400, Küche und Schlafbereich"
+                    loading="lazy"
+                    src="images/new-400-interior-kitchen.jpeg"
+                  />
+                </div>
+                <div class="slide">
+                  <img
+                    alt="New 400, Stauraum und Kühlschrank"
+                    loading="lazy"
+                    src="images/new-400-interior-storage.jpeg"
+                  />
+                </div>
               </div>
-              <div class="slide">
-                <img
-                  alt="New 400, Ansicht von vorne und von der Seite"
-                  loading="lazy"
-                  src="images/new-400-exterior-angle.jpeg"
-                />
-              </div>
-              <div class="slide">
-                <img
-                  alt="New 400, Sitzgruppe und Innenraum"
-                  loading="lazy"
-                  src="images/new-400-interior-seating.jpeg"
-                />
-              </div>
-              <div class="slide">
-                <img
-                  alt="New 400, Küche und Schlafbereich"
-                  loading="lazy"
-                  src="images/new-400-interior-kitchen.jpeg"
-                />
-              </div>
-              <div class="slide">
-                <img
-                  alt="New 400, Stauraum und Kühlschrank"
-                  loading="lazy"
-                  src="images/new-400-interior-storage.jpeg"
-                />
-              </div>
+            </div>
+            <div class="gallery-controls">
+              <button class="gallery-step gallery-prev" type="button" aria-label="Vorheriges Bild"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
+              <span class="gallery-position" aria-atomic="true"><b>01</b> / <span>05</span></span>
+              <button class="gallery-step gallery-next" type="button" aria-label="Nächstes Bild"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
+              <span class="gallery-track" aria-hidden="true"></span>
+              <button class="gallery-expand-button" type="button" aria-label="Bilder groß anzeigen" aria-haspopup="dialog" aria-controls="gallery"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 4H20v5.5M20 4l-6.5 6.5M9.5 20H4v-5.5M4 20l6.5-6.5"/></svg></button>
             </div>
             <div aria-label="New 400 Galerie Vorschau" class="thumbs" id="new400Thumbs">
               <button aria-label="Bild 1 anzeigen" aria-pressed="true" class="thumb active" type="button">
@@ -216,45 +225,6 @@
                 <img alt="" loading="lazy" src="images/new-400-interior-storage.jpeg" />
               </button>
             </div>
-            <button aria-label="Bilder groß anzeigen" class="gallery-expand-button" type="button">
-              <span class="gallery-expand-icon"
-                ><svg
-                  aria-hidden="true"
-                  fill="none"
-                  focusable="false"
-                  viewBox="0 0 24 24"
-                  xmlns="http://www.w3.org/2000/svg"
-                >
-                  <path
-                    d="M8 4H4v4"
-                    stroke="currentColor"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    stroke-width="2"
-                  ></path>
-                  <path
-                    d="M16 4h4v4"
-                    stroke="currentColor"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    stroke-width="2"
-                  ></path>
-                  <path
-                    d="M8 20H4v-4"
-                    stroke="currentColor"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    stroke-width="2"
-                  ></path>
-                  <path
-                    d="M16 20h4v-4"
-                    stroke="currentColor"
-                    stroke-linecap="round"
-                    stroke-linejoin="round"
-                    stroke-width="2"
-                  ></path></svg
-              ></span>
-            </button>
           </div>
         </div>
       </section>
@@ -410,14 +380,23 @@
             <a href="wohnwagen-mini-270.html">Mini 270</a>
             <a href="wohnwagen-eco-350.html">Eco 350</a>
             <a href="wohnwagen-new-400.html">New 400</a>
+            <a href="wohnwagen-luxon-x1-offroad.html">Luxon X1 Offroad</a>
+            <a href="wohnwagen-luxon-x.html">Luxon X</a>
+            <a href="wohnwagen-luxon-s.html">Luxon S</a>
+            <a href="wohnwagen-europlus.html">EuroPlus</a>
+            <a href="wohnwagen-microvan.html">MicroVan</a>
+            <a href="wohnwagen-lifeplus-333.html">LifePlus 333</a>
+            <a href="wohnwagen-vail-300x.html">VAIL 300X</a>
+            <a href="wohnwagen-vail-360x.html">VAIL 360X</a>
+            <a href="wohnwagen-vail-370-f.html">VAIL 370 F</a>
           </div>
           <div>
             <h4>Service</h4>
             <a href="index.html#vorteile">Vorteile</a>
+            <a href="index.html#team">Team</a>
             <a href="index.html#beratung">Beratung</a>
             <a href="index.html#ablauf">Ablauf</a>
             <a href="index.html#referenzen">Ideen</a>
-            <a href="index.html#team">Team</a>
             <a href="index.html#ueber-uns">Über uns</a>
             <a href="kontakt.html">Kontakt</a>
           </div>
@@ -445,24 +424,20 @@
             <div class="gallery-lightbox__title"></div>
             <div class="gallery-lightbox__counter"></div>
           </div>
-          <button aria-label="Schließen" class="gallery-lightbox__close" type="button">×</button>
+          <button aria-label="Schließen" class="gallery-lightbox__close" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M6 18 18 6"/></svg></button>
         </div>
         <div class="gallery-lightbox__stage">
           <button
             aria-label="Vorheriges Bild"
             class="gallery-lightbox__nav gallery-lightbox__nav--prev"
             type="button"
-          >
-            ‹
-          </button>
+          ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg></button>
           <div class="gallery-lightbox__media"></div>
           <button
             aria-label="Nächstes Bild"
             class="gallery-lightbox__nav gallery-lightbox__nav--next"
             type="button"
-          >
-            ›
-          </button>
+          ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h16m-7-7 7 7-7 7"/></svg></button>
         </div>
         <div class="gallery-lightbox__thumbs"></div>
       </div>
