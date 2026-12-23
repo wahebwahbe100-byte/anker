@@ -370,3 +370,14 @@
 @media (prefers-reduced-motion: reduce) {
   .vail-plan { --switch-time: 0ms; }
 }
+
+.vail-page .vail-quote-price {
+  display: block;
+  margin-top: 6px;
+  color: #735136;
+  font-size: clamp(19px, 1.6vw, 23px);
+  font-weight: 700;
+  line-height: 1.25;
+}
+.vail-page .model-price strong,
+.vail-page .vail-quote-price { white-space: nowrap; }

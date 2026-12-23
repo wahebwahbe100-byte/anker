@@ -18,6 +18,7 @@
     wc: ["Portable Campingtoilette", "Portable camping toilet", 150],
     stufe: ["Ausziehbare Eingangstrittstufe", "Retractable entrance step", 150],
     gardinen: ["Gardinenset", "Curtain set", 399],
+    knott: ["KNOTT Antischlingerkupplung", "KNOTT anti-sway coupling", 749],
   };
   const touringOptions = {
     autark: ["Autarkpaket", "Off-grid package", 1199],
