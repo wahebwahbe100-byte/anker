@@ -2,52 +2,66 @@
 <html lang="de">
   <head>
     <meta charset="utf-8" />
-    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Impressum | ANKER Caravan</title>
     <meta
-      content="Impressum von ANKER Caravan. Angaben gemäß § 5 DDG und rechtliche Hinweise."
       name="description"
+      content="Impressum von ANKER Caravan. Angaben gemäß § 5 DDG und rechtliche Hinweise."
     />
     <meta
-      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
       name="robots"
+      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
     />
-    <meta content="#081a39" name="theme-color" />
-    <link href="images/logo-icon.png" rel="icon" type="image/png" />
-    <link href="images/logo-icon.png" rel="shortcut icon" type="image/png" />
+    <meta name="theme-color" content="#081a39" />
+    <link type="image/png" href="images/logo-icon.png" rel="icon" />
     <link href="images/logo-icon.png" rel="apple-touch-icon" />
     <link href="https://ankercaravanberlin.de/impressum.html" rel="canonical" />
-    <link href="assets/fonts.css" rel="stylesheet" />
-    <link href="assets/site.css" rel="stylesheet" />
-    <link href="assets/legal.css" rel="stylesheet" />
-    <script defer="" src="assets/js/english.js"></script>
-    <script defer="" src="assets/js/site.js"></script>
-    <link href="assets/caravan-menu.css" rel="stylesheet" media="(min-width: 1221px)" />
-    <script defer="" src="assets/js/caravan-menu.js"></script>
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="de_DE" />
+    <meta property="og:site_name" content="ANKER Caravan" />
+    <meta property="og:url" content="https://ankercaravanberlin.de/impressum.html" />
+    <meta property="og:title" content="Impressum | ANKER Caravan" />
+    <meta
+      property="og:description"
+      content="Impressum von ANKER Caravan. Angaben gemäß § 5 DDG und rechtliche Hinweise."
+    />
+    <meta property="og:image" content="https://ankercaravanberlin.de/images/logo-icon.png" />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Impressum | ANKER Caravan" />
+    <meta
+      name="twitter:description"
+      content="Impressum von ANKER Caravan. Angaben gemäß § 5 DDG und rechtliche Hinweise."
+    />
+    <meta name="twitter:image" content="https://ankercaravanberlin.de/images/logo-icon.png" />
+    <link href="assets/fonts.css?v=10" rel="stylesheet" />
+    <link href="assets/site.css?v=10" rel="stylesheet" />
+    <link href="assets/legal.css?v=10" rel="stylesheet" />
+    <script src="assets/js/english.js?v=10" defer></script>
+    <script src="assets/js/site.js?v=10" defer></script>
+    <link href="assets/tow-right.css?v=10" rel="stylesheet" media="(min-width: 1221px)" />
+    <link href="assets/caravan-menu.css?v=10" rel="stylesheet" media="(min-width: 1221px)" />
+    <script src="assets/js/caravan-menu.js?v=10" defer></script>
   </head>
   <body class="legal-page" data-page="impressum">
-    <a class="skip" href="#start">Zum Inhalt</a>
+    <a class="skip-link" href="#start">Zum Inhalt</a>
     <header class="site-header">
       <div class="container nav">
-        <a aria-label="ANKER Caravan Startseite" class="logo" href="index.html#start">
-          <span aria-hidden="true" class="logo-round">
+        <a class="logo" href="index.html#start" aria-label="ANKER Caravan Startseite">
+          <span class="logo-round" aria-hidden="true">
             <img
+              id="siteHeaderLogoImage"
+              src="images/logo-mobile-before.png"
               alt="ANKER Caravan Logo"
               data-logo-desktop="images/logo-mobile-before.png"
               decoding="async"
               fetchpriority="high"
-              id="siteHeaderLogoImage"
-              src="images/logo-mobile-before.png"
             />
           </span>
           <span class="logo-wordmark">
-            <span class="logo-title">ANKER</span>
-            <span aria-hidden="true" class="logo-subline"
-              ><span></span><small class="logo-caravan">CARAVAN</small><span></span
-            ></span>
+            <span class="logo-title">ANKER</span> <span class="logo-subline" aria-hidden="true"><span></span><small class="logo-caravan">CARAVAN</small><span></span></span>
           </span>
         </a>
-        <nav aria-label="Hauptmenü" class="menu" id="menu">
+        <nav id="menu" class="menu" aria-label="Hauptmenü">
           <a href="index.html#start">STARTSEITE</a>
           <a href="index.html#produkte">WOHNWAGEN</a>
           <a href="index.html#team">TEAM</a>
@@ -57,74 +71,77 @@
         </nav>
         <div class="header-tools">
           <div class="nav-actions">
-            <a class="btn header-contact" href="kontakt.html"
-              ><span aria-hidden="true" class="btn-icon">✉</span> KONTAKTIEREN</a
-            >
+            <a class="btn header-contact" href="kontakt.html">
+              <span class="btn-icon" aria-hidden="true">✉</span> KONTAKTIEREN
+            </a>
           </div>
-          <div class="language-switcher notranslate" id="languageSwitcher" translate="no">
+          <div id="languageSwitcher" class="lang-switch notranslate" translate="no">
             <button
+              id="languageSwitcherButton"
+              class="lang-button"
+              type="button"
               aria-controls="languageSwitcherMenu"
               aria-expanded="false"
               aria-label="DE – Sprache ändern"
-              class="language-switcher-button"
-              id="languageSwitcherButton"
-              type="button"
             >
               <img
-                alt="Deutsch"
-                class="language-current-flag"
-                height="22"
                 id="languageCurrentFlag"
+                class="lang-flag"
                 src="images/de.png"
+                alt="Deutsch"
                 width="22"
+                height="22"
               />
-              <span class="language-current-code" id="languageCurrentCode">DE</span>
-              <span aria-hidden="true" class="language-switcher-chevron">⌄</span>
+              <span id="languageCurrentCode" class="lang-code">DE</span>
+              <span class="lang-arrow" aria-hidden="true">⌄</span>
             </button>
             <div
-              aria-label="Sprache auswählen"
-              class="language-switcher-menu"
-              hidden=""
               id="languageSwitcherMenu"
+              class="lang-menu"
               role="group"
+              aria-label="Sprache auswählen"
+              hidden
             >
-              <button class="language-option" data-language="de" type="button">
-                <img alt="Deutsch" class="language-option-flag" height="24" src="images/de.png" width="24" />
-                <span class="language-option-copy"><strong>Deutsch</strong><small>DE</small></span>
-                <span aria-hidden="true" class="language-option-check">✓</span>
+              <button class="lang-option" type="button" data-language="de">
+                <img class="lang-option-flag" src="images/de.png" alt="Deutsch" width="24" height="24" />
+                <span class="lang-text"><strong>Deutsch</strong><small>DE</small></span>
+                <span class="lang-check" aria-hidden="true">✓</span>
               </button>
-              <button class="language-option" data-language="en" type="button">
-                <img alt="English" class="language-option-flag" height="24" src="images/gb.png" width="24" />
-                <span class="language-option-copy"><strong>English</strong><small>EN</small></span>
-                <span aria-hidden="true" class="language-option-check">✓</span>
+              <button class="lang-option" type="button" data-language="en">
+                <img class="lang-option-flag" src="images/gb.png" alt="English" width="24" height="24" />
+                <span class="lang-text"><strong>English</strong><small>EN</small></span>
+                <span class="lang-check" aria-hidden="true">✓</span>
               </button>
             </div>
           </div>
         </div>
         <button
+          id="mobileToggle"
+          class="mobile-toggle"
+          type="button"
           aria-controls="menu"
           aria-expanded="false"
           aria-label="Menü öffnen"
-          class="mobile-toggle"
-          id="mobileToggle"
-          type="button"
         >
           <span></span><span></span><span></span>
         </button>
       </div>
     </header>
+
     <main id="start" tabindex="-1">
       <section class="legal-hero">
         <div class="container">
           <h1>Impressum</h1>
           <p class="lead">
-            Angaben gemäß § 5 DDG sowie weitere rechtliche Informationen zum Internetauftritt von ANKER Caravan.
+            Angaben gemäß § 5 DDG sowie weitere rechtliche Informationen zum Internetauftritt von ANKER
+            Caravan.
           </p>
         </div>
       </section>
+
       <section class="legal-section">
         <div class="container legal-layout">
-          <aside aria-label="Inhaltsverzeichnis Impressum" class="side-card">
+          <aside class="side-card" aria-label="Inhaltsverzeichnis Impressum">
             <h2>Inhalt</h2>
             <ul>
               <li><a class="is-current" href="#anbieter">Anbieter</a></li>
@@ -135,30 +152,31 @@
             </ul>
           </aside>
           <article class="content-card">
-            <section class="block" id="anbieter">
+            <section id="anbieter" class="legal-block">
               <h2>Anbieterkennzeichnung</h2>
               <div class="info-list">
                 <div class="info-row"><strong>Unternehmen</strong><span>ANKER Caravan</span></div>
-                <div class="info-row"><strong>Inhaber / Vertreten durch</strong><span>Ilker Aktürk</span></div>
+                <div class="info-row">
+                  <strong>Inhaber / Vertreten durch</strong><span>Ilker Aktürk</span>
+                </div>
                 <div class="info-row">
                   <strong>Anschrift</strong><span>Goldhähnchenweg 8<br />12359 Berlin<br />Deutschland</span>
                 </div>
               </div>
             </section>
-            <section class="block" id="kontakt">
+            <section id="kontakt" class="legal-block">
               <h2>Kontakt</h2>
               <div class="info-list">
                 <div class="info-row">
                   <strong>Telefon</strong><span><a href="tel:+4915255935516">+49 152 55935516</a></span>
                 </div>
                 <div class="info-row">
-                  <strong>E-Mail</strong
-                  ><span><a href="mailto:ankercaravanberlin@web.de">ankercaravanberlin@web.de</a></span>
+                  <strong>E-Mail</strong><span><a href="mailto:ankercaravanberlin@web.de">ankercaravanberlin@web.de</a></span>
                 </div>
                 <div class="info-row"><strong>Webseite</strong><span>ankercaravanberlin.de</span></div>
               </div>
             </section>
-            <section class="block" id="verantwortlich">
+            <section id="verantwortlich" class="legal-block">
               <h2>Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h2>
               <div class="info-list">
                 <div class="info-row"><strong>Name</strong><span>Ilker Aktürk</span></div>
@@ -167,51 +185,51 @@
                 </div>
               </div>
             </section>
-            <section class="block" id="haftung">
+            <section id="haftung" class="legal-block">
               <h2>Haftung für Inhalte und Links</h2>
               <p>
                 Die Inhalte dieser Webseite wurden mit größter Sorgfalt erstellt. Für die Richtigkeit,
                 Vollständigkeit und Aktualität der Inhalte übernehmen wir jedoch keine Gewähr.
               </p>
               <p>
-                Diese Webseite kann Links zu externen Webseiten Dritter enthalten. Auf deren Inhalte haben wir
-                keinen Einfluss. Für die Inhalte der verlinkten Seiten ist stets der jeweilige Anbieter oder
-                Betreiber verantwortlich.
+                Diese Webseite kann Links zu externen Webseiten Dritter enthalten. Auf deren Inhalte haben
+                wir keinen Einfluss. Für die Inhalte der verlinkten Seiten ist stets der jeweilige
+                Anbieter oder Betreiber verantwortlich.
               </p>
             </section>
-            <section class="block" id="streitbeilegung">
+            <section id="streitbeilegung" class="legal-block">
               <h2>Verbraucherstreitbeilegung</h2>
               <p>
                 Wir sind nicht verpflichtet und nicht bereit, an Streitbeilegungsverfahren vor einer
-                Verbraucherschlichtungsstelle teilzunehmen, sofern keine gesetzliche Verpflichtung besteht.
+                Verbraucherschlichtungsstelle teilzunehmen, sofern keine gesetzliche Verpflichtung
+                besteht.
               </p>
             </section>
           </article>
         </div>
       </section>
     </main>
+
     <footer>
       <div class="container">
         <div class="footer-grid">
           <div>
             <div class="logo" translate="no">
               <img
+                class="logo-mark"
+                src="images/logo-mobile-before.png"
                 alt="ANKER Caravan Logo"
                 aria-hidden="true"
-                class="logo-mark"
                 decoding="async"
                 loading="lazy"
-                src="images/logo-mobile-before.png"
               />
               <span class="logo-wordmark">
-                <span class="logo-text">ANKER</span>
-                <small class="logo-tagline">CARAVAN</small>
+                <span class="logo-text">ANKER</span> <small class="logo-tagline">CARAVAN</small>
               </span>
             </div>
             <p>Wohnwagen, Caravan-Beratung und Service.</p>
             <p class="footer-contact">
-              <a href="tel:+4915255935516">+49 1525 5935516</a>
-              <span>Deutschland</span>
+              <a href="tel:+4915255935516">+49 1525 5935516</a> <span>Deutschland</span>
             </p>
           </div>
           <div>

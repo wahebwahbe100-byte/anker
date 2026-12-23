@@ -2,22 +2,21 @@
 <html lang="de">
   <head>
     <meta charset="utf-8" />
-    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-    <link href="images/logo-icon.png" rel="icon" type="image/png" />
-    <link href="images/logo-icon.png" rel="shortcut icon" type="image/png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link type="image/png" href="images/logo-icon.png" rel="icon" />
     <link href="images/logo-icon.png" rel="apple-touch-icon" />
     <meta
-      content="ANKER Caravan – Kontakt, Besichtigung und Anfrage rund um Caravan und Wohnwagen."
       name="description"
+      content="ANKER Caravan – Kontakt, Besichtigung und Anfrage rund um Caravan und Wohnwagen."
     />
     <meta
-      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
       name="robots"
+      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
     />
-    <meta content="ANKER Caravan" name="author" />
-    <meta content="ANKER Caravan" name="publisher" />
-    <meta content="#081a39" name="theme-color" />
-    <meta content="telephone=yes" name="format-detection" />
+    <meta name="author" content="ANKER Caravan" />
+    <meta name="publisher" content="ANKER Caravan" />
+    <meta name="theme-color" content="#081a39" />
+    <meta name="format-detection" content="telephone=yes" />
     <meta content="de_DE" property="og:locale" />
     <meta content="website" property="og:type" />
     <meta content="ANKER Caravan" property="og:site_name" />
@@ -29,13 +28,13 @@
     <meta content="https://ankercaravanberlin.de/kontakt.html" property="og:url" />
     <meta content="https://ankercaravanberlin.de/images/logo-icon.png" property="og:image" />
     <meta content="ANKER Caravan Logo" property="og:image:alt" />
-    <meta content="summary_large_image" name="twitter:card" />
-    <meta content="ANKER Caravan | Kontakt" name="twitter:title" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="ANKER Caravan | Kontakt" />
     <meta
-      content="ANKER Caravan – Kontakt, Besichtigung und Anfrage rund um Caravan und Wohnwagen."
       name="twitter:description"
+      content="ANKER Caravan – Kontakt, Besichtigung und Anfrage rund um Caravan und Wohnwagen."
     />
-    <meta content="https://ankercaravanberlin.de/images/logo-icon.png" name="twitter:image" />
+    <meta name="twitter:image" content="https://ankercaravanberlin.de/images/logo-icon.png" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
@@ -54,229 +53,234 @@
     </script>
     <title>Kontakt | ANKER Caravan</title>
     <link href="https://ankercaravanberlin.de/kontakt.html" rel="canonical" />
-    <link href="assets/fonts.css" rel="stylesheet" />
-    <link href="assets/site.css" rel="stylesheet" />
-    <link href="assets/contact.css" rel="stylesheet" />
-    <script defer="" src="assets/js/english.js"></script>
-    <script defer="" src="assets/js/site.js"></script>
-    <link href="assets/caravan-menu.css" rel="stylesheet" media="(min-width: 1221px)" />
-    <script defer="" src="assets/js/caravan-menu.js"></script>
-    <script defer="" src="assets/js/contact.js"></script>
-    <script defer="" src="assets/js/luxon.js?v=6.7"></script>
+    <link href="assets/fonts.css?v=10" rel="stylesheet" />
+    <link href="assets/site.css?v=10" rel="stylesheet" />
+    <link href="assets/contact.css?v=10" rel="stylesheet" />
+    <script src="assets/js/english.js?v=10" defer></script>
+    <script src="assets/js/site.js?v=10" defer></script>
+    <link href="assets/tow-right.css?v=10" rel="stylesheet" media="(min-width: 1221px)" />
+    <link href="assets/caravan-menu.css?v=10" rel="stylesheet" media="(min-width: 1221px)" />
+    <script src="assets/js/caravan-menu.js?v=10" defer></script>
+    <script src="assets/js/contact.js?v=10" defer></script>
+    <script src="assets/js/configurator.js?v=10" defer></script>
   </head>
-  <body class="kontakt-body" data-page="kontakt">
-    <a class="skip" href="#start">Zum Inhalt</a>
+  <body class="contact-page" data-page="kontakt">
+    <a class="skip-link" href="#start">Zum Inhalt</a>
     <header class="site-header">
       <div class="container nav">
-        <a aria-label="ANKER Caravan Startseite" class="logo" href="index.html#start">
-          <span aria-hidden="true" class="logo-round">
+        <a class="logo" href="index.html#start" aria-label="ANKER Caravan Startseite">
+          <span class="logo-round" aria-hidden="true">
             <img
+              id="siteHeaderLogoImage"
+              src="images/logo-mobile-before.png"
               alt="ANKER Caravan Logo"
               data-logo-desktop="images/logo-mobile-before.png"
               decoding="async"
               fetchpriority="high"
-              id="siteHeaderLogoImage"
-              src="images/logo-mobile-before.png"
             />
           </span>
           <span class="logo-wordmark">
-            <span class="logo-title">ANKER</span>
-            <span aria-hidden="true" class="logo-subline"
-              ><span></span><small class="logo-caravan">CARAVAN</small><span></span
-            ></span>
+            <span class="logo-title">ANKER</span> <span class="logo-subline" aria-hidden="true"><span></span><small class="logo-caravan">CARAVAN</small><span></span></span>
           </span>
         </a>
-        <nav aria-label="Hauptmenü" class="menu" id="menu">
+        <nav id="menu" class="menu" aria-label="Hauptmenü">
           <a href="index.html#start">STARTSEITE</a>
           <a href="index.html#produkte">WOHNWAGEN</a>
           <a href="index.html#team">TEAM</a>
           <a href="index.html#beratung">SERVICE</a>
           <a href="index.html#ueber-uns">ÜBER UNS</a>
-          <a class="nav-active" href="kontakt.html">KONTAKT</a>
+          <a class="is-current-link" href="kontakt.html">KONTAKT</a>
         </nav>
         <div class="header-tools">
           <div class="nav-actions">
-            <a class="btn header-contact" href="kontakt.html"
-              ><span aria-hidden="true" class="btn-icon">✉</span> KONTAKTIEREN</a
-            >
+            <a class="btn header-contact" href="kontakt.html">
+              <span class="btn-icon" aria-hidden="true">✉</span> KONTAKTIEREN
+            </a>
           </div>
-          <div class="language-switcher notranslate" id="languageSwitcher" translate="no">
+          <div id="languageSwitcher" class="lang-switch notranslate" translate="no">
             <button
+              id="languageSwitcherButton"
+              class="lang-button"
+              type="button"
               aria-controls="languageSwitcherMenu"
               aria-expanded="false"
               aria-label="DE – Sprache ändern"
-              class="language-switcher-button"
-              id="languageSwitcherButton"
-              type="button"
             >
               <img
-                alt="Deutsch"
-                class="language-current-flag"
-                height="22"
                 id="languageCurrentFlag"
+                class="lang-flag"
                 src="images/de.png"
+                alt="Deutsch"
                 width="22"
+                height="22"
               />
-              <span class="language-current-code" id="languageCurrentCode">DE</span>
-              <span aria-hidden="true" class="language-switcher-chevron">⌄</span>
+              <span id="languageCurrentCode" class="lang-code">DE</span>
+              <span class="lang-arrow" aria-hidden="true">⌄</span>
             </button>
             <div
-              aria-label="Sprache auswählen"
-              class="language-switcher-menu"
-              hidden=""
               id="languageSwitcherMenu"
+              class="lang-menu"
               role="group"
+              aria-label="Sprache auswählen"
+              hidden
             >
-              <button class="language-option" data-language="de" type="button">
-                <img alt="Deutsch" class="language-option-flag" height="24" src="images/de.png" width="24" />
-                <span class="language-option-copy"><strong>Deutsch</strong><small>DE</small></span>
-                <span aria-hidden="true" class="language-option-check">✓</span>
+              <button class="lang-option" type="button" data-language="de">
+                <img class="lang-option-flag" src="images/de.png" alt="Deutsch" width="24" height="24" />
+                <span class="lang-text"><strong>Deutsch</strong><small>DE</small></span>
+                <span class="lang-check" aria-hidden="true">✓</span>
               </button>
-              <button class="language-option" data-language="en" type="button">
-                <img alt="English" class="language-option-flag" height="24" src="images/gb.png" width="24" />
-                <span class="language-option-copy"><strong>English</strong><small>EN</small></span>
-                <span aria-hidden="true" class="language-option-check">✓</span>
+              <button class="lang-option" type="button" data-language="en">
+                <img class="lang-option-flag" src="images/gb.png" alt="English" width="24" height="24" />
+                <span class="lang-text"><strong>English</strong><small>EN</small></span>
+                <span class="lang-check" aria-hidden="true">✓</span>
               </button>
             </div>
           </div>
         </div>
         <button
+          id="mobileToggle"
+          class="mobile-toggle"
+          type="button"
           aria-controls="menu"
           aria-expanded="false"
           aria-label="Menü öffnen"
-          class="mobile-toggle"
-          id="mobileToggle"
-          type="button"
         >
           <span></span><span></span><span></span>
         </button>
       </div>
     </header>
-    <main class="kontakt-modern-page" id="start" tabindex="-1">
-      <section aria-label="Kontakt ANKER Caravan" class="kontakt-modern-section">
-        <div aria-hidden="true" class="kontakt-orb kontakt-orb-one"></div>
-        <div aria-hidden="true" class="kontakt-orb kontakt-orb-two"></div>
-        <div class="container kontakt-modern-shell">
-          <div class="kontakt-modern-inner">
-            <div class="kontakt-copy-card">
-              <p class="kontakt-kicker"><span></span> Kontakt</p>
+
+    <main id="start" class="contact-main" tabindex="-1">
+      <section class="contact-section" aria-label="Kontakt ANKER Caravan">
+        <div class="contact-orb orb-left" aria-hidden="true"></div>
+        <div class="contact-orb orb-right" aria-hidden="true"></div>
+        <div class="container contact-wrap">
+          <div class="contact-card">
+            <div class="contact-copy">
+              <p class="contact-kicker"><span></span> Kontakt</p>
               <h1>Jetzt Angebot<br />anfragen</h1>
-              <p class="kontakt-lead">
+              <p class="contact-lead">
                 Schreiben Sie uns oder rufen Sie direkt an. Wir beraten Sie persönlich zu Wohnwagen,
                 Ausstattung, Besichtigung und passenden Angeboten.
               </p>
-              <div aria-label="Direkte Kontaktdaten" class="kontakt-pill-list">
-                <a class="kontakt-pill" href="tel:+4915255935516">
-                  <span aria-hidden="true" class="kontakt-pill-icon svg-icon"
-                    ><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24">
+              <div class="contact-links" aria-label="Direkte Kontaktdaten">
+                <a class="contact-link" href="tel:+4915255935516">
+                  <span class="contact-icon svg-icon" aria-hidden="true">
+                    <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24">
                       <path
                         d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.77.63 2.61a2 2 0 0 1-.45 2.11L8.09 9.64a16 16 0 0 0 6.27 6.27l1.2-1.2a2 2 0 0 1 2.11-.45c.84.3 1.71.51 2.61.63A2 2 0 0 1 22 16.92Z"
-                      ></path></svg
-                  ></span>
+                      />
+                    </svg>
+                  </span>
                   <strong>+49 1525 5935516</strong>
                 </a>
-                <a class="kontakt-pill" href="mailto:ankercaravanberlin@web.de">
-                  <span aria-hidden="true" class="kontakt-pill-icon svg-icon"
-                    ><svg aria-hidden="true" focusable="false" viewBox="0 0 24 24">
-                      <path d="M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Z"></path>
-                      <path d="m22 7-10 7L2 7"></path></svg
-                  ></span>
+                <a class="contact-link" href="mailto:ankercaravanberlin@web.de">
+                  <span class="contact-icon svg-icon" aria-hidden="true">
+                    <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24">
+                      <path d="M4 5h16a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Z" />
+                      <path d="m22 7-10 7L2 7" />
+                    </svg>
+                  </span>
                   <strong>ankercaravanberlin@web.de</strong>
                 </a>
               </div>
             </div>
-            <div aria-label="Kontaktformular" class="kontakt-form-panel">
-              <form action="https://api.web3forms.com/submit" id="inquiryForm" method="POST">
+            <div class="contact-panel" aria-label="Kontaktformular">
+              <form id="inquiryForm" action="https://api.web3forms.com/submit" method="POST">
                 <input name="access_key" type="hidden" value="46976e7b-726c-41da-8d25-a89f8d832e1f" />
                 <input name="subject" type="hidden" value="Neue Anfrage ANKER Caravan" />
-                <input autocomplete="off" hidden="" name="botcheck" tabindex="-1" type="checkbox" />
+                <input name="botcheck" type="checkbox" autocomplete="off" hidden tabindex="-1" />
                 <h2>Schreiben Sie uns</h2>
-                <div class="km-form-grid">
-                  <div class="km-field">
+                <div class="form-grid">
+                  <div class="form-field">
                     <label for="name">Ihr Name</label>
                     <input
-                      autocomplete="name"
                       id="name"
                       name="name"
-                      placeholder="Ihr Name"
-                      required=""
                       type="text"
+                      autocomplete="name"
+                      placeholder="Ihr Name"
+                      required
                     />
                   </div>
-                  <div class="km-field">
+                  <div class="form-field">
                     <label for="email">E-Mail-Adresse</label>
                     <input
-                      autocomplete="email"
                       id="email"
                       name="email"
-                      placeholder="E-Mail-Adresse"
-                      required=""
                       type="email"
+                      autocomplete="email"
+                      placeholder="E-Mail-Adresse"
+                      required
                     />
                   </div>
-                  <div class="km-field">
+                  <div class="form-field">
                     <label for="phone">Telefon (optional)</label>
                     <input
-                      autocomplete="tel"
                       id="phone"
                       name="Telefon"
-                      placeholder="Telefon (optional)"
                       type="tel"
+                      autocomplete="tel"
+                      placeholder="Telefon (optional)"
                     />
                   </div>
-                  <div class="km-field">
+                  <div class="form-field">
                     <label for="company">Firma (optional)</label>
                     <input
-                      autocomplete="organization"
                       id="company"
                       name="Firma"
-                      placeholder="Firma (optional)"
                       type="text"
+                      autocomplete="organization"
+                      placeholder="Firma (optional)"
                     />
                   </div>
-                  <div class="km-field km-field-full">
+                  <div class="form-field field-wide">
                     <label for="interest">Interesse</label>
-                    <select id="interest" name="Interesse" required="">
-                      <option disabled="" selected="" value="">Interesse auswählen</option>
+                    <select id="interest" name="Interesse" required>
+                      <option value="" disabled selected>Interesse auswählen</option>
                       <option value="Micro 240">Micro 240</option>
                       <option value="Mini 270">Mini 270</option>
                       <option value="Eco 350">Eco 350</option>
                       <option value="New 400">New 400</option>
                       <option value="Luxon X1 Offroad">A.V.C.I Caravan – Luxon X1 Offroad</option>
                       <option value="Luxon X">A.V.C.I Caravan – Luxon X</option>
-                      <option value="Luxon S">A.V.C.I Caravan – Luxon S</option><option value="EuroPlus">A.V.C.I Caravan – EuroPlus</option>
+                      <option value="Luxon S">A.V.C.I Caravan – Luxon S</option>
+                      <option value="EuroPlus">A.V.C.I Caravan – EuroPlus</option>
                       <option value="MicroVan">A.V.C.I Caravan – MicroVan</option>
                       <option value="LifePlus 333">A.V.C.I Caravan – LifePlus 333</option>
-                      <option value="VAIL 300X Comfort Plus">VAIL 300X Comfort Plus – Expedition Edition</option>
-                      <option value="VAIL 360X Comfort Plus">VAIL 360X Comfort Plus – Expedition Edition</option>
+                      <option value="VAIL 300X Comfort Plus">
+                        VAIL 300X Comfort Plus – Expedition Edition
+                      </option>
+                      <option value="VAIL 360X Comfort Plus">
+                        VAIL 360X Comfort Plus – Expedition Edition
+                      </option>
                       <option value="VAIL 370 F">VAIL 370 F</option>
                       <option value="Andere">Andere</option>
                     </select>
                   </div>
-                  <div class="km-field km-field-full">
+                  <div class="form-field field-wide">
                     <label for="message">Ihre Nachricht</label>
-                    <textarea id="message" name="message" placeholder="Ihre Nachricht" required=""></textarea>
+                    <textarea id="message" name="message" placeholder="Ihre Nachricht" required></textarea>
                   </div>
                 </div>
-                <label class="kontakt-consent">
-                  <input name="Datenschutz" required="" type="checkbox" value="gelesen" />
+                <label class="form-consent">
+                  <input name="Datenschutz" type="checkbox" value="gelesen" required />
                   <span>
                     Ich habe die
                     <a href="datenschutz.html#formular" rel="noopener" target="_blank">Datenschutzerklärung</a>
-                    zur Kenntnis genommen und bin damit einverstanden, dass meine Angaben zur Beantwortung
-                    meiner Anfrage elektronisch erhoben und gespeichert werden.
+                    zur Kenntnis genommen und bin damit einverstanden, dass meine Angaben zur Beantwortung meiner Anfrage elektronisch erhoben und gespeichert werden.
                   </span>
                 </label>
-                <button autocomplete="off" class="kontakt-submit" disabled="" type="submit">
+                <button class="form-submit" type="submit" autocomplete="off" disabled>
                   <span>Anfrage senden</span> <span aria-hidden="true">➜</span>
                 </button>
                 <div
+                  id="formResult"
+                  class="form-status"
+                  role="status"
                   aria-atomic="true"
                   aria-live="polite"
-                  class="form-contact-message"
-                  hidden=""
-                  id="formResult"
-                  role="status"
+                  hidden
                 >
                   <p id="formStatusText"></p>
                   <strong>Sie erreichen uns hier direkt</strong>
@@ -284,53 +288,53 @@
                     <svg aria-hidden="true" viewBox="0 0 24 24">
                       <path
                         d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.77.63 2.61a2 2 0 0 1-.45 2.11L8.09 9.64a16 16 0 0 0 6.27 6.27l1.2-1.2a2 2 0 0 1 2.11-.45c.84.3 1.71.51 2.61.63A2 2 0 0 1 22 16.92Z"
-                      ></path>
+                      />
                     </svg>
-                    <span>+49 1525 5935516</span></a
-                  >
+                    <span>+49 1525 5935516</span>
+                  </a>
                   <a href="mailto:ankercaravanberlin@web.de">
                     <svg aria-hidden="true" viewBox="0 0 24 24">
-                      <rect height="16" rx="2" width="20" x="2" y="4"></rect>
-                      <path d="m2 6 10 7L22 6"></path>
+                      <rect width="20" height="16" rx="2" x="2" y="4" />
+                      <path d="m2 6 10 7L22 6" />
                     </svg>
-                    <span>ankercaravanberlin@<wbr />web.de</span></a
-                  >
+                    <span>ankercaravanberlin@<wbr />web.de</span>
+                  </a>
                 </div>
-                <noscript
-                  ><p class="kontakt-note">
+                <noscript>
+                  <p class="contact-note">
                     Bei Problemen erreichen Sie uns direkt unter
-                    <a href="tel:+4915255935516">+49 1525 5935516</a> oder per E-Mail an
+                    <a href="tel:+4915255935516">+49 1525 5935516</a>
+                    oder per E-Mail an
                     <a href="mailto:ankercaravanberlin@web.de">ankercaravanberlin@web.de</a>.
-                  </p></noscript
-                >
+                  </p>
+                </noscript>
               </form>
             </div>
           </div>
         </div>
       </section>
     </main>
+
     <footer>
       <div class="container">
         <div class="footer-grid">
           <div>
             <div class="logo" translate="no">
               <img
+                class="logo-mark"
+                src="images/logo-mobile-before.png"
                 alt="ANKER Caravan Logo"
                 aria-hidden="true"
-                class="logo-mark"
                 decoding="async"
                 loading="lazy"
-                src="images/logo-mobile-before.png"
               />
               <span class="logo-wordmark">
-                <span class="logo-text">ANKER</span>
-                <small class="logo-tagline">CARAVAN</small>
+                <span class="logo-text">ANKER</span> <small class="logo-tagline">CARAVAN</small>
               </span>
             </div>
             <p>Wohnwagen, Caravan-Beratung und Service.</p>
             <p class="footer-contact">
-              <a href="tel:+4915255935516">+49 1525 5935516</a>
-              <span>Deutschland</span>
+              <a href="tel:+4915255935516">+49 1525 5935516</a> <span>Deutschland</span>
             </p>
           </div>
           <div>
