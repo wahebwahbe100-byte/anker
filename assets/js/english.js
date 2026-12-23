@@ -2,9 +2,6 @@
   const shared = {
     "KNOTT Antischlingerkupplung": "KNOTT anti-sway coupling",
     "749 €": "€749",
-    "21.499 €": "€21,499",
-    "21.999 €": "€21,999",
-    "22.999 €": "€22,999",
 
     Wohnwagen: "Caravans",
     STARTSEITE: "HOME",
@@ -1106,6 +1103,7 @@
   "Neufahrzeug": "New caravan"
 });
   pages["wohnwagen-vail-300x"] = {
+  "Ab 21.499 €": "From €21,499",
   "Tag und Nacht": "Day and night",
   "Tag": "Day",
   "Nacht": "Night",
@@ -1214,9 +1212,9 @@
   "Blick vom Eingang auf Küchenzeile und Stauraum": "Kitchen and storage seen from the entrance",
   "Bedienpanel über dem Küchenfenster": "Control panel above the kitchen window",
   "VAIL 300X Comfort Plus – Expedition Edition | ANKER Caravan": "VAIL 300X Comfort Plus – Expedition Edition | ANKER Caravan",
-  "VAIL 300X Comfort Plus als Neufahrzeug mit Expeditionspaket, 340 W Solarleistung, Dusche und zwei Schlafplätzen. Ein dritter Schlafplatz ist optional.": "New VAIL 300X Comfort Plus with the Expedition package, 340 W solar panel, shower and two berths. A third berth is optional. Price: €21,499.",
+  "VAIL 300X Comfort Plus als Neufahrzeug mit Expeditionspaket, 340 W Solarleistung, Dusche und zwei Schlafplätzen. Ein dritter Schlafplatz ist optional.": "New VAIL 300X Comfort Plus with the Expedition package, 340 W solar panel, shower and two berths. A third berth is optional. From €21,499.",
   "title": "VAIL 300X Comfort Plus – Expedition Edition | ANKER Caravan",
-  "description": "New VAIL 300X Comfort Plus with the Expedition package, 340 W solar panel, shower and two berths. A third berth is optional. Price: €21,499.",
+  "description": "New VAIL 300X Comfort Plus with the Expedition package, 340 W solar panel, shower and two berths. A third berth is optional. From €21,499.",
   "Preis auf Anfrage": "Price on request",
   "Neufahrzeug": "New caravan",
   "2 Jahre Herstellergarantie": "2-year manufacturer’s warranty",
@@ -1252,7 +1250,6 @@
   "Preis auf Anfrage": "Price on request",
   "VAIL 370 F mit violetter Front und Deichselbox": "VAIL 370 F with purple front and drawbar box",
   "Französisches Bett und umbaubare Sitzgruppe für insgesamt drei Personen. Mit 205-W-Solarmodul und Dieselheizung.": "A French bed and convertible dinette sleep three. Includes a 205 W solar panel and a diesel heater.",
-  "ab 22.999 €": "from €22,999",
   "Jahresendangebot": "Year-end offer"
 });
   pages["wohnwagen-luxon-x"] = Object.assign({}, pages["wohnwagen-luxon-x"], {
@@ -1605,6 +1602,7 @@
   "Bild 12 anzeigen": "Show image 12"
 });
   pages["wohnwagen-vail-360x"] = Object.assign({}, pages["wohnwagen-vail-300x"], {
+  "Ab 21.999 €": "From €21,999",
   "VAIL 360X Expedition mit zwei Seitenfenstern und Einstieg": "VAIL 360X Expedition with two side windows and entrance",
   "Sitzgruppe mit Tisch neben der Küche": "Dinette and table by the kitchen",
   "Stockbett mit Leiter und Seitenfenster": "Bunks with ladder and side window",
@@ -1711,7 +1709,7 @@
   "Vier Schlafplätze verteilen sich auf zwei Sitzbereiche, die sich zum Schlafen umbauen lassen. Das Expeditionspaket mit Offroad-Bereifung und Dachträger ist ebenso enthalten wie die 340-W-Solaranlage.": "The two seating areas convert into sleeping space for four. The Expedition package with off-road tyres and a roof rack is included, along with a 340 W solar panel.",
   "Vier Schlafplätze, zwei Sitzbereiche und 340 W Solarleistung. Das Expeditionspaket ist inklusive.": "Four berths, two seating areas and 340 W of solar power. The Expedition package is included.",
   "title": "VAIL 360X Comfort Plus – Expedition Edition | ANKER Caravan",
-  "description": "VAIL 360X Comfort Plus – Expedition Edition. Four berths, two seating areas and 340 W of solar power. The Expedition package is included. Price: €21,999.",
+  "description": "VAIL 360X Comfort Plus – Expedition Edition. Four berths, two seating areas and 340 W of solar power. The Expedition package is included. From €21,999.",
   "VAIL 360X Comfort Plus Bildergalerie": "VAIL 360X Comfort Plus photo gallery",
   "VAIL 360X Comfort Plus Galerievorschau": "VAIL 360X Comfort Plus gallery thumbnails",
   "Bild 1 anzeigen": "Show image 1",
@@ -1729,6 +1727,7 @@
   "Bild 13 anzeigen": "Show image 13"
 });
   pages["wohnwagen-vail-370-f"] = Object.assign({}, pages["wohnwagen-vail-300x"], {
+  "Ab 22.999 €": "From €22,999",
   "Vorn wird die Sitzgruppe nachts zum Einzelbett. Das französische Doppelbett im Heck bleibt tagsüber aufgebaut.": "The front dinette converts into a single bed at night. The French double bed at the rear stays in place during the day.",
   "VAIL 370 F bei Tag mit Sitzgruppe im Bug und festem Doppelbett im Heck": "VAIL 370 F by day with a front dinette and a fixed double bed at the rear",
   "VAIL 370 F bei Nacht mit Einzelbett im Bug und Doppelbett im Heck": "VAIL 370 F at night with a single bed at the front and a double bed at the rear",
@@ -1823,11 +1822,10 @@
   "Waschbecken mit Armatur": "Basin with tap",
   "Tragbare Campingtoilette mit Füllstandsanzeige": "Portable camping toilet with level indicator",
   "Jahresendangebot": "Year-end offer",
-  "ab 22.999 €": "from €22,999",
   "Im französischen Bett schlafen zwei Personen auf einer orthopädischen Matratze. Die Sitzgruppe wird zum dritten Schlafplatz. Zur Serie gehören ein 85-Liter-Kompressorkühlschrank und eine 5-kW-Dieselstandheizung.": "The French bed sleeps two on an orthopaedic mattress. The dinette converts into a third berth. An 85-litre compressor fridge and a 5 kW diesel heater come as standard.",
   "Französisches Bett und umbaubare Sitzgruppe für insgesamt drei Personen. Mit 205-W-Solarmodul und Dieselheizung.": "A French bed and convertible dinette sleep three. Includes a 205 W solar panel and a diesel heater.",
   "title": "VAIL 370 F – Year-end offer | ANKER Caravan",
-  "description": "VAIL 370 F – Year-end offer. A French bed and convertible dinette sleep three. Includes a 205 W solar panel and a diesel heater. Price: €22,999.",
+  "description": "VAIL 370 F – Year-end offer. A French bed and convertible dinette sleep three. Includes a 205 W solar panel and a diesel heater. From €22,999.",
   "VAIL 370 F Bildergalerie": "VAIL 370 F photo gallery",
   "VAIL 370 F Galerievorschau": "VAIL 370 F gallery thumbnails",
   "Bild 1 anzeigen": "Show image 1",

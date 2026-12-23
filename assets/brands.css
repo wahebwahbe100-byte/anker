@@ -247,12 +247,3 @@
 }
 .model-pages button:hover::before { background: white; }
 .model-pages [aria-current="true"]::before { background: #ffda8b; }
-
-#models-vail .vail-card-price {
-  color: #ffda8b;
-  font-size: clamp(20px, 1.65vw, 24px);
-  font-weight: 750;
-  line-height: 1.15;
-  letter-spacing: -.025em;
-  white-space: nowrap;
-}
