@@ -1,7 +1,7 @@
-/* Right-facing catalogue views only. Keep the gallery photographs as supplied. */
 .tow-view {
   container-type: size;
 }
+
 .tow-right {
   position: relative;
   display: block;
@@ -12,12 +12,14 @@
   margin-bottom: var(--ground);
   filter: drop-shadow(0 3px 2px #030a1636);
 }
+
 .vehicle-image .tow-right {
   width: 96%;
   max-width: calc(100cqh * var(--ratio));
   margin: 0;
   filter: drop-shadow(0 7px 7px #091a391c);
 }
+
 .tow-view .tow-right > img {
   width: 100%;
   height: auto;
@@ -27,24 +29,26 @@
   transform: scaleX(-1);
 }
 
-/* Retain the original reading direction of the decals on the mirrored body.
-   Coordinates are relative to each source cutout. */
 .tow-luxon-x1 {
   --ratio: 1496 / 852;
   --cutout: url("../images/cards/luxon-x1.webp");
 }
+
 .tow-vail-360x {
   --ratio: 1496 / 866;
   --cutout: url("../images/cards/vail-360x.webp");
 }
+
 .tow-europlus {
   --ratio: 1517 / 853;
   --cutout: url("../images/cards/europlus.webp");
 }
+
 .tow-microvan {
   --ratio: 1511 / 982;
   --cutout: url("../images/cards/microvan.webp");
 }
+
 .tow-right::after,
 .tow-europlus::before,
 .tow-vail-360x::before {
@@ -55,30 +59,33 @@
   background: var(--cutout) center / 100% 100% no-repeat;
   pointer-events: none;
 }
+
 .tow-luxon-x1::after {
   clip-path: inset(23.6% 3.13% 62.55% 94.77%);
   transform: translateX(-91.6444%);
 }
+
 .tow-vail-360x::before {
   clip-path: inset(15.4% 69.85% 73.3% 22.65%);
   transform: translateX(47.1925%);
 }
+
 .tow-vail-360x::after {
   clip-path: inset(45.2% 29% 45.4% 52.8%);
   transform: translateX(-23.6631%);
 }
+
 .tow-europlus::before {
   clip-path: inset(12.896% 12.92% 81.594% 84.245%);
   transform: translateX(-71.325%);
 }
+
 .tow-europlus::after {
-  /* The red badges sit close to the lower corner of the wordmark. */
-  clip-path: polygon(53.922% 10.785%, 67.37% 10.785%, 67.37% 20.047%,
-    66.381% 21.805%, 66.381% 22.978%, 54.911% 22.978%, 54.911% 21.805%, 53.922% 20.047%);
+  clip-path: polygon(53.922% 10.785%, 67.37% 10.785%, 67.37% 20.047%, 66.381% 21.805%, 66.381% 22.978%, 54.911% 22.978%, 54.911% 21.805%, 53.922% 20.047%);
   transform: translateX(-21.292%);
 }
+
 .tow-microvan::after {
-  /* Match the slope of the turquoise stripe on either side of the X. */
   clip-path: inset(44.196% 66.446% 39.206% 21.178%);
   transform-origin: 27.366% 50%;
   transform: translateX(45.268%) skewY(1.2deg);

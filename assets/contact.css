@@ -4,11 +4,13 @@
   --anker-taupe: #80634d;
   --anker-cream: #fbf7f1;
 }
-body.kontakt-body {
+
+body.contact-page {
   background: var(--anker-cream);
   color: var(--anker-navy);
 }
-.kontakt-modern-page {
+
+.contact-main {
   min-height: calc(100svh - var(--header-height));
   background:
     radial-gradient(circle at 3% -4%, rgba(8, 26, 57, 0.16), transparent 30%),
@@ -16,7 +18,8 @@ body.kontakt-body {
     linear-gradient(135deg, #ffffff 0%, var(--anker-cream) 42%, #eef2f7 100%);
   overflow: hidden;
 }
-.kontakt-modern-section {
+
+.contact-section {
   position: relative;
   display: grid;
   place-items: center;
@@ -24,8 +27,9 @@ body.kontakt-body {
   padding: clamp(54px, 7vw, 96px) 0;
   grid-template-columns: minmax(0, 1fr);
 }
-.kontakt-modern-section::before,
-.kontakt-modern-section::after {
+
+.contact-section::before,
+.contact-section::after {
   content: "";
   position: absolute;
   width: 132px;
@@ -35,39 +39,46 @@ body.kontakt-body {
   background-image: radial-gradient(circle, rgba(8, 26, 57, 0.18) 1.8px, transparent 2px);
   opacity: 0.55;
 }
-.kontakt-modern-section::before {
+
+.contact-section::before {
   right: 3vw;
   top: 3vw;
 }
-.kontakt-modern-section::after {
+
+.contact-section::after {
   left: 2vw;
   bottom: 3vw;
 }
-.kontakt-orb {
+
+.contact-orb {
   position: absolute;
   border-radius: 999px;
   pointer-events: none;
   filter: blur(0.2px);
 }
-.kontakt-orb-one {
+
+.orb-left {
   width: 520px;
   height: 520px;
   left: -190px;
   top: -160px;
   background: linear-gradient(135deg, rgba(8, 26, 57, 0.18), rgba(255, 255, 255, 0));
 }
-.kontakt-orb-two {
+
+.orb-right {
   width: 460px;
   height: 460px;
   right: -120px;
   bottom: -170px;
   background: linear-gradient(135deg, rgba(157, 133, 114, 0.24), rgba(255, 255, 255, 0));
 }
-.kontakt-modern-shell {
+
+.contact-wrap {
   position: relative;
   z-index: 1;
 }
-.kontakt-modern-inner {
+
+.contact-card {
   display: grid;
   grid-template-columns: minmax(320px, 0.92fr) minmax(390px, 1.08fr);
   gap: clamp(28px, 4.2vw, 70px);
@@ -81,13 +92,12 @@ body.kontakt-body {
     radial-gradient(circle at 12% 92%, rgba(157, 133, 114, 0.12), transparent 34%),
     radial-gradient(circle at 88% 8%, rgba(8, 26, 57, 0.08), transparent 36%);
   border: 1px solid rgba(255, 255, 255, 0.94);
-  box-shadow:
-    0 38px 110px rgba(8, 26, 57, 0.14),
-    inset 0 0 0 1px rgba(157, 133, 114, 0.12);
+  box-shadow: 0 38px 110px rgba(8, 26, 57, 0.14), inset 0 0 0 1px rgba(157, 133, 114, 0.12);
   backdrop-filter: blur(18px);
   position: relative;
 }
-.kontakt-modern-inner::before {
+
+.contact-card::before {
   content: "";
   position: absolute;
   inset: 14px;
@@ -96,13 +106,15 @@ body.kontakt-body {
   pointer-events: none;
   border-color: rgba(157, 133, 114, 0.22);
 }
-.kontakt-copy-card,
-.kontakt-form-panel {
+
+.contact-copy,
+.contact-panel {
   position: relative;
   z-index: 1;
   min-width: 0;
 }
-.kontakt-kicker {
+
+.contact-kicker {
   display: inline-flex;
   align-items: center;
   gap: 11px;
@@ -114,13 +126,15 @@ body.kontakt-body {
   font-weight: 900;
   color: var(--anker-taupe);
 }
-.kontakt-kicker span {
+
+.contact-kicker span {
   width: 31px;
   height: 2px;
   border-radius: 999px;
   background: linear-gradient(90deg, var(--anker-taupe), var(--anker-navy));
 }
-.kontakt-copy-card h1 {
+
+.contact-copy h1 {
   margin: 0;
   font-family: Montserrat, Arial, sans-serif;
   font-weight: 850;
@@ -132,7 +146,8 @@ body.kontakt-body {
   font-size: clamp(40px, 5.25vw, 74px);
   overflow-wrap: anywhere;
 }
-.kontakt-lead {
+
+.contact-lead {
   max-width: 520px;
   margin: 24px 0 0;
   font-family: "Montserrat", Arial, sans-serif;
@@ -141,13 +156,15 @@ body.kontakt-body {
   font-weight: 500;
   color: #625f5b;
 }
-.kontakt-pill-list {
+
+.contact-links {
   display: grid;
   gap: 14px;
   margin-top: 34px;
   max-width: 330px;
 }
-.kontakt-pill {
+
+.contact-link {
   display: flex;
   align-items: center;
   gap: 14px;
@@ -157,19 +174,19 @@ body.kontakt-body {
   border: 1px solid rgba(14, 129, 151, 0.14);
   font-family: "Montserrat", Arial, sans-serif;
   font-size: 14px;
-  transition:
-    transform 0.2s ease,
-    box-shadow 0.2s ease;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
   background: rgba(255, 255, 255, 0.94);
   border-color: rgba(157, 133, 114, 0.2);
   color: var(--anker-navy);
   box-shadow: 0 18px 44px rgba(8, 26, 57, 0.09);
 }
-.kontakt-pill:hover {
+
+.contact-link:hover {
   transform: translateY(-2px);
   box-shadow: 0 24px 56px rgba(8, 26, 57, 0.14);
 }
-.kontakt-pill-icon {
+
+.contact-icon {
   width: 38px;
   height: 38px;
   display: inline-grid;
@@ -179,11 +196,10 @@ body.kontakt-body {
   font-size: 17px;
   background: linear-gradient(135deg, var(--anker-navy), var(--anker-navy-2));
   color: #fff;
-  box-shadow:
-    inset 0 0 0 1px rgba(255, 255, 255, 0.2),
-    0 10px 20px rgba(8, 26, 57, 0.22);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.2), 0 10px 20px rgba(8, 26, 57, 0.22);
 }
-.kontakt-form-panel {
+
+.contact-panel {
   border-radius: 26px;
   padding: clamp(24px, 3.2vw, 38px);
   background:
@@ -193,7 +209,8 @@ body.kontakt-body {
   box-shadow: 0 30px 78px rgba(8, 26, 57, 0.12);
   min-width: 0;
 }
-.kontakt-form-panel form {
+
+.contact-panel form {
   padding: 0;
   margin: 0;
   scroll-margin-top: 14px;
@@ -201,7 +218,8 @@ body.kontakt-body {
   background: transparent;
   box-shadow: none;
 }
-.kontakt-form-panel h2 {
+
+.contact-panel h2 {
   margin: 0 0 24px;
   font-family: Montserrat, Arial, sans-serif;
   font-size: clamp(25px, 3vw, 34px);
@@ -210,18 +228,22 @@ body.kontakt-body {
   color: var(--anker-navy);
   font-weight: 850;
 }
-.km-form-grid {
+
+.form-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 14px;
 }
-.km-field {
+
+.form-field {
   min-width: 0;
 }
-.km-field-full {
+
+.field-wide {
   grid-column: 1 / -1;
 }
-.km-field label {
+
+.form-field label {
   position: absolute;
   width: 1px;
   height: 1px;
@@ -229,9 +251,10 @@ body.kontakt-body {
   clip: rect(0 0 0 0);
   white-space: nowrap;
 }
-.km-field input,
-.km-field textarea,
-.km-field select {
+
+.form-field input,
+.form-field textarea,
+.form-field select {
   width: 100%;
   border-radius: 14px;
   border: 1px solid rgba(7, 84, 107, 0.18);
@@ -241,32 +264,33 @@ body.kontakt-body {
   font-family: "Montserrat", Arial, sans-serif;
   font-size: 14px;
   font-weight: 600;
-  transition:
-    border-color 0.18s ease,
-    box-shadow 0.18s ease,
-    background 0.18s ease;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
   border-color: rgba(8, 26, 57, 0.15);
   background: rgba(255, 255, 255, 0.92);
   color: var(--anker-navy);
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.92);
 }
-.km-field input::placeholder,
-.km-field textarea::placeholder {
+
+.form-field input::placeholder,
+.form-field textarea::placeholder {
   opacity: 1;
   color: #58677b;
 }
-.km-field input:focus,
-.km-field textarea:focus,
-.km-field select:focus {
+
+.form-field input:focus,
+.form-field textarea:focus,
+.form-field select:focus {
   border-color: var(--anker-taupe);
   background: #fff;
   box-shadow: 0 0 0 4px rgba(157, 133, 114, 0.16);
 }
-.km-field textarea {
+
+.form-field textarea {
   min-height: 128px;
   resize: vertical;
 }
-.kontakt-consent {
+
+.form-consent {
   display: grid;
   grid-template-columns: 18px 1fr;
   gap: 12px;
@@ -278,7 +302,8 @@ body.kontakt-body {
   line-height: 1.55;
   color: #5f6269;
 }
-.kontakt-consent input {
+
+.form-consent input {
   width: 18px;
   height: 18px;
   min-height: 0;
@@ -286,7 +311,8 @@ body.kontakt-body {
   margin: 2px 0 0;
   accent-color: var(--anker-navy);
 }
-.kontakt-note {
+
+.contact-note {
   margin: 15px 0 0;
   font-family: "Montserrat", Arial, sans-serif;
   font-size: 12.5px;
@@ -294,7 +320,8 @@ body.kontakt-body {
   line-height: 1.55;
   color: #7b736e;
 }
-.kontakt-submit {
+
+.form-submit {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -307,19 +334,19 @@ body.kontakt-body {
   font-size: 14px;
   font-weight: 900;
   cursor: pointer;
-  transition:
-    transform 0.18s ease,
-    box-shadow 0.18s ease;
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
   background: linear-gradient(135deg, var(--anker-navy) 0%, var(--anker-navy-2) 66%, var(--anker-taupe) 150%);
   color: #fff;
   box-shadow: 0 20px 40px rgba(8, 26, 57, 0.22);
   border-radius: 26px;
 }
-.kontakt-submit:hover {
+
+.form-submit:hover {
   transform: translateY(-2px);
   box-shadow: 0 26px 52px rgba(8, 26, 57, 0.28);
 }
-.kontakt-modern-inner::after {
+
+.contact-card::after {
   content: "";
   position: absolute;
   left: clamp(20px, 7vw, 108px);
@@ -332,10 +359,12 @@ body.kontakt-body {
   z-index: 0;
   filter: grayscale(1);
 }
-.kontakt-pill:nth-child(2) .kontakt-pill-icon {
+
+.contact-link:nth-child(2) .contact-icon {
   background: linear-gradient(135deg, var(--anker-navy), var(--anker-navy-2));
 }
-.kontakt-form-panel h2::after {
+
+.contact-panel h2::after {
   content: "";
   display: block;
   width: 62px;
@@ -344,21 +373,25 @@ body.kontakt-body {
   border-radius: 99px;
   background: linear-gradient(90deg, var(--anker-taupe), rgba(157, 133, 114, 0.18));
 }
-.kontakt-submit:disabled {
+
+.form-submit:disabled {
   cursor: wait;
   opacity: 0.75;
 }
-.kontakt-form-panel :is(input, select, textarea) {
+
+.contact-panel :is(input, select, textarea) {
   scroll-margin-top: 14px;
 }
-.kontakt-form-panel .kontakt-note {
+
+.contact-panel .contact-note {
   margin: 12px 0 0;
   color: #585e68;
   font-size: 13px;
   line-height: 1.55;
   font-weight: 500;
 }
-.form-contact-message {
+
+.form-status {
   margin: 18px 0 0;
   padding: 16px;
   border-radius: 16px;
@@ -371,32 +404,39 @@ body.kontakt-body {
   background: #fcf6ef;
   border: 1px solid #e8daca;
 }
-.form-contact-message[hidden] {
+
+.form-status[hidden] {
   display: none;
 }
+
 #formResult[data-state="success"] {
   background: #eaf6ef;
   color: #15583f;
   border-color: #c6e4d4;
 }
+
 #formResult[data-state="unconfirmed"] {
   background: #fcf6ef;
   color: #081a39;
   border-color: #e8daca;
 }
+
 #formResult #formStatusText {
   color: inherit;
 }
-.form-contact-message p {
+
+.form-status p {
   margin: 0 0 6px;
   line-height: inherit;
   font-size: inherit;
 }
-.form-contact-message strong {
+
+.form-status strong {
   display: block;
   margin: 0 0 5px;
 }
-.form-contact-message a {
+
+.form-status a {
   display: flex;
   align-items: center;
   gap: 9px;
@@ -410,10 +450,12 @@ body.kontakt-body {
   font-size: 14px;
   font-weight: 700;
 }
-.form-contact-message a:hover {
+
+.form-status a:hover {
   text-decoration-color: currentColor;
 }
-.form-contact-message svg {
+
+.form-status svg {
   flex: none;
   width: 18px;
   height: 18px;
@@ -423,91 +465,113 @@ body.kontakt-body {
   stroke-linejoin: round;
   stroke-width: 1.8;
 }
-.kontakt-consent a,
-.kontakt-note a {
+
+.form-consent a,
+.contact-note a {
   text-decoration: underline;
   text-underline-offset: 2px;
 }
-.kontakt-pill-icon svg {
+
+.contact-icon svg {
   width: 21px;
   height: 21px;
   stroke: currentColor;
   fill: none;
   stroke-width: 1.8;
 }
-.kontakt-pill strong {
+
+.contact-link strong {
   overflow-wrap: anywhere;
 }
-.kontakt-form-panel textarea {
+
+.contact-panel textarea {
   resize: vertical;
 }
+
 @media (max-width: 980px) {
-  .kontakt-modern-section {
+  .contact-section {
     min-height: auto;
     padding: 46px 0 68px;
   }
-  .kontakt-modern-inner {
+
+  .contact-card {
     grid-template-columns: 1fr;
   }
-  .kontakt-copy-card h1 {
+
+  .contact-copy h1 {
     font-size: clamp(42px, 10vw, 68px);
   }
 }
+
 @media (max-width: 680px) {
-  .kontakt-modern-section {
+  .contact-section {
     padding: 24px 0 44px;
   }
-  .kontakt-modern-inner {
+
+  .contact-card {
     border-radius: 26px;
     grid-template-columns: minmax(0, 1fr);
     padding: clamp(12px, 4vw, 25px);
   }
-  .kontakt-modern-inner::before {
+
+  .contact-card::before {
     inset: 8px;
     border-radius: 20px;
   }
-  .kontakt-copy-card h1 {
+
+  .contact-copy h1 {
     font-size: clamp(30px, 10.6vw, 48px);
   }
-  .kontakt-lead {
+
+  .contact-lead {
     font-size: 14.5px;
     line-height: 1.7;
   }
-  .kontakt-form-panel {
+
+  .contact-panel {
     border-radius: 22px;
     padding: clamp(13px, 4vw, 20px);
   }
-  .km-form-grid {
+
+  .form-grid {
     grid-template-columns: minmax(0, 1fr);
   }
-  .kontakt-pill-list {
+
+  .contact-links {
     max-width: none;
   }
-  .kontakt-pill {
+
+  .contact-link {
     font-size: clamp(11px, 3.2vw, 14px);
   }
-  .kontakt-submit {
+
+  .form-submit {
     width: 100%;
   }
-  .km-field input,
-  .km-field textarea,
-  .km-field select {
+
+  .form-field input,
+  .form-field textarea,
+  .form-field select {
     font-size: 16px;
   }
 }
+
 @media (max-width: 440px) {
-  .form-contact-message {
+  .form-status {
     padding: 12px;
   }
-  .form-contact-message a {
+
+  .form-status a {
     font-size: 13px;
   }
 }
+
 @media (max-width: 365px) {
-  .form-contact-message a {
+  .form-status a {
     font-size: 12px;
   }
-  .form-contact-message svg {
+
+  .form-status svg {
     display: none;
   }
 }

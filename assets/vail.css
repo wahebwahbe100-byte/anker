@@ -1,133 +1,292 @@
-.vail-page .luxon-hero {
-  grid-template-columns: minmax(0,1fr) minmax(0,1.08fr);
-  column-gap:clamp(24px,5.2vw,80px);
-  max-width:1120px;
+.vail-page .model-hero {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr);
+  column-gap: clamp(24px, 5.2vw, 80px);
+  max-width: 1120px;
 }
-.vail-page .luxon-hero h1 {font-size:clamp(46px,5.1vw,76px)}
-.vail-page .luxon-hero h1 span {
-  display:block;
-  font-size:.72em;
-  letter-spacing:-.03em;
-  margin-top:.08em;
+
+.vail-page .model-hero h1 {
+  font-size: clamp(46px, 5.1vw, 76px);
 }
-.vail-page .model-overview {padding-bottom:0}
-.vail-page .model-price strong {font-size:clamp(23px,2.1vw,29px);letter-spacing:-.03em;}
-.vail-page .model-price > div {margin:0}
-.vail-page .luxon-hero .slider {aspect-ratio:1.13}
-.vail-page .luxon-hero .slide img {object-fit:cover;object-position:center 55%}
-.vail-page .luxon-hero .slide:first-child img {object-position:center 62%}
-.vail-page .luxon-hero .thumb {flex:1 1 0;min-width:0}
-.vail-page .luxon-hero .thumb img {object-fit:cover;object-position:center 60%;}
-.vail-warranty,.vail-end {
-  display:flex;
-  align-items:center;
-  gap:20px;
-  padding:clamp(24px,3vw,36px);
-  border-radius:20px;
+
+.vail-page .model-hero h1 span {
+  display: block;
+  font-size: 0.72em;
+  letter-spacing: -0.03em;
+  margin-top: 0.08em;
 }
+
+.vail-page .model-overview {
+  padding-bottom: 0;
+}
+
+.vail-page .model-price strong {
+  font-size: clamp(23px, 2.1vw, 29px);
+  letter-spacing: -0.03em;
+}
+
+.vail-page .model-price > div {
+  margin: 0;
+}
+
+.vail-page .model-hero .gallery-slides {
+  aspect-ratio: 1.13;
+}
+
+.vail-page .model-hero .gallery-slide img {
+  object-fit: cover;
+  object-position: center 55%;
+}
+
+.vail-page .model-hero .gallery-slide:first-child img {
+  object-position: center 62%;
+}
+
+.vail-page .model-hero .gallery-thumb {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.vail-page .model-hero .gallery-thumb img {
+  object-fit: cover;
+  object-position: center 60%;
+}
+
+.vail-warranty,
+.vail-cta {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: clamp(24px, 3vw, 36px);
+  border-radius: 20px;
+}
+
 .vail-warranty {
-  width:min(1120px,100% - clamp(40px,8vw,116px));
-  margin:clamp(40px,4.7vw,68px) auto 0;
-  background:var(--ink);
-  color:white;
+  width: min(1120px, 100% - clamp(40px, 8vw, 116px));
+  margin: clamp(40px, 4.7vw, 68px) auto 0;
+  background: var(--ink);
+  color: white;
 }
-.vail-page .vail-warranty svg {color:#ffda8b;width:46px;height:46px;stroke-width:1.45}
-.vail-page .vail-warranty h2 {color:white;font-size:clamp(23px,2.3vw,30px);margin-bottom:6px}
-.vail-warranty p {color:#e1e6f0;font-size:15px;line-height:1.6}
+
+.vail-page .vail-warranty svg {
+  color: #ffda8b;
+  width: 46px;
+  height: 46px;
+  stroke-width: 1.45;
+}
+
+.vail-page .vail-warranty h2 {
+  color: white;
+  font-size: clamp(23px, 2.3vw, 30px);
+  margin-bottom: 6px;
+}
+
+.vail-warranty p {
+  color: #e1e6f0;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
 .vail-specs {
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:0 6%;
-  padding:10px clamp(18px,2.5vw,36px);
-  border:1px solid var(--rule);
-  border-radius:20px;
-  background:white;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0 6%;
+  padding: 10px clamp(18px, 2.5vw, 36px);
+  border: 1px solid var(--rule);
+  border-radius: 20px;
+  background: white;
 }
-.vail-specs dl>div {
-  display:flex;
-  justify-content:space-between;
-  align-items:baseline;
-  gap:12px;
-  padding:13px 0;
-  line-height:1.45;
+
+.vail-specs dl > div {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  padding: 13px 0;
+  line-height: 1.45;
 }
-.vail-specs dl>div+div {border-top:1px solid var(--rule)}
-.vail-specs dt {color:var(--body);font-size:15px;overflow-wrap:anywhere}
-.vail-specs dd {font-size:16px;font-weight:650;text-align:right;white-space:nowrap}
-.vail-end {justify-content:space-between;background:#efe9e1;margin-top:32px;flex-wrap:wrap}
-.vail-end strong {font:700 clamp(24px,2.6vw,34px)/1.1 Georgia,serif;letter-spacing:-.035em;}
-@media(max-width:920px) {
-  .vail-page .luxon-hero {grid-template-columns:minmax(0,1fr);max-width:690px}
-  .vail-page .luxon-hero h1 {font-size:clamp(32px,6.6vw,46px)}
-  .vail-page .luxon-hero h1 span {display:inline;font-size:inherit}
-  .vail-page .luxon-hero .slider {aspect-ratio:1.21}
-  .vail-warranty {width:min(690px,100% - 40px)}
-  .vail-specs {grid-template-columns:minmax(0,1fr)}
-  .vail-specs dl+dl {border-top:1px solid var(--rule)}
+
+.vail-specs dl > div + div {
+  border-top: 1px solid var(--rule);
 }
-@media(max-width:600px) {
-  .vail-page .luxon-hero h1 {font-size:clamp(23px,7.3vw,41px)}
-  .vail-page .luxon-hero .slider {aspect-ratio:1.08}
-  .vail-page .model-actions {justify-content:flex-start;gap:10px 20px}
+
+.vail-specs dt {
+  color: var(--body);
+  font-size: 15px;
+  overflow-wrap: anywhere;
+}
+
+.vail-specs dd {
+  font-size: 16px;
+  font-weight: 650;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.vail-cta {
+  justify-content: space-between;
+  background: #efe9e1;
+  margin-top: 32px;
+  flex-wrap: wrap;
+}
+
+.vail-cta strong {
+  font: 700 clamp(24px, 2.6vw, 34px)/1.1 Georgia, serif;
+  letter-spacing: -0.035em;
+}
+
+@media (max-width: 920px) {
+  .vail-page .model-hero {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 690px;
+  }
+
+  .vail-page .model-hero h1 {
+    font-size: clamp(32px, 6.6vw, 46px);
+  }
+
+  .vail-page .model-hero h1 span {
+    display: inline;
+    font-size: inherit;
+  }
+
+  .vail-page .model-hero .gallery-slides {
+    aspect-ratio: 1.21;
+  }
+
   .vail-warranty {
-    display:grid;
-    grid-template-columns:auto minmax(0,1fr);
-    gap:7px 8px;
-    width:calc(100% - 32px);
-    margin-top:20px;
-    padding:14px clamp(13px,4vw,18px);
-    border-radius:16px;
+    width: min(690px, 100% - 40px);
   }
-  .vail-warranty > div {display:contents}
-  .vail-page .vail-warranty svg {width:22px;height:22px;stroke-width:1.7}
+
+  .vail-specs {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .vail-specs dl + dl {
+    border-top: 1px solid var(--rule);
+  }
+}
+
+@media (max-width: 600px) {
+  .vail-page .model-hero h1 {
+    font-size: clamp(23px, 7.3vw, 41px);
+  }
+
+  .vail-page .model-hero .gallery-slides {
+    aspect-ratio: 1.08;
+  }
+
+  .vail-page .model-actions {
+    justify-content: flex-start;
+    gap: 10px 20px;
+  }
+
+  .vail-warranty {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 7px 8px;
+    width: calc(100% - 32px);
+    margin-top: 20px;
+    padding: 14px clamp(13px, 4vw, 18px);
+    border-radius: 16px;
+  }
+
+  .vail-warranty > div {
+    display: contents;
+  }
+
+  .vail-page .vail-warranty svg {
+    width: 22px;
+    height: 22px;
+    stroke-width: 1.7;
+  }
+
   .vail-page .vail-warranty h2 {
-    margin:0;
-    font-size:clamp(16px,4.7vw,18px);
-    line-height:1.22;
-    text-wrap:balance;
-    overflow-wrap:anywhere;
+    margin: 0;
+    font-size: clamp(16px, 4.7vw, 18px);
+    line-height: 1.22;
+    text-wrap: balance;
+    overflow-wrap: anywhere;
   }
+
   .vail-page .vail-warranty p {
-    grid-column:1 / -1;
-    font-size:14px;
-    line-height:1.45;
-    text-wrap:pretty;
-    overflow-wrap:anywhere;
+    grid-column: 1 / -1;
+    font-size: 14px;
+    line-height: 1.45;
+    text-wrap: pretty;
+    overflow-wrap: anywhere;
   }
-  .vail-specs dt,.vail-specs dd {font-size:14px}
-  .vail-end {text-align:center;justify-content:center;gap:14px}
-  .vail-end .luxon-cta {width:100%}
+
+  .vail-specs dt,
+  .vail-specs dd {
+    font-size: 14px;
+  }
+
+  .vail-cta {
+    text-align: center;
+    justify-content: center;
+    gap: 14px;
+  }
+
+  .vail-cta .model-cta {
+    width: 100%;
+  }
 }
 
-.vail-page .luxon-hero .thumb {flex:1 0 52px}
-.vail-page[data-page="wohnwagen-vail-360x"] .luxon-hero .slider {aspect-ratio:4/3}
-.vail-page[data-page="wohnwagen-vail-300x"] .luxon-hero .slide:first-child img {object-position:center 62%}
-.vail-page[data-page="wohnwagen-vail-300x"] .luxon-hero .slide:not(:first-child) {background:#0d1e36}
-.vail-page[data-page="wohnwagen-vail-370-f"] .luxon-hero .slide:first-child img {object-position:center 58%}
-.vail-specs dl {margin:0;min-width:0}
-.vail-specs dd {margin:0}
-@media (max-width:380px) {
-  .vail-specs {padding:8px 11px}
-  .vail-specs dt, .vail-specs dd {font-size:13px}
+.vail-page .model-hero .gallery-thumb {
+  flex: 1 0 52px;
 }
 
-/* VAIL X-series floor plans. Native controls also work offline and without JS. */
+.vail-page[data-page="wohnwagen-vail-360x"] .model-hero .gallery-slides {
+  aspect-ratio: 4/3;
+}
+
+.vail-page[data-page="wohnwagen-vail-300x"] .model-hero .gallery-slide:first-child img {
+  object-position: center 62%;
+}
+
+.vail-page[data-page="wohnwagen-vail-300x"] .model-hero .gallery-slide:not(:first-child) {
+  background: #0d1e36;
+}
+
+.vail-page[data-page="wohnwagen-vail-370-f"] .model-hero .gallery-slide:first-child img {
+  object-position: center 58%;
+}
+
+.vail-specs dl {
+  margin: 0;
+  min-width: 0;
+}
+
+.vail-specs dd {
+  margin: 0;
+}
+
+@media (max-width: 380px) {
+  .vail-specs {
+    padding: 8px 11px;
+  }
+
+  .vail-specs dt,
+  .vail-specs dd {
+    font-size: 13px;
+  }
+}
+
 .vail-plan {
   position: relative;
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, .98fr);
-  grid-template-areas:
-    "drawing intro"
-    "drawing switch"
-    "drawing measures";
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.98fr);
+  grid-template-areas: "drawing intro" "drawing switch" "drawing measures";
   grid-template-rows: 1fr auto 1fr;
   column-gap: clamp(36px, 6vw, 88px);
   row-gap: 22px;
 }
+
 .vail-plan .plan-intro {
   grid-area: intro;
   align-self: end;
 }
+
 .vail-plan .plan-intro p {
   margin-top: 12px;
   max-width: 46ch;
@@ -136,6 +295,7 @@
   color: var(--body);
   text-wrap: pretty;
 }
+
 .vail-plan .plan-choice {
   position: absolute;
   width: 1px;
@@ -146,6 +306,7 @@
   overflow: hidden;
   white-space: nowrap;
 }
+
 .vail-plan .plan-switch {
   grid-area: switch;
   display: inline-flex;
@@ -155,6 +316,7 @@
   border-radius: 40px;
   background: white;
 }
+
 .plan-switch label {
   display: flex;
   align-items: center;
@@ -169,17 +331,23 @@
   user-select: none;
   touch-action: manipulation;
 }
-.plan-switch label:hover { background: var(--paper); }
+
+.plan-switch label:hover {
+  background: var(--paper);
+}
+
 #plan-tag:checked ~ .plan-switch [for="plan-tag"],
 #plan-nacht:checked ~ .plan-switch [for="plan-nacht"] {
   color: white;
   background: var(--ink);
 }
+
 #plan-tag:focus-visible ~ .plan-switch [for="plan-tag"],
 #plan-nacht:focus-visible ~ .plan-switch [for="plan-nacht"] {
   outline: 3px solid #d38c2b;
   outline-offset: 2px;
 }
+
 .vail-plan .plan-view {
   grid-area: drawing;
   display: grid;
@@ -191,22 +359,29 @@
   background: white;
   box-shadow: 0 10px 24px #081a3909;
 }
+
 .vail-plan .plan-view img {
   grid-area: 1 / 1;
   width: 100%;
   height: clamp(384px, 34vw, 452px);
   object-fit: contain;
 }
-#plan-tag:checked ~ .plan-view .plan-nacht,
-#plan-nacht:checked ~ .plan-view .plan-tag { display: none; }
-.vail-plan .plan-measures {
+
+#plan-tag:checked ~ .plan-view .plan-night,
+#plan-nacht:checked ~ .plan-view .plan-day {
+  display: none;
+}
+
+.vail-plan .plan-dimensions {
   grid-area: measures;
   align-self: start;
 }
-.plan-measures dl {
+
+.plan-dimensions dl {
   border-block: 1px solid var(--rule);
 }
-.plan-measures dl > div {
+
+.plan-dimensions dl > div {
   display: flex;
   justify-content: space-between;
   align-items: baseline;
@@ -215,31 +390,62 @@
   line-height: 1.45;
   font-size: clamp(16px, 1.3vw, 18px);
 }
-.plan-measures dl > div + div { border-top: 1px solid var(--rule); }
-.plan-measures dd { font-weight: 650; white-space: nowrap; }
-.plan-measures .plan-note {
+
+.plan-dimensions dl > div + div {
+  border-top: 1px solid var(--rule);
+}
+
+.plan-dimensions dd {
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+.plan-dimensions .plan-note {
   margin-top: 13px;
   color: var(--body);
   font-size: 14px;
   text-wrap: pretty;
 }
+
 @media (min-width: 921px) and (max-width: 1140px) {
-  .vail-page .model-actions.with-plan { column-gap: 14px; }
-  .vail-page .model-actions.with-plan .luxon-cta { padding-inline: 16px; }
+  .vail-page .model-actions.with-plan {
+    column-gap: 14px;
+  }
+
+  .vail-page .model-actions.with-plan .model-cta {
+    padding-inline: 16px;
+  }
 }
-@media (max-width: 482px), (min-width: 921px) and (max-width: 985px) {
+
+@media (max-width: 482px),
+(min-width: 921px) and (max-width: 985px) {
   .vail-page .model-actions.with-plan {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 4px 10px;
   }
-  .model-actions.with-plan .luxon-cta { grid-column: 1 / -1; }
+
+  .model-actions.with-plan .model-cta {
+    grid-column: 1 / -1;
+  }
 }
+
 @media (min-width: 701px) and (max-width: 920px) {
-  .vail-plan { grid-template-columns: .88fr 1.12fr; column-gap: 26px; row-gap: 16px; }
-  .vail-plan .plan-view { padding-inline: 12px; }
-  .vail-plan .plan-measures dl > div { font-size: 15px; }
+  .vail-plan {
+    grid-template-columns: 0.88fr 1.12fr;
+    column-gap: 26px;
+    row-gap: 16px;
+  }
+
+  .vail-plan .plan-view {
+    padding-inline: 12px;
+  }
+
+  .vail-plan .plan-dimensions dl > div {
+    font-size: 15px;
+  }
 }
+
 @media (max-width: 700px) {
   .vail-plan {
     grid-template-columns: minmax(0, 1fr);
@@ -247,26 +453,56 @@
     grid-template-areas: "intro" "switch" "drawing" "measures";
     row-gap: 16px;
   }
-  .vail-plan .plan-choice { top: 25%; left: 35%; }
-  .vail-plan .plan-intro p { margin-top: 8px; font-size: 15px; }
-  .vail-plan .plan-switch { justify-self: center; }
-  .plan-switch label { min-height: 44px; padding-inline: 21px; font-size: 16px; }
-  .vail-plan .plan-view { min-height: 0; padding: 17px; border-radius: 18px; }
+
+  .vail-plan .plan-choice {
+    top: 25%;
+    left: 35%;
+  }
+
+  .vail-plan .plan-intro p {
+    margin-top: 8px;
+    font-size: 15px;
+  }
+
+  .vail-plan .plan-switch {
+    justify-self: center;
+  }
+
+  .plan-switch label {
+    min-height: 44px;
+    padding-inline: 21px;
+    font-size: 16px;
+  }
+
+  .vail-plan .plan-view {
+    min-height: 0;
+    padding: 17px;
+    border-radius: 18px;
+  }
+
   .vail-plan .plan-view img {
     height: clamp(260px, 91vw, 390px);
     height: clamp(260px, min(91vw, 44svh), 390px);
   }
-  .plan-measures dl > div { font-size: 15px; padding-block: 12px; }
-  .plan-measures .plan-note { margin-top: 10px; font-size: 13px; }
+
+  .plan-dimensions dl > div {
+    font-size: 15px;
+    padding-block: 12px;
+  }
+
+  .plan-dimensions .plan-note {
+    margin-top: 10px;
+    font-size: 13px;
+  }
 }
 
-/* The native radio group controls the plan and its surroundings together. */
 .vail-plan {
   isolation: isolate;
   --switch-time: 320ms;
   --edge: clamp(12px, 2vw, 32px);
   scroll-margin-top: calc(var(--edge) + 2px);
 }
+
 .vail-plan::before {
   content: "";
   position: absolute;
@@ -278,34 +514,58 @@
   opacity: 0;
   transition: opacity var(--switch-time) ease;
 }
+
 .vail-plan:has(#plan-nacht:checked) {
   --ink: #fff;
   --body: #d3deec;
   --rule: #a7bed84a;
   color: #f5f8fc;
 }
-.vail-plan:has(#plan-nacht:checked)::before { opacity: 1; }
-.vail-plan, .vail-plan h2, .vail-plan p, .vail-plan .plan-switch,
-.vail-plan .plan-switch label, .vail-plan .plan-view, .plan-measures dl, .plan-measures dl > div {
-  transition: color var(--switch-time) ease, background-color var(--switch-time) ease, border-color var(--switch-time) ease;
+
+.vail-plan:has(#plan-nacht:checked)::before {
+  opacity: 1;
 }
+
+.vail-plan,
+.vail-plan h2,
+.vail-plan p,
+.vail-plan .plan-switch,
+.vail-plan .plan-switch label,
+.vail-plan .plan-view,
+.plan-dimensions dl,
+.plan-dimensions dl > div {
+  transition:
+    color var(--switch-time) ease,
+    background-color var(--switch-time) ease,
+    border-color var(--switch-time) ease;
+}
+
 .vail-plan .plan-view {
   position: relative;
   isolation: isolate;
   overflow: hidden;
-  grid-template-columns: minmax(0,1fr);
-  background: radial-gradient(ellipse 29% 4.5% at 50% 94%, #07142361 0, transparent 75%), #e5eef5 url("grundriss-tag.svg") center / 100% 100% no-repeat;
+  grid-template-columns: minmax(0, 1fr);
+  background:
+    radial-gradient(ellipse 29% 4.5% at 50% 94%, #07142361 0, transparent 75%),
+    #e5eef5 url("grundriss-tag.svg") center / 100% 100% no-repeat;
 }
+
 .vail-plan .plan-view::before {
   content: "";
   position: absolute;
   inset: 0;
   z-index: -2;
-  background: radial-gradient(ellipse 28% 5% at 50% 94%, #0006, transparent 74%), #132945 url("grundriss-nacht.svg") center / 100% 100% no-repeat;
+  background:
+    radial-gradient(ellipse 28% 5% at 50% 94%, #0006, transparent 74%),
+    #132945 url("grundriss-nacht.svg") center / 100% 100% no-repeat;
   opacity: 0;
   transition: opacity var(--switch-time) ease;
 }
-#plan-nacht:checked ~ .plan-view::before { opacity: 1; }
+
+#plan-nacht:checked ~ .plan-view::before {
+  opacity: 1;
+}
+
 .vail-plan .plan-view::after {
   content: "";
   position: absolute;
@@ -315,25 +575,42 @@
   border-radius: 50%;
   left: 14%;
   top: 13%;
-  transform: translate(-50%,-50%);
+  transform: translate(-50%, -50%);
   background: #fffef4;
   box-shadow: 0 0 24px #fff3acb0;
 }
+
 #plan-nacht:checked ~ .plan-view::after {
   background: #fff5d8;
   box-shadow: none;
   -webkit-mask-image: radial-gradient(circle at 73% 25%, transparent 42%, #000 44%);
   mask-image: radial-gradient(circle at 73% 25%, transparent 42%, #000 44%);
 }
-#plan-nacht:checked ~ .plan-view { border-color: #3e5678; background-clip: padding-box; }
+
+#plan-nacht:checked ~ .plan-view {
+  border-color: #3e5678;
+  background-clip: padding-box;
+}
+
 #plan-nacht:checked ~ .plan-switch {
   background: #172f4d;
   border-color: #47607f;
   color: #edf4ff;
 }
-#plan-nacht:checked ~ .plan-switch [for="plan-nacht"] { color: #10233d; background: #f0f5ff; }
-#plan-nacht:checked ~ .plan-switch [for="plan-tag"]:hover { background: #264464; }
-#plan-nacht:checked ~ .plan-switch [for="plan-nacht"] svg { fill: #10233d; }
+
+#plan-nacht:checked ~ .plan-switch [for="plan-nacht"] {
+  color: #10233d;
+  background: #f0f5ff;
+}
+
+#plan-nacht:checked ~ .plan-switch [for="plan-tag"]:hover {
+  background: #264464;
+}
+
+#plan-nacht:checked ~ .plan-switch [for="plan-nacht"] svg {
+  fill: #10233d;
+}
+
 .vail-plan .plan-view img {
   width: auto;
   max-width: 100%;
@@ -341,37 +618,61 @@
   -webkit-mask-image: var(--cutout);
   mask-image: var(--cutout);
 }
-/* Remove only the surrounding paper from the original illustrations. */
+
 [data-page="wohnwagen-vail-300x"] .plan-view {
-  --outline: polygon(37.4% .5%,57.2% .5%,62.4% 11.28%,93.8% 11.28%,95.3% 14.5%,95.3% 94%,94.9% 94.7%,94% 95.1%,92.8% 95.25%,83% 95.25%,77% 96.5%,20.3% 96.5%,14% 95.25%,4% 95.25%,2.6% 95%,1.6% 94%,1.6% 14.5%,3.1% 11.28%,32.5% 11.28%);
+  --outline: polygon(37.4% 0.5%, 57.2% 0.5%, 62.4% 11.28%, 93.8% 11.28%, 95.3% 14.5%, 95.3% 94%, 94.9% 94.7%, 94% 95.1%, 92.8% 95.25%, 83% 95.25%, 77% 96.5%, 20.3% 96.5%, 14% 95.25%, 4% 95.25%, 2.6% 95%, 1.6% 94%, 1.6% 14.5%, 3.1% 11.28%, 32.5% 11.28%);
   --cutout: radial-gradient(ellipse 7.3% 4.35% at 47.4% 6.05%, transparent 98%, black 101%);
 }
+
 [data-page="wohnwagen-vail-360x"] .plan-view {
-  --outline: polygon(37.25% .5%,57.1% .5%,62.15% 10.1%,93.8% 10.1%,95.25% 11.75%,95.25% 95.1%,94.8% 95.7%,93.9% 96.1%,92.5% 96.28%,83% 96.28%,77% 96.85%,20% 96.85%,14% 96.28%,4% 96.28%,2.3% 96%,1.75% 95.2%,1.75% 11.7%,3.25% 10.1%,32.25% 10.1%);
+  --outline: polygon(37.25% 0.5%, 57.1% 0.5%, 62.15% 10.1%, 93.8% 10.1%, 95.25% 11.75%, 95.25% 95.1%, 94.8% 95.7%, 93.9% 96.1%, 92.5% 96.28%, 83% 96.28%, 77% 96.85%, 20% 96.85%, 14% 96.28%, 4% 96.28%, 2.3% 96%, 1.75% 95.2%, 1.75% 11.7%, 3.25% 10.1%, 32.25% 10.1%);
   --cutout: radial-gradient(ellipse 7.32% 3.93% at 47.3% 5.48%, transparent 98%, black 101%);
 }
+
 [data-page="wohnwagen-vail-370-f"] .plan-view {
-  --outline: polygon(30.2% .4%,69.2% .4%,74.7% 10.4%,97.3% 10.4%,99.2% 13.38%,99.2% 97.4%,98.8% 98.1%,98% 98.7%,96.8% 99.15%,95% 99.45%,5% 99.45%,3.2% 99.15%,2% 98.7%,1.2% 98.1%,.8% 97.4%,.8% 13.38%,2.2% 10.4%,25% 10.4%);
-  --cutout: radial-gradient(ellipse 7.7% 4.08% at 39% 5.55%, transparent 98%, black 101%),radial-gradient(ellipse 7.7% 4.08% at 57% 5.55%, transparent 98%, black 101%);
+  --outline: polygon(30.2% 0.4%, 69.2% 0.4%, 74.7% 10.4%, 97.3% 10.4%, 99.2% 13.38%, 99.2% 97.4%, 98.8% 98.1%, 98% 98.7%, 96.8% 99.15%, 95% 99.45%, 5% 99.45%, 3.2% 99.15%, 2% 98.7%, 1.2% 98.1%, 0.8% 97.4%, 0.8% 13.38%, 2.2% 10.4%, 25% 10.4%);
+  --cutout:
+    radial-gradient(ellipse 7.7% 4.08% at 39% 5.55%, transparent 98%, black 101%),
+    radial-gradient(ellipse 7.7% 4.08% at 57% 5.55%, transparent 98%, black 101%);
 }
+
 [data-page="wohnwagen-vail-370-f"] .plan-view img {
   -webkit-mask-composite: source-in;
   mask-composite: intersect;
 }
+
 @media (max-width: 920px) {
-  .vail-plan { --edge: 16px; }
-  .vail-plan .plan-view::after { top: 10%; }
-  .vail-plan::before { border-radius: 24px; }
-}
-@media (max-width: 700px) {
-  .vail-plan::before { inset: -20px -16px; border-radius: 0; }
-  .vail-plan .plan-view::after { top: 12%; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .vail-plan { --switch-time: 0ms; }
+  .vail-plan {
+    --edge: 16px;
+  }
+
+  .vail-plan .plan-view::after {
+    top: 10%;
+  }
+
+  .vail-plan::before {
+    border-radius: 24px;
+  }
 }
 
-.vail-page .vail-quote-price {
+@media (max-width: 700px) {
+  .vail-plan::before {
+    inset: -20px -16px;
+    border-radius: 0;
+  }
+
+  .vail-plan .plan-view::after {
+    top: 12%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .vail-plan {
+    --switch-time: 0ms;
+  }
+}
+
+.vail-page .vail-price {
   display: block;
   margin-top: 6px;
   color: #735136;
@@ -379,5 +680,8 @@
   font-weight: 700;
   line-height: 1.25;
 }
+
 .vail-page .model-price strong,
-.vail-page .vail-quote-price { white-space: nowrap; }
+.vail-page .vail-price {
+  white-space: nowrap;
+}

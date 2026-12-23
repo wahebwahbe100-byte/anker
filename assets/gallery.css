@@ -1,5 +1,4 @@
-/* Vehicle gallery. Keep the controls outside the image and the native video controls. */
-.vehicle-intro .slider-card {
+.vehicle-intro .gallery-card {
   --gold: #ffda8b;
   --gutter: clamp(9px, 1.05vw, 14px);
   --photo-ratio: 1.5;
@@ -14,6 +13,7 @@
   color: var(--navy);
   font: 500 14px/1.2 Inter, Arial, sans-serif;
 }
+
 .vehicle-intro .gallery-viewport {
   position: relative;
   overflow: hidden;
@@ -21,21 +21,24 @@
   isolation: isolate;
   touch-action: pan-y pinch-zoom;
 }
-body.model .vehicle-intro .slider-card .slider {
+
+body.model .vehicle-intro .gallery-card .gallery-slides {
   aspect-ratio: var(--photo-ratio);
   height: auto;
   min-height: 0;
   background: #14243d;
 }
-.vehicle-intro .slider-card .slide {
+
+.vehicle-intro .gallery-card .gallery-slide {
   transform: none;
-  transition: opacity .34s ease;
+  transition: opacity 0.34s ease;
   background-color: transparent;
   background-size: cover;
   background-position: center;
   overflow: hidden;
 }
-.vehicle-intro .slider-card .slide img {
+
+.vehicle-intro .gallery-card .gallery-slide img {
   cursor: zoom-in;
   display: block;
   position: relative;
@@ -45,51 +48,77 @@ body.model .vehicle-intro .slider-card .slider {
   background: transparent;
   -webkit-user-drag: none;
 }
-.vehicle-intro .slider-card .slide video {
+
+.vehicle-intro .gallery-card .gallery-slide video {
   background: #0c1930;
 }
-body.model .vehicle-intro .slider-card .slide:first-child img {
+
+body.model .vehicle-intro .gallery-card .gallery-slide:first-child img {
   object-fit: cover;
   object-position: var(--focus);
 }
-.slider-card .slide.has-backdrop::before {
+
+.gallery-card .gallery-slide.has-backdrop::before {
   content: "";
   position: absolute;
   inset: -10%;
   background: inherit;
-  filter: blur(20px) brightness(.66);
+  filter: blur(20px) brightness(0.66);
   backdrop-filter: none;
 }
-/* Individual framing for the opening photos. All other photos are shown in full. */
-:is(.micro-240-page,.mini-270-page,.eco-350-page,.new400-page) .vehicle-intro .slider-card {
+
+:is(.micro-240-page, .mini-270-page, .eco-350-page, .new-400-page) .vehicle-intro .gallery-card {
   --photo-ratio: 1.32;
 }
-.vail-page .vehicle-intro .slider-card { --photo-ratio: 1.31; --focus: 50% 57%; }
-[data-page="wohnwagen-vail-360x"] .vehicle-intro .slider-card,
-[data-page="wohnwagen-lifeplus-333"] .vehicle-intro .slider-card { --photo-ratio: 4 / 3; }
-[data-page="wohnwagen-europlus"] .vehicle-intro .slider-card { --photo-ratio: 1.22; --focus: 50% 56%; }
-[data-page="wohnwagen-luxon-s"] .vehicle-intro .slider-card { --photo-ratio: 1.42; --focus: 50% 57%; }
-:is([data-page="wohnwagen-microvan"],[data-page="wohnwagen-luxon-x"]) .vehicle-intro .slider-card {
+
+.vail-page .vehicle-intro .gallery-card {
+  --photo-ratio: 1.31;
+  --focus: 50% 57%;
+}
+
+[data-page="wohnwagen-vail-360x"] .vehicle-intro .gallery-card,
+[data-page="wohnwagen-lifeplus-333"] .vehicle-intro .gallery-card {
+  --photo-ratio: 4 / 3;
+}
+
+[data-page="wohnwagen-europlus"] .vehicle-intro .gallery-card {
+  --photo-ratio: 1.22;
+  --focus: 50% 56%;
+}
+
+[data-page="wohnwagen-luxon-s"] .vehicle-intro .gallery-card {
+  --photo-ratio: 1.42;
+  --focus: 50% 57%;
+}
+
+:is([data-page="wohnwagen-microvan"], [data-page="wohnwagen-luxon-x"]) .vehicle-intro .gallery-card {
   --photo-ratio: 16 / 9;
 }
+
 @media (max-width: 600px) {
-  .vehicle-intro .slider-card { border-radius: 21px; }
-  .vehicle-intro .gallery-viewport { border-radius: 12px; }
-  :is(.micro-240-page,.mini-270-page,.eco-350-page,.new400-page) .vehicle-intro .slider-card {
+  .vehicle-intro .gallery-card {
+    border-radius: 21px;
+  }
+
+  .vehicle-intro .gallery-viewport {
+    border-radius: 12px;
+  }
+
+  :is(.micro-240-page, .mini-270-page, .eco-350-page, .new-400-page) .vehicle-intro .gallery-card {
     --photo-ratio: 1.04;
   }
 }
 
-/* Navigation and media actions */
 .gallery-controls {
   display: flex;
   align-items: center;
   gap: 10px;
   padding: 14px 2px 13px;
 }
-.gallery-controls :is(.gallery-step,.gallery-expand-button,.gallery-film),
-.gallery-lightbox button:not(.gallery-lightbox__thumb),
-.x-film .x-film-head button {
+
+.gallery-controls :is(.gallery-step, .gallery-expand, .gallery-film),
+.lightbox button:not(.lightbox-thumb),
+.video-dialog .video-header button {
   position: static;
   inset: auto;
   z-index: auto;
@@ -108,13 +137,14 @@ body.model .vehicle-intro .slider-card .slide:first-child img {
   box-shadow: none;
   backdrop-filter: none;
   cursor: pointer;
-  transition: background .2s, color .2s, border-color .2s, scale .2s;
+  transition: background 0.2s, color 0.2s, border-color 0.2s, scale 0.2s;
   touch-action: manipulation;
   -webkit-tap-highlight-color: transparent;
 }
+
 .vehicle-intro .gallery-controls svg,
-.gallery-lightbox button svg,
-.x-film .x-film-head button svg {
+.lightbox button svg,
+.video-dialog .video-header button svg {
   display: block;
   width: 21px;
   height: 21px;
@@ -124,11 +154,13 @@ body.model .vehicle-intro .slider-card .slide:first-child img {
   stroke-linecap: round;
   stroke-linejoin: round;
 }
+
 .vehicle-intro .gallery-controls .gallery-step {
   background: var(--navy);
   color: #fff;
   border-color: transparent;
 }
+
 .gallery-controls .gallery-position {
   position: static;
   display: inline-flex;
@@ -144,8 +176,19 @@ body.model .vehicle-intro .slider-card .slide:first-child img {
   font-variant-numeric: tabular-nums;
   backdrop-filter: none;
 }
-.gallery-position b { color: var(--navy); font-size: 17px; font-weight: 720; }
-.gallery-position span { color: #596880; font-size: 13px; font-weight: 560; }
+
+.gallery-position b {
+  color: var(--navy);
+  font-size: 17px;
+  font-weight: 720;
+}
+
+.gallery-position span {
+  color: #596880;
+  font-size: 13px;
+  font-weight: 560;
+}
+
 .gallery-track {
   flex: 1;
   height: 3px;
@@ -154,6 +197,7 @@ body.model .vehicle-intro .slider-card .slide:first-child img {
   overflow: hidden;
   background: #e8ebf0;
 }
+
 .gallery-track::after {
   content: "";
   display: block;
@@ -161,9 +205,10 @@ body.model .vehicle-intro .slider-card .slide:first-child img {
   border-radius: inherit;
   background: #c8984d;
   transform-origin: left center;
-  transform: scaleX(var(--progress,0));
-  transition: transform .32s ease;
+  transform: scaleX(var(--progress, 0));
+  transition: transform 0.32s ease;
 }
+
 .vehicle-intro .gallery-controls .gallery-film {
   width: auto;
   padding: 0 16px 0 12px;
@@ -174,13 +219,15 @@ body.model .vehicle-intro .slider-card .slide:first-child img {
   color: var(--navy);
   font: 720 14px/1 Inter, Arial, sans-serif;
 }
+
 .vehicle-intro .gallery-film svg {
   width: 18px;
   height: 18px;
   fill: currentColor;
   stroke-width: 1.5;
 }
-.gallery-film .x-runtime {
+
+.gallery-film .video-duration {
   margin-left: 4px;
   padding: 1px 0 1px 10px;
   border-left: 1px solid #081a393d;
@@ -189,41 +236,106 @@ body.model .vehicle-intro .slider-card .slide:first-child img {
   font-weight: 560;
   font-variant-numeric: tabular-nums;
 }
+
 @media (hover: hover) {
-  .vehicle-intro .gallery-controls .gallery-step:hover { background: #224572; }
-  .vehicle-intro .gallery-controls .gallery-expand-button:hover { background: #eff3f8; border-color: #9daec6; }
-  .vehicle-intro .gallery-controls .gallery-film:hover { background: #ffca60; }
-}
-.gallery-controls :is(button,a):active, .gallery-lightbox button:active { scale: .94; }
-@container photos (max-width: 465px) {
-  .gallery-controls { gap: 7px; padding: 10px 0; }
-  .gallery-controls .gallery-position { gap: 3px; padding: 0; }
-  .gallery-position b { font-size: 15px; }
-  .gallery-position span { font-size: 12px; }
-  .vehicle-intro .gallery-controls .gallery-film { font-size: 13px; gap: 4px; padding: 0 11px 0 8px; }
-  .gallery-film .x-runtime { padding-left: 7px; margin-left: 3px; }
-  .gallery-track { margin-inline: 5px; }
-}
-@container photos (max-width: 371px) {
-  .gallery-controls:has(.gallery-film) .gallery-track { visibility: hidden; margin: 0; }
-}
-@container photos (max-width: 336px) {
-  .gallery-film .x-runtime { display: none; }
-  .gallery-controls { gap: 5px; }
-}
-@container photos (max-width: 285px) {
-  .gallery-controls { gap: 3px; }
-  .gallery-controls .gallery-position { gap: 2px; }
-  .vehicle-intro .gallery-controls .gallery-film { padding-inline: 5px 8px; }
-}
-@container photos (max-width: 263px) {
-  .gallery-film span { display: none; }
-  .vehicle-intro .gallery-controls .gallery-film { width: 44px; padding: 0; }
+  .vehicle-intro .gallery-controls .gallery-step:hover {
+    background: #224572;
+  }
+
+  .vehicle-intro .gallery-controls .gallery-expand:hover {
+    background: #eff3f8;
+    border-color: #9daec6;
+  }
+
+  .vehicle-intro .gallery-controls .gallery-film:hover {
+    background: #ffca60;
+  }
 }
 
-/* A complete row of previews with a distinct selection ring. */
-.vehicle-intro .slider-card .thumbs,
-.gallery-lightbox__thumbs {
+.gallery-controls :is(button, a):active,
+.lightbox button:active {
+  scale: 0.94;
+}
+
+@container photos (max-width: 465px) {
+  .gallery-controls {
+    gap: 7px;
+    padding: 10px 0;
+  }
+
+  .gallery-controls .gallery-position {
+    gap: 3px;
+    padding: 0;
+  }
+
+  .gallery-position b {
+    font-size: 15px;
+  }
+
+  .gallery-position span {
+    font-size: 12px;
+  }
+
+  .vehicle-intro .gallery-controls .gallery-film {
+    font-size: 13px;
+    gap: 4px;
+    padding: 0 11px 0 8px;
+  }
+
+  .gallery-film .video-duration {
+    padding-left: 7px;
+    margin-left: 3px;
+  }
+
+  .gallery-track {
+    margin-inline: 5px;
+  }
+}
+
+@container photos (max-width: 371px) {
+  .gallery-controls:has(.gallery-film) .gallery-track {
+    visibility: hidden;
+    margin: 0;
+  }
+}
+
+@container photos (max-width: 336px) {
+  .gallery-film .video-duration {
+    display: none;
+  }
+
+  .gallery-controls {
+    gap: 5px;
+  }
+}
+
+@container photos (max-width: 285px) {
+  .gallery-controls {
+    gap: 3px;
+  }
+
+  .gallery-controls .gallery-position {
+    gap: 2px;
+  }
+
+  .vehicle-intro .gallery-controls .gallery-film {
+    padding-inline: 5px 8px;
+  }
+}
+
+@container photos (max-width: 263px) {
+  .gallery-film span {
+    display: none;
+  }
+
+  .vehicle-intro .gallery-controls .gallery-film {
+    width: 44px;
+    padding: 0;
+  }
+}
+
+.vehicle-intro .gallery-card .gallery-thumbs,
+.lightbox-thumbs {
   --gap: 8px;
   --columns: 6;
   --ring: #b47b25;
@@ -241,10 +353,14 @@ body.model .vehicle-intro .slider-card .slide:first-child img {
   scrollbar-width: none;
   scroll-snap-type: x mandatory;
 }
-.slider-card .thumbs::-webkit-scrollbar,
-.gallery-lightbox__thumbs::-webkit-scrollbar { display: none; }
-.vehicle-intro .slider-card .thumbs .thumb,
-.gallery-lightbox .gallery-lightbox__thumb {
+
+.gallery-card .gallery-thumbs::-webkit-scrollbar,
+.lightbox-thumbs::-webkit-scrollbar {
+  display: none;
+}
+
+.vehicle-intro .gallery-card .gallery-thumbs .gallery-thumb,
+.lightbox .lightbox-thumb {
   position: relative;
   display: block;
   flex: 1 0 calc((100% + var(--gap)) / var(--columns) - var(--gap));
@@ -261,10 +377,11 @@ body.model .vehicle-intro .slider-card .slide:first-child img {
   cursor: pointer;
   box-shadow: none;
   transform: none;
-  transition: opacity .2s;
+  transition: opacity 0.2s;
 }
-.vehicle-intro .slider-card .thumbs .thumb img,
-.gallery-lightbox__thumb img {
+
+.vehicle-intro .gallery-card .gallery-thumbs .gallery-thumb img,
+.lightbox-thumb img {
   display: block;
   width: 100%;
   height: 100%;
@@ -272,10 +389,14 @@ body.model .vehicle-intro .slider-card .slide:first-child img {
   user-select: none;
   -webkit-user-drag: none;
 }
-.vehicle-intro .slider-card .thumbs .thumb:not(.active):not(:hover),
-.gallery-lightbox__thumb:not(.is-active):not(:hover) { opacity: .8; }
-.slider-card .thumb.active::before,
-.gallery-lightbox__thumb.is-active::before {
+
+.vehicle-intro .gallery-card .gallery-thumbs .gallery-thumb:not(.is-active):not(:hover),
+.lightbox-thumb:not(.is-active):not(:hover) {
+  opacity: 0.8;
+}
+
+.gallery-card .gallery-thumb.is-active::before,
+.lightbox-thumb.is-active::before {
   content: "";
   position: absolute;
   z-index: 1;
@@ -284,32 +405,49 @@ body.model .vehicle-intro .slider-card .slide:first-child img {
   box-shadow: inset 0 0 0 2px var(--ring), inset 0 0 0 4px var(--inner);
   pointer-events: none;
 }
-.gallery-lightbox__thumb.thumb-video::after, .slider-card .thumb-video::after {
+
+.lightbox-thumb.video-preview::after,
+.gallery-card .video-preview::after {
   content: "";
   background: #05193685 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M7 4L20 12 7 20Z' fill='white'/%3E%3C/svg%3E") no-repeat center / 24px;
 }
+
 .gallery-controls :focus-visible,
-.gallery-lightbox button:focus-visible,
-.x-film .x-film-head button:focus-visible {
+.lightbox button:focus-visible,
+.video-dialog .video-header button:focus-visible {
   outline: 3px solid #c48320;
   outline-offset: 2px;
 }
-.slider-card .thumbs .thumb:focus-visible,
-.gallery-lightbox .gallery-lightbox__thumb:focus-visible {
+
+.gallery-card .gallery-thumbs .gallery-thumb:focus-visible,
+.lightbox .lightbox-thumb:focus-visible {
   outline: 3px solid #d08716;
   outline-offset: -5px;
 }
+
 @container photos (max-width: 514px) {
-  .vehicle-intro .slider-card .thumbs { --columns: 5; --gap: 7px; }
-}
-@container photos (max-width: 373px) {
-  .vehicle-intro .slider-card .thumbs { --columns: 4; --gap: 6px; }
-  .vehicle-intro .slider-card .thumbs .thumb { border-radius: 9px; }
+  .vehicle-intro .gallery-card .gallery-thumbs {
+    --columns: 5;
+    --gap: 7px;
+  }
 }
 
-/* Full-size view: give the photograph the available height, with a separate control area. */
-body.gallery-lightbox-open { overflow: hidden; }
-dialog.gallery-lightbox {
+@container photos (max-width: 373px) {
+  .vehicle-intro .gallery-card .gallery-thumbs {
+    --columns: 4;
+    --gap: 6px;
+  }
+
+  .vehicle-intro .gallery-card .gallery-thumbs .gallery-thumb {
+    border-radius: 9px;
+  }
+}
+
+body.lightbox-open {
+  overflow: hidden;
+}
+
+dialog.lightbox {
   position: fixed;
   inset: 0;
   width: 100%;
@@ -325,11 +463,13 @@ dialog.gallery-lightbox {
   background: transparent;
   font: 520 14px/1.35 Inter, Arial, sans-serif;
 }
-.gallery-lightbox::backdrop {
+
+.lightbox::backdrop {
   background: #041126f5;
   backdrop-filter: blur(12px);
 }
-.gallery-lightbox__dialog {
+
+.lightbox-inner {
   display: grid;
   grid-template-rows: auto minmax(0, 1fr) auto;
   gap: 16px;
@@ -338,19 +478,31 @@ dialog.gallery-lightbox {
   margin: auto;
   pointer-events: none;
 }
-.gallery-lightbox__toolbar, .gallery-lightbox__stage, .gallery-lightbox__thumbs {
+
+.lightbox-bar,
+.lightbox-stage,
+.lightbox-thumbs {
   min-width: 0;
   min-height: 0;
   pointer-events: auto;
 }
-.gallery-lightbox__toolbar, .gallery-lightbox__toolbar > div {
+
+.lightbox-bar,
+.lightbox-bar > div {
   display: flex;
   align-items: center;
   gap: 18px;
 }
-.gallery-lightbox__toolbar { justify-content: space-between; }
-.gallery-lightbox__toolbar > div { min-width: 0; }
-.gallery-lightbox__counter {
+
+.lightbox-bar {
+  justify-content: space-between;
+}
+
+.lightbox-bar > div {
+  min-width: 0;
+}
+
+.lightbox-count {
   order: -1;
   white-space: nowrap;
   font-weight: 680;
@@ -360,32 +512,36 @@ dialog.gallery-lightbox {
   border-right: 1px solid #ffffff42;
   padding-right: 18px;
 }
-.gallery-lightbox__title {
+
+.lightbox-title {
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
   font-size: 16px;
 }
-body.model .gallery-lightbox__stage {
+
+body.model .lightbox-stage {
   display: grid;
-  grid-template-columns: auto minmax(0,1fr) auto;
+  grid-template-columns: auto minmax(0, 1fr) auto;
   align-items: center;
-  gap: clamp(8px,2.4vw,36px);
+  gap: clamp(8px, 2.4vw, 36px);
   height: 100%;
   min-height: 0;
   padding: 0;
   touch-action: pan-y pinch-zoom;
 }
-.gallery-lightbox__media {
+
+.lightbox-media {
   display: grid;
-  grid-template: minmax(0,1fr) / minmax(0,1fr);
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
   place-items: center;
   width: 100%;
   height: 100%;
   min-height: 0;
   pointer-events: none;
 }
-body.model .gallery-lightbox__media :is(img,video) {
+
+body.model .lightbox-media :is(img, video) {
   display: block;
   max-width: 100%;
   max-height: 100%;
@@ -396,17 +552,25 @@ body.model .gallery-lightbox__media :is(img,video) {
   pointer-events: auto;
   -webkit-user-drag: none;
 }
-.gallery-lightbox button:not(.gallery-lightbox__thumb), .x-film .x-film-head button {
+
+.lightbox button:not(.lightbox-thumb),
+.video-dialog .video-header button {
   background: #ffffff12;
   border-color: #ffffff40;
   color: #fff;
 }
-.gallery-lightbox .gallery-lightbox__nav:not(.gallery-lightbox__thumb) {
+
+.lightbox .lightbox-nav:not(.lightbox-thumb) {
   width: 50px;
   height: 50px;
 }
-.gallery-lightbox__nav svg { width: 24px; height: 24px; }
-.gallery-lightbox .gallery-lightbox__thumbs {
+
+.lightbox-nav svg {
+  width: 24px;
+  height: 24px;
+}
+
+.lightbox .lightbox-thumbs {
   --columns: 8;
   --ring: #ffda8b;
   --inner: #0c1930;
@@ -414,48 +578,107 @@ body.model .gallery-lightbox__media :is(img,video) {
   justify-self: center;
   width: 100%;
 }
-.gallery-lightbox .gallery-lightbox__thumb {
+
+.lightbox .lightbox-thumb {
   height: clamp(50px, 8vh, 68px);
   max-width: 110px;
 }
-.gallery-lightbox .gallery-lightbox__thumbs:not(:has(:nth-child(8))) { justify-content: safe center; }
+
+.lightbox .lightbox-thumbs:not(:has(:nth-child(8))) {
+  justify-content: safe center;
+}
+
 @media (hover: hover) {
-  .gallery-lightbox button:not(.gallery-lightbox__thumb):hover, .x-film .x-film-head button:hover {
+  .lightbox button:not(.lightbox-thumb):hover,
+  .video-dialog .video-header button:hover {
     color: var(--navy);
     background: #ffda8b;
   }
 }
-@media (max-width: 760px) {
-  dialog.gallery-lightbox {
-    padding-inline: max(10px,env(safe-area-inset-left)) max(10px,env(safe-area-inset-right));
+
+@media (max-width: 760px),
+(max-height: 520px) {
+  .lightbox-title {
+    font-size: 13px;
   }
-  .gallery-lightbox__dialog { gap: 12px; }
-  .gallery-lightbox__toolbar, .gallery-lightbox__toolbar > div { gap: 10px; }
-  .gallery-lightbox__counter { font-size: 13px; padding-right: 10px; }
-  .gallery-lightbox__title { font-size: 13px; }
-  .gallery-lightbox .gallery-lightbox__thumbs { --columns: 6; --gap: 6px; }
 }
-@media (max-width: 540px) {
-  .gallery-lightbox .gallery-lightbox__thumbs { --columns: 4; }
-  .gallery-lightbox .gallery-lightbox__thumb { height: clamp(48px, 15vw, 66px); }
-  body.model .gallery-lightbox__stage {
-    grid-template-columns: 1fr 1fr;
-    grid-template-rows: minmax(0,1fr) auto;
+
+@media (max-width: 760px) {
+  dialog.lightbox {
+    padding-inline: max(10px, env(safe-area-inset-left)) max(10px, env(safe-area-inset-right));
+  }
+
+  .lightbox-inner {
     gap: 12px;
   }
-  .gallery-lightbox__media { grid-column: 1 / -1; grid-row: 1; }
-  .gallery-lightbox__nav--prev { justify-self: end; }
-  .gallery-lightbox .gallery-lightbox__nav:not(.gallery-lightbox__thumb) { width: 44px; height: 44px; }
+
+  .lightbox-bar,
+  .lightbox-bar > div {
+    gap: 10px;
+  }
+
+  .lightbox-count {
+    font-size: 13px;
+    padding-right: 10px;
+  }
+
+  .lightbox .lightbox-thumbs {
+    --columns: 6;
+    --gap: 6px;
+  }
 }
+
+@media (max-width: 540px) {
+  .lightbox .lightbox-thumbs {
+    --columns: 4;
+  }
+
+  .lightbox .lightbox-thumb {
+    height: clamp(48px, 15vw, 66px);
+  }
+
+  body.model .lightbox-stage {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: minmax(0, 1fr) auto;
+    gap: 12px;
+  }
+
+  .lightbox-media {
+    grid-column: 1 / -1;
+    grid-row: 1;
+  }
+
+  .lightbox-prev {
+    justify-self: end;
+  }
+
+  .lightbox .lightbox-nav:not(.lightbox-thumb) {
+    width: 44px;
+    height: 44px;
+  }
+}
+
 @media (max-height: 520px) {
-  dialog.gallery-lightbox { padding-block: 4px 8px; }
-  .gallery-lightbox__dialog { gap: 5px; }
-  .gallery-lightbox .gallery-lightbox__thumbs { display: none; }
-  .gallery-lightbox__title { font-size: 13px; }
+  dialog.lightbox {
+    padding-block: 4px 8px;
+  }
+
+  .lightbox-inner {
+    gap: 5px;
+  }
+
+  .lightbox .lightbox-thumbs {
+    display: none;
+  }
 }
+
 @media (prefers-reduced-motion: reduce) {
-  .vehicle-intro .slider-card .slide,
-  .gallery-controls :is(button,a), .gallery-track::after,
-  .vehicle-intro .slider-card .thumbs .thumb,
-  .gallery-lightbox button, .gallery-lightbox button:not(.gallery-lightbox__thumb) { transition: none; }
+  .vehicle-intro .gallery-card .gallery-slide,
+  .gallery-controls :is(button, a),
+  .gallery-track::after,
+  .vehicle-intro .gallery-card .gallery-thumbs .gallery-thumb,
+  .lightbox button,
+  .lightbox button:not(.lightbox-thumb) {
+    transition: none;
+  }
 }

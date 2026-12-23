@@ -17,25 +17,35 @@
     const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
     while (walker.nextNode()) {
       const node = walker.currentNode;
-      if (node.parentElement.closest('.language-switcher, script, style, noscript, textarea, [translate="no"]'))
+      if (node.parentElement.closest('.lang-switch, script, style, noscript, textarea, [translate="no"]'))
         continue;
       const original = node.nodeValue.trim();
       const key = original.replace(/\s+/g, " ");
-      if (key && Object.hasOwn(t, key)) node.nodeValue = node.nodeValue.replace(original, () => t[key]);
+      if (!key) continue;
+      const price = /^(\d{1,3}(?:\.\d{3})*|\d+)(?:,(\d{2}))? €$/.exec(key);
+      if (price) {
+        const euros = price[1].replaceAll(".", ",");
+        const cents = price[2] ? "." + price[2] : "";
+        node.nodeValue = node.nodeValue.replace(original, () => "€" + euros + cents);
+      } else if (Object.hasOwn(t, key)) {
+        node.nodeValue = node.nodeValue.replace(original, () => t[key]);
+      }
     }
     for (const name of ["alt", "aria-label", "placeholder", "title"]) {
       for (const el of document.querySelectorAll("[" + name + "]")) {
-        const value = el.getAttribute(name);
+        const value = el.getAttribute(name).trim().replace(/\s+/g, " ");
         if (Object.hasOwn(t, value)) el.setAttribute(name, t[value]);
       }
     }
-    document.title = t.title;
-    for (const el of document.querySelectorAll('meta[property="og:title"],meta[name="twitter:title"]'))
-      el.content = t.title;
-    for (const el of document.querySelectorAll(
-      'meta[property="og:description"],meta[name="twitter:description"],meta[name="description"]',
-    ))
-      el.content = t.description;
+    if (t.title) {
+      document.title = t.title;
+      for (const el of document.querySelectorAll('meta[property="og:title"],meta[name="twitter:title"]'))
+        el.content = t.title;
+    }
+    if (t.description) {
+      const fields = 'meta[property="og:description"],meta[name="twitter:description"],meta[name="description"]';
+      for (const el of document.querySelectorAll(fields)) el.content = t.description;
+    }
     const locale = document.querySelector('[property="og:locale"]');
     if (locale) locale.content = "en_GB";
     for (const a of document.querySelectorAll("a[href]")) {
@@ -49,7 +59,7 @@
   if (english) translate();
 
   const setMenu = (open) => {
-    menu.classList.toggle("open", open);
+    menu.classList.toggle("is-open", open);
     toggle.setAttribute("aria-expanded", String(open));
     toggle.setAttribute(
       "aria-label",
@@ -60,20 +70,22 @@
     options.hidden = !open;
     choice.setAttribute("aria-expanded", String(open));
   };
+
   function close() {
     setMenu(false);
     setOptions(false);
   }
+
   function updateHeader() {
     const folded = scrollY > 40;
     header.classList.toggle("is-scrolled", folded);
-    const name = folded && innerWidth <= 760 ? "images/logo-mobile-after.png" : logo.dataset.logoDesktop;
+    const name = folded && innerWidth <= 760 ? "images/logo-icon.png" : logo.dataset.logoDesktop;
     if (logo.getAttribute("src") !== name) logo.setAttribute("src", name);
   }
   toggle.addEventListener("click", () => {
     setOptions(false);
-    setMenu(!menu.classList.contains("open"));
-    if (menu.classList.contains("open")) menu.querySelector("a").focus({ preventScroll: true });
+    setMenu(!menu.classList.contains("is-open"));
+    if (menu.classList.contains("is-open")) menu.querySelector("a").focus({ preventScroll: true });
   });
   choice.addEventListener("click", () => {
     setMenu(false);
@@ -86,7 +98,7 @@
   document.addEventListener("keydown", (event) => {
     if (event.key !== "Escape") return;
     if (!options.hidden) choice.focus();
-    if (menu.classList.contains("open")) toggle.focus();
+    if (menu.classList.contains("is-open")) toggle.focus();
     close();
   });
   document.querySelector("#languageCurrentCode").textContent = lang.toUpperCase();
@@ -123,7 +135,7 @@
     const refresh = () => {
       const active = contents.filter((v) => v.el.getBoundingClientRect().top <= 145).at(-1) || contents[0];
       contents.forEach((v) =>
-        v.link.classList.toggle(menu.contains(v.link) ? "nav-active" : "is-current", active === v),
+        v.link.classList.toggle(menu.contains(v.link) ? "is-current-link" : "is-current", active === v),
       );
     };
     refresh();
@@ -133,13 +145,13 @@
     const reveal = (entries, observer) => {
       for (const { target, isIntersecting } of entries) {
         if (!isIntersecting) continue;
-        target.classList.replace("pending", "revealed");
+        target.classList.replace("is-pending", "is-revealed");
         observer.unobserve(target);
       }
     };
-    const opening = document.querySelector("#produkte .salon-section-opening");
+    const opening = document.querySelector("#produkte .event-header");
     if (opening) {
-      opening.classList.add("pending");
+      opening.classList.add("is-pending");
       new IntersectionObserver(reveal, { threshold: 0.28, rootMargin: "0px 0px -8% 0px" }).observe(opening);
     }
     const observer = new IntersectionObserver(reveal, { rootMargin: "0px 0px -3% 0px" });
@@ -149,7 +161,7 @@
       )
       .forEach((el) => {
         if (el.getBoundingClientRect().top < innerHeight * 0.94) return;
-        el.classList.add("pending");
+        el.classList.add("is-pending");
         observer.observe(el);
       });
   }

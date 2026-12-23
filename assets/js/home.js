@@ -14,6 +14,7 @@
   let timer;
   let paused = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const pause = slider.querySelector("#heroPause");
+
   function label() {
     const english = document.documentElement.lang === "en";
 
@@ -27,7 +28,7 @@
           ? "Pause slideshow"
           : "Diashow anhalten",
     );
-    slider.classList.toggle("paused", paused);
+    slider.classList.toggle("is-paused", paused);
   }
   pause.addEventListener("click", () => {
     paused = !paused;
@@ -64,10 +65,10 @@
       slides.forEach((slide, i) => {
         slide.classList.toggle("is-outgoing", canFade && i === current);
         slide.classList.toggle("is-entering", canFade && i === index);
-        slide.classList.toggle("active", i === index);
+        slide.classList.toggle("is-active", i === index);
         slide.toggleAttribute("inert", i !== index);
         slide.setAttribute("aria-hidden", String(i !== index));
-        dots[i].classList.toggle("active", i === index);
+        dots[i].classList.toggle("is-active", i === index);
         dots[i].setAttribute("aria-pressed", String(i === index));
       });
       current = index;
@@ -86,7 +87,6 @@
     }
   }
 
-  // Keep the previous photograph fully opaque until the new one covers it.
   slider.addEventListener("transitionend", (event) => {
     if (event.target !== slides[current] || event.propertyName !== "opacity") return;
     for (const slide of slides) slide.classList.remove("is-outgoing");
@@ -99,9 +99,7 @@
     if (image.decode) {
       try {
         await image.decode();
-      } catch {
-        /* A resize can change the selected source. */
-      }
+      } catch {}
     }
     if (image.currentSrc !== src || !image.complete || !image.naturalWidth) return;
     decoded.set(index, src);
@@ -118,7 +116,6 @@
     if (requested === index) requested = -1;
     if (current === index) move(1);
 
-    // If the entire image set is unavailable, try the other supplied size once.
     if (failed.size === images.length) {
       for (const image of images) {
         const source = image.parentElement.querySelector("source");

@@ -7,7 +7,7 @@
     interest.value = model;
   }
 
-  const button = form.querySelector(".kontakt-submit");
+  const button = form.querySelector(".form-submit");
   const label = button.firstElementChild;
   const result = document.getElementById("formResult");
   const statusText = document.getElementById("formStatusText");

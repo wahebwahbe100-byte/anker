@@ -11,8 +11,11 @@
       tab.tabIndex = index === i ? 0 : -1;
       panels[i].hidden = index !== i;
     });
-    if (updateURL) history.replaceState(history.state, "", "#" + tabs[index].id);
+    if (updateURL && location.protocol !== "file:") {
+      history.replaceState(history.state, "", "#" + tabs[index].id);
+    }
   }
+
   function fromHash() {
     const index = tabs.findIndex((tab) => tab.id === location.hash.slice(1));
     if (index >= 0) select(index);
@@ -64,8 +67,8 @@
     prev.setAttribute("aria-label", "Previous models");
     next.setAttribute("aria-label", "Next models");
   }
-  const names = page => cards.slice(size * page, size * (page + 1))
-    .map(card => card.querySelector("h3").textContent).join(", ");
+  const names = (page) => cards.slice(size * page, size * (page + 1))
+    .map((card) => card.querySelector("h3").textContent).join(", ");
   const buttons = Array.from({ length: pages }, (_, page) => {
     const button = document.createElement("button");
     button.type = "button";
@@ -77,7 +80,7 @@
   });
 
   function render(direction = 0) {
-    motion.forEach(animation => animation.cancel());
+    motion.forEach((animation) => animation.cancel());
     motion = [];
     const paged = desktop.matches;
     carousel.classList.toggle("is-paged", paged);
@@ -92,8 +95,8 @@
       card.toggleAttribute("inert", !visible);
       if (animate && visible !== wasVisible && card.animate) {
         motion.push(card.animate([
-          { transform: 'translateX(' + (visible ? step : 0) + 'px)', visibility: "visible" },
-          { transform: 'translateX(' + (visible ? 0 : -step) + 'px)', visibility: "visible" },
+          { transform: "translateX(" + (visible ? step : 0) + "px)", visibility: "visible" },
+          { transform: "translateX(" + (visible ? 0 : -step) + "px)", visibility: "visible" },
         ], { duration: 420, easing: "cubic-bezier(.24,.75,.22,1)" }));
       }
     });
@@ -115,7 +118,7 @@
   }
   prev.addEventListener("click", () => change(-1));
   next.addEventListener("click", () => change(1));
-  carousel.addEventListener("keydown", event => {
+  carousel.addEventListener("keydown", (event) => {
     if (!desktop.matches || event.altKey || event.ctrlKey || event.metaKey) return;
     if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
     event.preventDefault();
@@ -130,14 +133,13 @@
   render();
 })();
 
-// Keep reading and keyboard order in sync with the one-column phone layout.
-// Capture the original order after the desktop carousel has built its pages.
 (() => {
   const phone = matchMedia("(max-width: 760px)");
-  const catalogues = Array.from(document.querySelectorAll(".brand-panel .sortiment-product-grid"), grid => ({
+  const catalogues = Array.from(document.querySelectorAll(".brand-panel .model-grid"), (grid) => ({
     grid,
     cards: Array.from(grid.children),
   }));
+
   function applyOrder() {
     for (const { grid, cards } of catalogues) {
       const order = phone.matches ? cards.slice().reverse() : cards;

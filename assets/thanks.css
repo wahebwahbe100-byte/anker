@@ -1,10 +1,12 @@
 * {
   box-sizing: border-box;
 }
+
 html[lang="de"] [lang="en"],
 html[lang="en"] [lang="de"] {
   display: none;
 }
+
 body {
   margin: 0;
   min-height: 100vh;
@@ -14,23 +16,24 @@ body {
   align-content: center;
   justify-items: center;
   color: #081a39;
-  font:
-    16px/1.6 "Montserrat",
-    Arial,
-    sans-serif;
+  font: 16px/1.6 "Montserrat", Arial, sans-serif;
   background: linear-gradient(125deg, #edf1f6, #fcf8f2 54%, #ece5dc);
 }
+
 a {
   color: inherit;
   text-underline-offset: 4px;
 }
+
 a:hover {
   text-decoration-color: #9d8572;
 }
+
 a:focus-visible {
   outline: 3px solid #977761;
   outline-offset: 4px;
 }
+
 main {
   width: min(1050px, 100%);
   min-width: 0;
@@ -41,36 +44,38 @@ main {
   overflow: hidden;
   box-shadow: 0 25px 80px #081a391c;
 }
+
 .content {
   min-width: 0;
   padding: clamp(32px, 4.5vw, 62px);
 }
+
 .brand {
   display: inline-flex;
   gap: 12px;
   align-items: center;
   text-decoration: none;
 }
+
 .brand img {
   width: 62px;
   height: 62px;
   object-fit: contain;
 }
+
 .brand b {
-  font:
-    bold 26px/1 Georgia,
-    serif;
+  font: bold 26px/1 Georgia, serif;
   letter-spacing: 0.13em;
 }
+
 .brand small {
   display: block;
   text-align: center;
-  font:
-    bold 10px/1.9 Arial,
-    sans-serif;
+  font: bold 10px/1.9 Arial, sans-serif;
   color: #876c54;
   letter-spacing: 0.28em;
 }
+
 .status {
   display: flex;
   align-items: center;
@@ -80,21 +85,25 @@ main {
   font-size: 13px;
   font-weight: 700;
 }
+
 .status svg {
   width: 24px;
   height: 24px;
 }
+
 h1 {
   font-size: clamp(36px, 4.5vw, 57px);
   line-height: 1.07;
   letter-spacing: -0.045em;
   margin: 0;
 }
+
 p {
   margin: 18px 0 26px;
   color: #4a5362;
   max-width: 38ch;
 }
+
 .home {
   display: inline-flex;
   align-items: center;
@@ -107,9 +116,11 @@ p {
   padding: 14px 22px;
   text-decoration: none;
 }
+
 .home:hover {
   background: #17335d;
 }
+
 .links {
   display: grid;
   justify-items: start;
@@ -121,12 +132,15 @@ p {
   font-weight: 600;
   overflow-wrap: anywhere;
 }
+
 .links a {
   text-decoration-color: #c4b4a5;
 }
-.photo {
+
+.thanks-photo {
   background: #e8dfd5 url("../images/hero-1.jpg") 86% center / cover no-repeat;
 }
+
 footer {
   display: flex;
   gap: 22px;
@@ -134,36 +148,45 @@ footer {
   color: #465166;
   margin-top: 22px;
 }
+
 @media (max-width: 780px) {
   main {
     grid-template-columns: 1fr;
     max-width: 500px;
     border-radius: 24px;
   }
-  .photo {
+
+  .thanks-photo {
     height: clamp(126px, 44vw, 218px);
     background-position: 70% 68%;
   }
+
   .content {
     padding: clamp(20px, 6vw, 36px);
   }
+
   .brand img {
     width: 50px;
     height: 50px;
   }
+
   .brand b {
     font-size: 22px;
   }
+
   .status {
     margin-top: 22px;
   }
+
   h1 {
     font-size: clamp(30px, 8.5vw, 42px);
   }
+
   p {
     font-size: 15px;
     margin: 14px 0 20px;
   }
+
   .links {
     margin-top: 23px;
     font-size: 13px;
