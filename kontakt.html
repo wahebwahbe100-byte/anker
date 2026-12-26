@@ -56,12 +56,12 @@
     <link href="assets/fonts.css?v=10" rel="stylesheet" />
     <link href="assets/site.css?v=10" rel="stylesheet" />
     <link href="assets/contact.css?v=10" rel="stylesheet" />
-    <script src="assets/js/english.js?v=10" defer></script>
+    <script src="assets/js/english.js?v=ac-mail7" defer></script>
     <script src="assets/js/site.js?v=10" defer></script>
     <link href="assets/tow-right.css?v=10" rel="stylesheet" media="(min-width: 1221px)" />
     <link href="assets/caravan-menu.css?v=10" rel="stylesheet" media="(min-width: 1221px)" />
     <script src="assets/js/caravan-menu.js?v=10" defer></script>
-    <script src="assets/js/contact.js?v=10" defer></script>
+    <script src="assets/js/contact.js?v=ac-mail7" defer></script>
     <script src="assets/js/configurator.js?v=10" defer></script>
   </head>
   <body class="contact-page" data-page="kontakt">
@@ -186,9 +186,7 @@
               </div>
             </div>
             <div class="contact-panel" aria-label="Kontaktformular">
-              <form id="inquiryForm" action="https://api.web3forms.com/submit" method="POST">
-                <input name="access_key" type="hidden" value="46976e7b-726c-41da-8d25-a89f8d832e1f" />
-                <input name="subject" type="hidden" value="Neue Anfrage ANKER Caravan" />
+              <form id="inquiryForm" action="https://ankercaravanberlin.de/api/anker-kontakt/contact" method="POST">
                 <input name="botcheck" type="checkbox" autocomplete="off" hidden tabindex="-1" />
                 <h2>Schreiben Sie uns</h2>
                 <div class="form-grid">
@@ -196,7 +194,7 @@
                     <label for="name">Ihr Name</label>
                     <input
                       id="name"
-                      name="name"
+                      name="name" maxlength="100"
                       type="text"
                       autocomplete="name"
                       placeholder="Ihr Name"
@@ -207,7 +205,7 @@
                     <label for="email">E-Mail-Adresse</label>
                     <input
                       id="email"
-                      name="email"
+                      name="email" maxlength="254"
                       type="email"
                       autocomplete="email"
                       placeholder="E-Mail-Adresse"
@@ -218,7 +216,7 @@
                     <label for="phone">Telefon (optional)</label>
                     <input
                       id="phone"
-                      name="Telefon"
+                      name="Telefon" maxlength="48"
                       type="tel"
                       autocomplete="tel"
                       placeholder="Telefon (optional)"
@@ -228,7 +226,7 @@
                     <label for="company">Firma (optional)</label>
                     <input
                       id="company"
-                      name="Firma"
+                      name="Firma" maxlength="140"
                       type="text"
                       autocomplete="organization"
                       placeholder="Firma (optional)"
@@ -260,7 +258,7 @@
                   </div>
                   <div class="form-field field-wide">
                     <label for="message">Ihre Nachricht</label>
-                    <textarea id="message" name="message" placeholder="Ihre Nachricht" required></textarea>
+                    <textarea id="message" name="message" maxlength="5000" placeholder="Ihre Nachricht" required></textarea>
                   </div>
                 </div>
                 <label class="form-consent">
